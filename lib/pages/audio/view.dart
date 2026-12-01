@@ -275,6 +275,7 @@ class _AudioPageState extends State<AudioPage> {
               ),
               // Discovery for people who never found the quick switch; once it is
               // on, the home toggle covers this. Decided when the page is built.
+              /*
               if (!AudioFirstMode.enabled.value)
                 PopupMenuButton<bool>(
                   tooltip: '下次默认进入音频模式',
@@ -323,7 +324,7 @@ class _AudioPageState extends State<AudioPage> {
                       ),
                     ];
                   },
-                ),
+                ),*/
               IconButton(
                 tooltip: '定时关闭',
                 onPressed: () => shutdownTimerService
@@ -365,7 +366,9 @@ class _AudioPageState extends State<AudioPage> {
                 _buildProgressBar(colorScheme),
                 _buildDuration(colorScheme),
                 _buildControls(),
-                _buildModeActions(),
+                // 移动端竖屏下面的UI
+                const SizedBox(height: 40),
+                //_buildModeActions(),
               ],
             )
                 : Row(
@@ -379,6 +382,7 @@ class _AudioPageState extends State<AudioPage> {
                     mainAxisAlignment: MainAxisAlignment.center,
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
+                      /*
                       Obx(() {
                         final audioItem = _controller.audioItem.value;
                         if (audioItem != null) {
@@ -386,11 +390,14 @@ class _AudioPageState extends State<AudioPage> {
                         }
                         return const SizedBox.shrink();
                       }),
+                      */
+                      const SizedBox.shrink(),
                       const SizedBox(height: 25),
                       _buildProgressBar(colorScheme),
                       _buildDuration(colorScheme),
                       _buildControls(),
-                      _buildModeActions(),
+                      const SizedBox(height: 25),
+                      //_buildModeActions(),
                     ],
                   ),
                 ),
@@ -1300,7 +1307,7 @@ class _AudioPageState extends State<AudioPage> {
             ),
             if (isPortrait) ...[
               const SizedBox(height: 10),
-              _buildActions(audioItem),
+              //_buildActions(audioItem),
             ],
           ],
         );

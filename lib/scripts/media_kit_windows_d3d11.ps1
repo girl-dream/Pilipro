@@ -1,4 +1,4 @@
-$ErrorActionPreference = 'Stop'
+./$ErrorActionPreference = 'Stop'
 # Windows 改用 My-Responsitories/media-kit upstream 分支的原生 D3D11 渲染器（mpv 的 DXGI 渲染接口，不走 ANGLE）。
 # 只把这两个 windows 目录盖到 pub 缓存的 media-kit 上，其他平台仍是 pubspec 里的 native 分支。
 # 与 native 分支的 Dart 层通信一致（Create / SetSize / Dispose，VideoOutput.Resize 回传）；
