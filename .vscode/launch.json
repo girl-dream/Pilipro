@@ -5,18 +5,18 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "name": "PiliBro",
+            "name": "PiliPro",
             "request": "launch",
             "type": "dart"
         },
         {
-            "name": "PiliBro (profile mode)",
+            "name": "PiliPro (profile mode)",
             "request": "launch",
             "type": "dart",
             "flutterMode": "profile"
         },
         {
-            "name": "PiliBro (release mode)",
+            "name": "PiliPro (release mode)",
             "request": "launch",
             "type": "dart",
             "flutterMode": "release"

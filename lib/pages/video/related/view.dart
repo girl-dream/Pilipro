@@ -1,10 +1,10 @@
-import 'package:PiliBro/common/widgets/loading_widget/http_error.dart';
-import 'package:PiliBro/common/widgets/video_card/video_card_h.dart';
-import 'package:PiliBro/http/loading_state.dart';
-import 'package:PiliBro/models/model_hot_video_item.dart';
-import 'package:PiliBro/pages/video/related/controller.dart';
-import 'package:PiliBro/utils/extension/get_ext.dart';
-import 'package:PiliBro/utils/grid.dart';
+import 'package:PiliPro/common/widgets/loading_widget/http_error.dart';
+import 'package:PiliPro/common/widgets/video_card/video_card_h.dart';
+import 'package:PiliPro/http/loading_state.dart';
+import 'package:PiliPro/models/model_hot_video_item.dart';
+import 'package:PiliPro/pages/video/related/controller.dart';
+import 'package:PiliPro/utils/extension/get_ext.dart';
+import 'package:PiliPro/utils/grid.dart';
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart';
 

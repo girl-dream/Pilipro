@@ -1,5 +1,5 @@
-import 'package:PiliBro/common/widgets/image/network_img_layer.dart';
-import 'package:PiliBro/models/dynamics/result.dart';
+import 'package:PiliPro/common/widgets/image/network_img_layer.dart';
+import 'package:PiliPro/models/dynamics/result.dart';
 import 'package:material_ui/material_ui.dart';
 
 Widget livePanel(

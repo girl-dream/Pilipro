@@ -1,6 +1,6 @@
-import 'package:PiliBro/models/model_owner.dart';
-import 'package:PiliBro/models_new/article/article_list/article.dart';
-import 'package:PiliBro/models_new/article/article_list/list.dart';
+import 'package:PiliPro/models/model_owner.dart';
+import 'package:PiliPro/models_new/article/article_list/article.dart';
+import 'package:PiliPro/models_new/article/article_list/list.dart';
 
 class ArticleListData {
   ArticleListInfo? list;

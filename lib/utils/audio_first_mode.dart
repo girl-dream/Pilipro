@@ -1,6 +1,6 @@
-import 'package:PiliBro/utils/storage.dart';
-import 'package:PiliBro/utils/storage_key.dart';
-import 'package:PiliBro/utils/storage_pref.dart';
+import 'package:PiliPro/utils/storage.dart';
+import 'package:PiliPro/utils/storage_key.dart';
+import 'package:PiliPro/utils/storage_pref.dart';
 import 'package:get/get.dart';
 
 /// Optional entry preference. The normal video path is unchanged when disabled.

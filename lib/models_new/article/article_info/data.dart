@@ -1,5 +1,5 @@
-import 'package:PiliBro/models_new/article/article_info/stats.dart';
-import 'package:PiliBro/utils/extension/iterable_ext.dart';
+import 'package:PiliPro/models_new/article/article_info/stats.dart';
+import 'package:PiliPro/utils/extension/iterable_ext.dart';
 
 class ArticleInfoData {
   bool? favorite;

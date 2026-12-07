@@ -1,15 +1,15 @@
 import 'dart:io' show File, Platform;
 
-import 'package:PiliBro/common/widgets/flutter/list_tile.dart';
-import 'package:PiliBro/common/widgets/scaffold/simple_scaffold.dart';
-import 'package:PiliBro/common/widgets/view_safe_area.dart';
-import 'package:PiliBro/pages/setting/pages/watch_calendar.dart';
-import 'package:PiliBro/services/playback_stats_service.dart';
-import 'package:PiliBro/services/playback_archive_service.dart';
-import 'package:PiliBro/services/watch_log_service.dart';
-import 'package:PiliBro/utils/share_utils.dart';
-import 'package:PiliBro/utils/storage.dart';
-import 'package:PiliBro/utils/storage_key.dart';
+import 'package:PiliPro/common/widgets/flutter/list_tile.dart';
+import 'package:PiliPro/common/widgets/scaffold/simple_scaffold.dart';
+import 'package:PiliPro/common/widgets/view_safe_area.dart';
+import 'package:PiliPro/pages/setting/pages/watch_calendar.dart';
+import 'package:PiliPro/services/playback_stats_service.dart';
+import 'package:PiliPro/services/playback_archive_service.dart';
+import 'package:PiliPro/services/watch_log_service.dart';
+import 'package:PiliPro/utils/share_utils.dart';
+import 'package:PiliPro/utils/storage.dart';
+import 'package:PiliPro/utils/storage_key.dart';
 import 'package:file_picker/file_picker.dart';
 import 'package:flutter/services.dart' show Clipboard, ClipboardData;
 import 'package:flutter_smart_dialog/flutter_smart_dialog.dart';

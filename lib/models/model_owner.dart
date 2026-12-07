@@ -1,6 +1,6 @@
-import 'package:PiliBro/models/model_video.dart';
-import 'package:PiliBro/models_new/dynamic/dyn_mention/item.dart';
-import 'package:PiliBro/utils/parse_int.dart';
+import 'package:PiliPro/models/model_video.dart';
+import 'package:PiliPro/models_new/dynamic/dyn_mention/item.dart';
+import 'package:PiliPro/utils/parse_int.dart';
 import 'package:hive_ce/hive.dart';
 
 part 'model_owner.g.dart';

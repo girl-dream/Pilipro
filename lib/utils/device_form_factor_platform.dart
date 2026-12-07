@@ -27,7 +27,7 @@ final class FirstRunDeviceHints {
 }
 
 abstract final class DeviceFormFactorPlatform {
-  static const _channel = MethodChannel('pilibro/device');
+  static const _channel = MethodChannel('PiliPro/device');
 
   static Future<FirstRunDeviceHints> firstRunHints() async {
     if (!Platform.isAndroid) {

@@ -1,6 +1,6 @@
-import 'package:PiliBro/models/horizontal_video_model.dart';
-import 'package:PiliBro/models/model_video.dart';
-import 'package:PiliBro/utils/duration_utils.dart';
+import 'package:PiliPro/models/horizontal_video_model.dart';
+import 'package:PiliPro/models/model_video.dart';
+import 'package:PiliPro/utils/duration_utils.dart';
 
 class VListItemModel extends HorizontalVideoModel {
   VListItemModel.fromJson(Map<String, dynamic> json) {

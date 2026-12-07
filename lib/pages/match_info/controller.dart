@@ -1,7 +1,7 @@
-import 'package:PiliBro/http/loading_state.dart';
-import 'package:PiliBro/http/match.dart';
-import 'package:PiliBro/models_new/match/match_info/contest.dart';
-import 'package:PiliBro/pages/common/dyn/common_dyn_controller.dart';
+import 'package:PiliPro/http/loading_state.dart';
+import 'package:PiliPro/http/match.dart';
+import 'package:PiliPro/models_new/match/match_info/contest.dart';
+import 'package:PiliPro/pages/common/dyn/common_dyn_controller.dart';
 import 'package:get/get.dart';
 
 class MatchInfoController extends CommonDynController {

@@ -11,7 +11,7 @@ struct MenuState {
   GtkWidget* menu = nullptr;
 };
 
-constexpr char kChannelName[] = "org.shubaobao.pilibro/linux_context_menu";
+constexpr char kChannelName[] = "org.shubaobao.PiliPro/linux_context_menu";
 constexpr char kMenuData[] = "linux_context_menu_data";
 constexpr char kItemIndex[] = "linux_context_menu_index";
 

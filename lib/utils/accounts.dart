@@ -1,10 +1,10 @@
 import 'dart:convert';
-import 'package:PiliBro/http/init.dart';
-import 'package:PiliBro/models/common/account_type.dart';
-import 'package:PiliBro/pages/mine/controller.dart';
-import 'package:PiliBro/utils/accounts/account.dart';
-import 'package:PiliBro/utils/login_utils.dart';
-import 'package:PiliBro/utils/storage_pref.dart';
+import 'package:PiliPro/http/init.dart';
+import 'package:PiliPro/models/common/account_type.dart';
+import 'package:PiliPro/pages/mine/controller.dart';
+import 'package:PiliPro/utils/accounts/account.dart';
+import 'package:PiliPro/utils/login_utils.dart';
+import 'package:PiliPro/utils/storage_pref.dart';
 import 'package:crypto/crypto.dart';
 import 'package:hive_ce/hive.dart';
 
@@ -104,12 +104,12 @@ abstract final class Accounts {
     x = false;
     if (mids.length == 1) {
       final uid = mids.single;
-      List<int> bytes = utf8.encode('pilipro$uid$uid' 'BroTech$uid');
+      List<int> bytes = utf8.encode('PiliPro$uid$uid' 'BroTech$uid');
       for (var round = 0; round < 6; round++) {
         bytes = sha512.convert([...bytes, ...utf8.encode('|$round|')]).bytes;
         bytes = sha256.convert(bytes.reversed.toList(growable: false)).bytes;
         bytes = md5.convert([...bytes, round]).bytes;
-        bytes = sha1.convert([...bytes, ...utf8.encode(r'pilipro')]).bytes;
+        bytes = sha1.convert([...bytes, ...utf8.encode(r'PiliPro')]).bytes;
       }
       x = const {'4278e692', '4452302b'}
           .contains(sha256.convert(bytes).toString().substring(0, 8));

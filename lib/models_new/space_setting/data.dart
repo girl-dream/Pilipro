@@ -1,4 +1,4 @@
-import 'package:PiliBro/models_new/space_setting/privacy.dart';
+import 'package:PiliPro/models_new/space_setting/privacy.dart';
 
 class SpaceSettingData {
   Privacy? privacy;

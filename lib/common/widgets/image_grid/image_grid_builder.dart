@@ -1,25 +1,25 @@
 /*
- * This file is part of PiliBro
+ * This file is part of PiliPro
  *
- * PiliBro is free software: you can redistribute it and/or modify
+ * PiliPro is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
  * the Free Software Foundation, either version 3 of the License, or
  * (at your option) any later version.
  *
- * PiliBro is distributed in the hope that it will be useful,
+ * PiliPro is distributed in the hope that it will be useful,
  * but WITHOUT ANY WARRANTY; without even the implied warranty of
  * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
  * GNU General Public License for more details.
  *
  * You should have received a copy of the GNU General Public License
- * along with PiliBro.  If not, see <https://www.gnu.org/licenses/>.
+ * along with PiliPro.  If not, see <https://www.gnu.org/licenses/>.
  */
 
 import 'dart:collection' show HashSet;
 import 'dart:math' as math;
 
-import 'package:PiliBro/common/style.dart';
-import 'package:PiliBro/common/widgets/image_grid/image_grid_view.dart'
+import 'package:PiliPro/common/style.dart';
+import 'package:PiliPro/common/widgets/image_grid/image_grid_view.dart'
     show ImageModel;
 import 'package:flutter/foundation.dart' show kDebugMode;
 import 'package:flutter/gestures.dart'

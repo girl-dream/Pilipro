@@ -1,9 +1,9 @@
-import 'package:PiliBro/common/constants.dart';
-import 'package:PiliBro/models/common/account_type.dart';
-import 'package:PiliBro/utils/accounts.dart';
-import 'package:PiliBro/utils/accounts/grpc_headers.dart';
-import 'package:PiliBro/utils/bili_device.dart';
-import 'package:PiliBro/utils/id_utils.dart';
+import 'package:PiliPro/common/constants.dart';
+import 'package:PiliPro/models/common/account_type.dart';
+import 'package:PiliPro/utils/accounts.dart';
+import 'package:PiliPro/utils/accounts/grpc_headers.dart';
+import 'package:PiliPro/utils/bili_device.dart';
+import 'package:PiliPro/utils/id_utils.dart';
 import 'package:cookie_jar/cookie_jar.dart';
 import 'package:hive_ce/hive.dart';
 

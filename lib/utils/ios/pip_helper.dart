@@ -1,4 +1,4 @@
-import 'package:PiliBro/plugin/pl_player/controller.dart';
+import 'package:PiliPro/plugin/pl_player/controller.dart';
 import 'package:flutter/foundation.dart' show kDebugMode, debugPrint;
 import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart' show AppLifecycleState, WidgetsBinding;
@@ -6,7 +6,7 @@ import 'package:flutter_smart_dialog/flutter_smart_dialog.dart';
 
 /// Picture-in-Picture on iOS, implemented in `ios/Runner/PipPlugin.swift`.
 abstract final class IOSPipHelper {
-  static const _channel = MethodChannel('org.shubaobao.pilibro/pip');
+  static const _channel = MethodChannel('org.shubaobao.PiliPro/pip');
 
   static bool isAvailable = false;
 

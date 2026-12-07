@@ -1,9 +1,9 @@
-import 'package:PiliBro/common/widgets/badge.dart';
-import 'package:PiliBro/common/widgets/progress_bar/video_progress_indicator.dart';
-import 'package:PiliBro/models_new/history/history.dart';
-import 'package:PiliBro/pages/common/multi_select/base.dart';
-import 'package:PiliBro/utils/duration_utils.dart';
-import 'package:PiliBro/utils/extension/iterable_ext.dart';
+import 'package:PiliPro/common/widgets/badge.dart';
+import 'package:PiliPro/common/widgets/progress_bar/video_progress_indicator.dart';
+import 'package:PiliPro/models_new/history/history.dart';
+import 'package:PiliPro/pages/common/multi_select/base.dart';
+import 'package:PiliPro/utils/duration_utils.dart';
+import 'package:PiliPro/utils/extension/iterable_ext.dart';
 import 'package:material_ui/material_ui.dart'
     show ColorScheme, Widget, Positioned;
 

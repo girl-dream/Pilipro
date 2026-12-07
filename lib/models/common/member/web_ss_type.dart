@@ -1,4 +1,4 @@
-import 'package:PiliBro/http/api.dart';
+import 'package:PiliPro/http/api.dart';
 
 enum WebSsType {
   season(Api.seasonArchives),

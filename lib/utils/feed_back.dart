@@ -1,4 +1,4 @@
-import 'package:PiliBro/utils/storage_pref.dart';
+import 'package:PiliPro/utils/storage_pref.dart';
 import 'package:flutter/services.dart' show HapticFeedback;
 
 bool enableFeedback = Pref.feedBackEnable;

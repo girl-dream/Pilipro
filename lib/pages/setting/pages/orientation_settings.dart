@@ -1,19 +1,19 @@
 import 'dart:io' show Platform;
 
-import 'package:PiliBro/common/widgets/flutter/list_tile.dart';
-import 'package:PiliBro/common/widgets/scaffold/simple_scaffold.dart';
-import 'package:PiliBro/common/widgets/view_safe_area.dart';
-import 'package:PiliBro/pages/setting/widgets/select_dialog.dart';
-import 'package:PiliBro/pages/setting/widgets/slider_dialog.dart';
-import 'package:PiliBro/pages/setting/widgets/switch_item.dart';
-import 'package:PiliBro/plugin/pl_player/models/fullscreen_mode.dart';
-import 'package:PiliBro/plugin/pl_player/models/orientation_mode.dart';
-import 'package:PiliBro/utils/orientation_diagnostics.dart';
-import 'package:PiliBro/utils/orientation_policy.dart';
-import 'package:PiliBro/utils/platform_utils.dart';
-import 'package:PiliBro/utils/storage.dart';
-import 'package:PiliBro/utils/storage_key.dart';
-import 'package:PiliBro/utils/storage_pref.dart';
+import 'package:PiliPro/common/widgets/flutter/list_tile.dart';
+import 'package:PiliPro/common/widgets/scaffold/simple_scaffold.dart';
+import 'package:PiliPro/common/widgets/view_safe_area.dart';
+import 'package:PiliPro/pages/setting/widgets/select_dialog.dart';
+import 'package:PiliPro/pages/setting/widgets/slider_dialog.dart';
+import 'package:PiliPro/pages/setting/widgets/switch_item.dart';
+import 'package:PiliPro/plugin/pl_player/models/fullscreen_mode.dart';
+import 'package:PiliPro/plugin/pl_player/models/orientation_mode.dart';
+import 'package:PiliPro/utils/orientation_diagnostics.dart';
+import 'package:PiliPro/utils/orientation_policy.dart';
+import 'package:PiliPro/utils/platform_utils.dart';
+import 'package:PiliPro/utils/storage.dart';
+import 'package:PiliPro/utils/storage_key.dart';
+import 'package:PiliPro/utils/storage_pref.dart';
 import 'package:flutter/services.dart' show FilteringTextInputFormatter;
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart' hide ListTile;
@@ -1005,7 +1005,7 @@ class _OrientationSettingsPageState extends State<OrientationSettingsPage> {
   }
 
   List<Widget> _brotherSettings() => [
-    _section(r'Pilipro技模式'),
+    _section(r'PiliPro技模式'),
     const Padding(
       padding: EdgeInsets.fromLTRB(16, 0, 16, 8),
       child: Text(

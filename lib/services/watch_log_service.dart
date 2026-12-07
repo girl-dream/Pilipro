@@ -3,8 +3,8 @@ import 'dart:convert';
 import 'dart:io';
 import 'dart:isolate' show Isolate;
 
-import 'package:PiliBro/utils/accounts.dart';
-import 'package:PiliBro/utils/path_utils.dart';
+import 'package:PiliPro/utils/accounts.dart';
+import 'package:PiliPro/utils/path_utils.dart';
 import 'package:flutter/foundation.dart' show debugPrint, kDebugMode;
 import 'package:path/path.dart' as path;
 

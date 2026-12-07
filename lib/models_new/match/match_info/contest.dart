@@ -1,6 +1,6 @@
-import 'package:PiliBro/models_new/match/match_info/season.dart';
-import 'package:PiliBro/models_new/match/match_info/team.dart';
-import 'package:PiliBro/utils/parse_string.dart';
+import 'package:PiliPro/models_new/match/match_info/season.dart';
+import 'package:PiliPro/models_new/match/match_info/team.dart';
+import 'package:PiliPro/utils/parse_string.dart';
 
 class MatchContest {
   int? id;

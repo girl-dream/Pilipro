@@ -1,19 +1,19 @@
 import 'dart:async' show StreamSubscription;
 
-import 'package:PiliBro/common/style.dart';
-import 'package:PiliBro/common/widgets/badge.dart';
-import 'package:PiliBro/common/widgets/image/network_img_layer.dart';
-import 'package:PiliBro/models_new/pgc/pgc_info_model/episode.dart';
-import 'package:PiliBro/models_new/pgc/pgc_info_model/section.dart';
-import 'package:PiliBro/models_new/video/video_detail/episode.dart'
+import 'package:PiliPro/common/style.dart';
+import 'package:PiliPro/common/widgets/badge.dart';
+import 'package:PiliPro/common/widgets/image/network_img_layer.dart';
+import 'package:PiliPro/models_new/pgc/pgc_info_model/episode.dart';
+import 'package:PiliPro/models_new/pgc/pgc_info_model/section.dart';
+import 'package:PiliPro/models_new/video/video_detail/episode.dart'
     hide EpisodeItem;
-import 'package:PiliBro/pages/video/introduction/pgc/controller.dart';
-import 'package:PiliBro/utils/accounts.dart';
-import 'package:PiliBro/utils/app_scheme.dart';
-import 'package:PiliBro/utils/duration_utils.dart';
-import 'package:PiliBro/utils/extension/iterable_ext.dart';
-import 'package:PiliBro/utils/extension/scroll_controller_ext.dart';
-import 'package:PiliBro/utils/scroll_offset_helper.dart';
+import 'package:PiliPro/pages/video/introduction/pgc/controller.dart';
+import 'package:PiliPro/utils/accounts.dart';
+import 'package:PiliPro/utils/app_scheme.dart';
+import 'package:PiliPro/utils/duration_utils.dart';
+import 'package:PiliPro/utils/extension/iterable_ext.dart';
+import 'package:PiliPro/utils/extension/scroll_controller_ext.dart';
+import 'package:PiliPro/utils/scroll_offset_helper.dart';
 import 'package:flutter_smart_dialog/flutter_smart_dialog.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:super_sliver_list/super_sliver_list.dart';

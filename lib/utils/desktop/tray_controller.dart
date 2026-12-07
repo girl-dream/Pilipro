@@ -1,9 +1,9 @@
 import 'dart:io' show Platform;
 
-import 'package:PiliBro/common/assets.dart';
-import 'package:PiliBro/common/constants.dart';
-import 'package:PiliBro/utils/desktop/window_controller.dart';
-import 'package:PiliBro/utils/storage_pref.dart';
+import 'package:PiliPro/common/assets.dart';
+import 'package:PiliPro/common/constants.dart';
+import 'package:PiliPro/utils/desktop/window_controller.dart';
+import 'package:PiliPro/utils/storage_pref.dart';
 import 'package:tray_manager/tray_manager.dart' as tray_manager show Image;
 import 'package:tray_manager/tray_manager.dart';
 

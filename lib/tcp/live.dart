@@ -3,8 +3,8 @@ import 'dart:convert';
 import 'dart:io';
 import 'dart:typed_data';
 
-import 'package:PiliBro/http/init.dart';
-import 'package:PiliBro/services/logger.dart';
+import 'package:PiliPro/http/init.dart';
+import 'package:PiliPro/services/logger.dart';
 import 'package:brotli/brotli.dart';
 import 'package:flutter/foundation.dart' show kDebugMode;
 import 'package:flutter_smart_dialog/flutter_smart_dialog.dart';

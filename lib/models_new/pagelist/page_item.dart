@@ -1,4 +1,4 @@
-import 'package:PiliBro/models_new/video/video_detail/dimension.dart';
+import 'package:PiliPro/models_new/video/video_detail/dimension.dart';
 
 class PageItem {
   int cid;

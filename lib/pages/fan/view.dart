@@ -1,12 +1,12 @@
-import 'package:PiliBro/common/widgets/dialog/dialog.dart';
-import 'package:PiliBro/models_new/follow/list.dart';
-import 'package:PiliBro/pages/fan/controller.dart';
-import 'package:PiliBro/pages/follow_type/view.dart';
-import 'package:PiliBro/pages/follow_type/widgets/item.dart';
-import 'package:PiliBro/pages/share/view.dart' show UserModel;
-import 'package:PiliBro/utils/parse_int.dart';
-import 'package:PiliBro/utils/platform_utils.dart';
-import 'package:PiliBro/utils/utils.dart';
+import 'package:PiliPro/common/widgets/dialog/dialog.dart';
+import 'package:PiliPro/models_new/follow/list.dart';
+import 'package:PiliPro/pages/fan/controller.dart';
+import 'package:PiliPro/pages/follow_type/view.dart';
+import 'package:PiliPro/pages/follow_type/widgets/item.dart';
+import 'package:PiliPro/pages/share/view.dart' show UserModel;
+import 'package:PiliPro/utils/parse_int.dart';
+import 'package:PiliPro/utils/platform_utils.dart';
+import 'package:PiliPro/utils/utils.dart';
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart';
 

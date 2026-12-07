@@ -1,9 +1,9 @@
 import 'dart:async' show Timer;
 import 'dart:math' as math;
 
-import 'package:PiliBro/common/widgets/flutter/vertical_slider.dart';
-import 'package:PiliBro/pages/audio/controller.dart';
-import 'package:PiliBro/utils/storage_pref.dart';
+import 'package:PiliPro/common/widgets/flutter/vertical_slider.dart';
+import 'package:PiliPro/pages/audio/controller.dart';
+import 'package:PiliPro/utils/storage_pref.dart';
 import 'package:flutter/rendering.dart' show RenderProxyBox, BoxHitTestResult;
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart';

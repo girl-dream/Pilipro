@@ -1,8 +1,8 @@
-import 'package:PiliBro/grpc/bilibili/app/im/v1.pb.dart'
+import 'package:PiliPro/grpc/bilibili/app/im/v1.pb.dart'
     show GetImSettingsReply, IMSettingType, Setting;
-import 'package:PiliBro/grpc/im.dart';
-import 'package:PiliBro/http/loading_state.dart';
-import 'package:PiliBro/pages/common/common_data_controller.dart';
+import 'package:PiliPro/grpc/im.dart';
+import 'package:PiliPro/http/loading_state.dart';
+import 'package:PiliPro/pages/common/common_data_controller.dart';
 import 'package:get/get.dart';
 import 'package:protobuf/protobuf.dart' show PbMap;
 

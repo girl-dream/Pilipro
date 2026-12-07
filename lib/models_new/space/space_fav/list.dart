@@ -1,5 +1,5 @@
-import 'package:PiliBro/models/model_owner.dart';
-import 'package:PiliBro/models_new/sub/sub/list.dart';
+import 'package:PiliPro/models/model_owner.dart';
+import 'package:PiliPro/models_new/sub/sub/list.dart';
 
 class SpaceFavItemModel extends SubItemModel {
   int? mediaId;

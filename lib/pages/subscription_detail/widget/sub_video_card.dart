@@ -1,16 +1,16 @@
-import 'package:PiliBro/common/style.dart';
-import 'package:PiliBro/common/widgets/badge.dart';
-import 'package:PiliBro/common/widgets/image/image_save.dart';
-import 'package:PiliBro/common/widgets/image/network_img_layer.dart';
-import 'package:PiliBro/common/widgets/stat/stat.dart';
-import 'package:PiliBro/http/search.dart';
-import 'package:PiliBro/models/common/badge_type.dart';
-import 'package:PiliBro/models/common/stat_type.dart';
-import 'package:PiliBro/models_new/sub/sub_detail/media.dart';
-import 'package:PiliBro/utils/date_utils.dart';
-import 'package:PiliBro/utils/duration_utils.dart';
-import 'package:PiliBro/utils/page_utils.dart';
-import 'package:PiliBro/utils/platform_utils.dart';
+import 'package:PiliPro/common/style.dart';
+import 'package:PiliPro/common/widgets/badge.dart';
+import 'package:PiliPro/common/widgets/image/image_save.dart';
+import 'package:PiliPro/common/widgets/image/network_img_layer.dart';
+import 'package:PiliPro/common/widgets/stat/stat.dart';
+import 'package:PiliPro/http/search.dart';
+import 'package:PiliPro/models/common/badge_type.dart';
+import 'package:PiliPro/models/common/stat_type.dart';
+import 'package:PiliPro/models_new/sub/sub_detail/media.dart';
+import 'package:PiliPro/utils/date_utils.dart';
+import 'package:PiliPro/utils/duration_utils.dart';
+import 'package:PiliPro/utils/page_utils.dart';
+import 'package:PiliPro/utils/platform_utils.dart';
 import 'package:material_ui/material_ui.dart';
 
 // 收藏视频卡片 - 水平布局

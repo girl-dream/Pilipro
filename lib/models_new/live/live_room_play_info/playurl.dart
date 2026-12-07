@@ -1,5 +1,5 @@
-import 'package:PiliBro/models/common/video/base_quality.dart';
-import 'package:PiliBro/models_new/live/live_room_play_info/stream.dart';
+import 'package:PiliPro/models/common/video/base_quality.dart';
+import 'package:PiliPro/models_new/live/live_room_play_info/stream.dart';
 
 class Playurl {
   late List<Stream> stream;

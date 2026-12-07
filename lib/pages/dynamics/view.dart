@@ -1,15 +1,15 @@
-import 'package:PiliBro/common/widgets/scroll_physics.dart' show tabBarView;
-import 'package:PiliBro/http/loading_state.dart';
-import 'package:PiliBro/models/common/dynamic/dynamics_type.dart';
-import 'package:PiliBro/models/common/dynamic/up_panel_position.dart';
-import 'package:PiliBro/models/dynamics/up.dart';
-import 'package:PiliBro/pages/common/common_page.dart';
-import 'package:PiliBro/pages/dynamics/controller.dart';
-import 'package:PiliBro/pages/dynamics/widgets/up_panel.dart';
-import 'package:PiliBro/pages/dynamics_create/view.dart';
-import 'package:PiliBro/pages/dynamics_tab/view.dart';
-import 'package:PiliBro/pages/main/controller.dart';
-import 'package:PiliBro/utils/extension/get_ext.dart';
+import 'package:PiliPro/common/widgets/scroll_physics.dart' show tabBarView;
+import 'package:PiliPro/http/loading_state.dart';
+import 'package:PiliPro/models/common/dynamic/dynamics_type.dart';
+import 'package:PiliPro/models/common/dynamic/up_panel_position.dart';
+import 'package:PiliPro/models/dynamics/up.dart';
+import 'package:PiliPro/pages/common/common_page.dart';
+import 'package:PiliPro/pages/dynamics/controller.dart';
+import 'package:PiliPro/pages/dynamics/widgets/up_panel.dart';
+import 'package:PiliPro/pages/dynamics_create/view.dart';
+import 'package:PiliPro/pages/dynamics_tab/view.dart';
+import 'package:PiliPro/pages/main/controller.dart';
+import 'package:PiliPro/utils/extension/get_ext.dart';
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart' hide DraggableScrollableSheet;
 

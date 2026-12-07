@@ -1,9 +1,9 @@
-import 'package:PiliBro/models/dynamics/result.dart';
-import 'package:PiliBro/pages/dynamics/widgets/additional_panel.dart';
-import 'package:PiliBro/pages/dynamics/widgets/blocked_item.dart';
-import 'package:PiliBro/pages/dynamics/widgets/content_panel.dart';
-import 'package:PiliBro/pages/dynamics/widgets/module_panel.dart';
-import 'package:PiliBro/pages/dynamics/widgets/video_card.dart';
+import 'package:PiliPro/models/dynamics/result.dart';
+import 'package:PiliPro/pages/dynamics/widgets/additional_panel.dart';
+import 'package:PiliPro/pages/dynamics/widgets/blocked_item.dart';
+import 'package:PiliPro/pages/dynamics/widgets/content_panel.dart';
+import 'package:PiliPro/pages/dynamics/widgets/module_panel.dart';
+import 'package:PiliPro/pages/dynamics/widgets/video_card.dart';
 import 'package:material_ui/material_ui.dart';
 
 List<Widget> dynContent(

@@ -1,4 +1,4 @@
-import 'package:PiliBro/utils/parse_string.dart';
+import 'package:PiliPro/utils/parse_string.dart';
 
 class ReservationCardItem {
   int? sid;

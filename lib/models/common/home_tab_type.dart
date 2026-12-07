@@ -1,15 +1,15 @@
-import 'package:PiliBro/models/common/enum_with_label.dart';
-import 'package:PiliBro/pages/common/common_controller.dart';
-import 'package:PiliBro/pages/hot/controller.dart';
-import 'package:PiliBro/pages/hot/view.dart';
-import 'package:PiliBro/pages/live/controller.dart';
-import 'package:PiliBro/pages/live/view.dart';
-import 'package:PiliBro/pages/pgc/controller.dart';
-import 'package:PiliBro/pages/pgc/view.dart';
-import 'package:PiliBro/pages/rank/controller.dart';
-import 'package:PiliBro/pages/rank/view.dart';
-import 'package:PiliBro/pages/rcmd/controller.dart';
-import 'package:PiliBro/pages/rcmd/view.dart';
+import 'package:PiliPro/models/common/enum_with_label.dart';
+import 'package:PiliPro/pages/common/common_controller.dart';
+import 'package:PiliPro/pages/hot/controller.dart';
+import 'package:PiliPro/pages/hot/view.dart';
+import 'package:PiliPro/pages/live/controller.dart';
+import 'package:PiliPro/pages/live/view.dart';
+import 'package:PiliPro/pages/pgc/controller.dart';
+import 'package:PiliPro/pages/pgc/view.dart';
+import 'package:PiliPro/pages/rank/controller.dart';
+import 'package:PiliPro/pages/rank/view.dart';
+import 'package:PiliPro/pages/rcmd/controller.dart';
+import 'package:PiliPro/pages/rcmd/view.dart';
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart';
 

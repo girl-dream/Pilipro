@@ -1,7 +1,7 @@
-import 'package:PiliBro/http/dynamics.dart';
-import 'package:PiliBro/http/loading_state.dart';
-import 'package:PiliBro/models_new/dynamic/dyn_reserve_info/data.dart';
-import 'package:PiliBro/utils/utils.dart';
+import 'package:PiliPro/http/dynamics.dart';
+import 'package:PiliPro/http/loading_state.dart';
+import 'package:PiliPro/models_new/dynamic/dyn_reserve_info/data.dart';
+import 'package:PiliPro/utils/utils.dart';
 import 'package:get/get.dart';
 
 class CreateReserveController extends GetxController {

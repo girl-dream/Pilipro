@@ -1,6 +1,6 @@
-import 'package:PiliBro/utils/bili_device.dart';
-import 'package:PiliBro/utils/platform_utils.dart';
-import 'package:PiliBro/utils/storage_pref.dart';
+import 'package:PiliPro/utils/bili_device.dart';
+import 'package:PiliPro/utils/platform_utils.dart';
+import 'package:PiliPro/utils/storage_pref.dart';
 
 abstract final class BrowserUa {
   static String get platform {

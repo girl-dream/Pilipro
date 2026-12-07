@@ -1,8 +1,8 @@
-import 'package:PiliBro/common/style.dart';
-import 'package:PiliBro/common/widgets/image/network_img_layer.dart';
-import 'package:PiliBro/grpc/bilibili/app/dynamic/v2.pb.dart'
+import 'package:PiliPro/common/style.dart';
+import 'package:PiliPro/common/widgets/image/network_img_layer.dart';
+import 'package:PiliPro/grpc/bilibili/app/dynamic/v2.pb.dart'
     show SectionOpusCollection, OpusCollectionWithCover;
-import 'package:PiliBro/pages/member_opus/widgets/opus_grid.dart';
+import 'package:PiliPro/pages/member_opus/widgets/opus_grid.dart';
 import 'package:get/get_core/src/get_main.dart';
 import 'package:get/get_navigation/src/extension_navigation.dart';
 import 'package:material_ui/material_ui.dart'

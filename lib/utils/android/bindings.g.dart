@@ -185,10 +185,10 @@ final class $Runnable$Type$ extends jni$_.JType<Runnable> {
   String get signature => r'Ljava/lang/Runnable;';
 }
 
-/// from: `org.shubaobao.pilibro.AndroidHelper`
+/// from: `org.shubaobao.PiliPro.AndroidHelper`
 extension type AndroidHelper._(jni$_.JObject _$this) implements jni$_.JObject {
   static final _class = jni$_.JClass.forName(
-    r'org/BroTech/gege/pilibro/AndroidHelper',
+    r'org/BroTech/gege/PiliPro/AndroidHelper',
   );
 
   /// The type which includes information such as the signature of this class.
@@ -931,14 +931,14 @@ final class $AndroidHelper$Type$ extends jni$_.JType<AndroidHelper> {
 
   @jni$_.internal
   @core$_.override
-  String get signature => r'Lorg/BroTech/gege/pilibro/AndroidHelper;';
+  String get signature => r'Lorg/BroTech/gege/PiliPro/AndroidHelper;';
 }
 
-/// from: `org.shubaobao.pilibro.AndroidHelper$ToDart`
+/// from: `org.shubaobao.PiliPro.AndroidHelper$ToDart`
 extension type AndroidHelper$ToDart._(jni$_.JObject _$this)
     implements jni$_.JObject {
   static final _class = jni$_.JClass.forName(
-    r'org/BroTech/gege/pilibro/AndroidHelper$ToDart',
+    r'org/BroTech/gege/PiliPro/AndroidHelper$ToDart',
   );
 
   /// The type which includes information such as the signature of this class.
@@ -983,5 +983,5 @@ final class $AndroidHelper$ToDart$Type$
 
   @jni$_.internal
   @core$_.override
-  String get signature => r'Lorg/BroTech/gege/pilibro/AndroidHelper$ToDart;';
+  String get signature => r'Lorg/BroTech/gege/PiliPro/AndroidHelper$ToDart;';
 }

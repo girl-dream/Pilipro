@@ -1,4 +1,4 @@
-import 'package:PiliBro/models_new/bubble/dyn_list.dart';
+import 'package:PiliPro/models_new/bubble/dyn_list.dart';
 
 class Content {
   String? count;

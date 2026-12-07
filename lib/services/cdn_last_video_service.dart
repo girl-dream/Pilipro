@@ -1,8 +1,8 @@
-import 'package:PiliBro/http/loading_state.dart';
-import 'package:PiliBro/http/video.dart';
-import 'package:PiliBro/models/common/video/video_type.dart';
-import 'package:PiliBro/models/video/play/url.dart';
-import 'package:PiliBro/utils/storage.dart';
+import 'package:PiliPro/http/loading_state.dart';
+import 'package:PiliPro/http/video.dart';
+import 'package:PiliPro/models/common/video/video_type.dart';
+import 'package:PiliPro/models/video/play/url.dart';
+import 'package:PiliPro/utils/storage.dart';
 
 class CdnLastVideoSnapshot {
   const CdnLastVideoSnapshot({

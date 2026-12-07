@@ -1,5 +1,5 @@
-import 'package:PiliBro/models_new/reply/pagination_reply.dart';
-import 'package:PiliBro/utils/extension/iterable_ext.dart';
+import 'package:PiliPro/models_new/reply/pagination_reply.dart';
+import 'package:PiliPro/utils/extension/iterable_ext.dart';
 
 class ReplyCursor {
   bool? isBegin;

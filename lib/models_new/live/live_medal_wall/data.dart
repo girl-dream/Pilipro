@@ -1,4 +1,4 @@
-import 'package:PiliBro/models_new/live/live_medal_wall/item.dart';
+import 'package:PiliPro/models_new/live/live_medal_wall/item.dart';
 
 class MedalWallData {
   List<MedalWallItem>? list;

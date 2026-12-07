@@ -1,10 +1,10 @@
-import 'package:PiliBro/common/assets.dart';
-import 'package:PiliBro/common/style.dart';
-import 'package:PiliBro/common/widgets/badge.dart';
-import 'package:PiliBro/common/widgets/image/network_img_layer.dart';
-import 'package:PiliBro/models/common/badge_type.dart';
-import 'package:PiliBro/models/dynamics/result.dart';
-import 'package:PiliBro/utils/extension/num_ext.dart';
+import 'package:PiliPro/common/assets.dart';
+import 'package:PiliPro/common/style.dart';
+import 'package:PiliPro/common/widgets/badge.dart';
+import 'package:PiliPro/common/widgets/image/network_img_layer.dart';
+import 'package:PiliPro/models/common/badge_type.dart';
+import 'package:PiliPro/models/dynamics/result.dart';
+import 'package:PiliPro/utils/extension/num_ext.dart';
 import 'package:material_ui/material_ui.dart';
 
 Widget liveRcmdPanel(

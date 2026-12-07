@@ -1,7 +1,7 @@
-import 'package:PiliBro/grpc/bilibili/community/service/dm/v1.pb.dart';
-import 'package:PiliBro/grpc/grpc_req.dart';
-import 'package:PiliBro/grpc/url.dart';
-import 'package:PiliBro/http/loading_state.dart';
+import 'package:PiliPro/grpc/bilibili/community/service/dm/v1.pb.dart';
+import 'package:PiliPro/grpc/grpc_req.dart';
+import 'package:PiliPro/grpc/url.dart';
+import 'package:PiliPro/http/loading_state.dart';
 import 'package:fixnum/fixnum.dart';
 
 abstract final class DmGrpc {

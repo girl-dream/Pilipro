@@ -1,9 +1,9 @@
-import 'package:PiliBro/models_new/download/bili_download_entry_info.dart';
-import 'package:PiliBro/models_new/download/download_info.dart';
-import 'package:PiliBro/pages/common/multi_select/base.dart';
-import 'package:PiliBro/services/download/download_service.dart';
-import 'package:PiliBro/utils/extension/iterable_ext.dart';
-import 'package:PiliBro/utils/page_utils.dart';
+import 'package:PiliPro/models_new/download/bili_download_entry_info.dart';
+import 'package:PiliPro/models_new/download/download_info.dart';
+import 'package:PiliPro/pages/common/multi_select/base.dart';
+import 'package:PiliPro/services/download/download_service.dart';
+import 'package:PiliPro/utils/extension/iterable_ext.dart';
+import 'package:PiliPro/utils/page_utils.dart';
 import 'package:flutter_smart_dialog/flutter_smart_dialog.dart';
 import 'package:material_ui/material_ui.dart';
 

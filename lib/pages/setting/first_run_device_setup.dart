@@ -1,8 +1,8 @@
-import 'package:PiliBro/pages/setting/tv_remote_setup.dart';
-import 'package:PiliBro/utils/device_form_factor_platform.dart';
-import 'package:PiliBro/utils/device_presets.dart';
-import 'package:PiliBro/utils/device_utils.dart';
-import 'package:PiliBro/utils/storage.dart';
+import 'package:PiliPro/pages/setting/tv_remote_setup.dart';
+import 'package:PiliPro/utils/device_form_factor_platform.dart';
+import 'package:PiliPro/utils/device_presets.dart';
+import 'package:PiliPro/utils/device_utils.dart';
+import 'package:PiliPro/utils/storage.dart';
 import 'package:flutter/services.dart' show KeyEvent, PlatformException;
 import 'package:flutter/widgets.dart' show FocusManager, KeyEventResult;
 import 'package:material_ui/material_ui.dart';

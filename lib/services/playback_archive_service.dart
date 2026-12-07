@@ -3,9 +3,9 @@ import 'dart:convert';
 import 'dart:io';
 import 'dart:isolate' show Isolate;
 
-import 'package:PiliBro/services/playback_stats_service.dart';
-import 'package:PiliBro/services/watch_log_service.dart';
-import 'package:PiliBro/utils/storage.dart';
+import 'package:PiliPro/services/playback_stats_service.dart';
+import 'package:PiliPro/services/watch_log_service.dart';
+import 'package:PiliPro/utils/storage.dart';
 import 'package:hive_ce/hive.dart';
 
 /// Cold storage: never opened by the normal playback/statistics path.

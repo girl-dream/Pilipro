@@ -1,14 +1,14 @@
-import 'package:PiliBro/common/widgets/custom_icon.dart';
-import 'package:PiliBro/models/common/dynamic/dynamics_type.dart';
-import 'package:PiliBro/models/dynamics/result.dart'
+import 'package:PiliPro/common/widgets/custom_icon.dart';
+import 'package:PiliPro/models/common/dynamic/dynamics_type.dart';
+import 'package:PiliPro/models/dynamics/result.dart'
     show DynamicsDataModel, ItemModulesModel;
-import 'package:PiliBro/pages/dynamics/widgets/video_card.dart';
-import 'package:PiliBro/pages/main/controller.dart';
-import 'package:PiliBro/pages/setting/models/model.dart';
-import 'package:PiliBro/pages/setting/widgets/select_dialog.dart';
-import 'package:PiliBro/utils/storage.dart';
-import 'package:PiliBro/utils/storage_key.dart';
-import 'package:PiliBro/utils/storage_pref.dart';
+import 'package:PiliPro/pages/dynamics/widgets/video_card.dart';
+import 'package:PiliPro/pages/main/controller.dart';
+import 'package:PiliPro/pages/setting/models/model.dart';
+import 'package:PiliPro/pages/setting/widgets/select_dialog.dart';
+import 'package:PiliPro/utils/storage.dart';
+import 'package:PiliPro/utils/storage_key.dart';
+import 'package:PiliPro/utils/storage_pref.dart';
 import 'package:flutter/services.dart' show FilteringTextInputFormatter;
 import 'package:flutter_smart_dialog/flutter_smart_dialog.dart';
 import 'package:get/get.dart';

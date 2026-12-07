@@ -1,46 +1,46 @@
 import 'dart:async' show unawaited;
 import 'dart:io';
 
-import 'package:PiliBro/build_config.dart';
-import 'package:PiliBro/common/constants.dart';
-import 'package:PiliBro/common/widgets/back_detector.dart';
-import 'package:PiliBro/common/widgets/custom_toast.dart';
-import 'package:PiliBro/common/widgets/route_aware_mixin.dart';
-import 'package:PiliBro/common/widgets/scale_app.dart';
-import 'package:PiliBro/common/widgets/scroll_behavior.dart';
-import 'package:PiliBro/http/init.dart';
-import 'package:PiliBro/models/common/theme/theme_color_type.dart';
-import 'package:PiliBro/pages/setting/first_run_device_setup.dart';
-import 'package:PiliBro/plugin/pl_player/utils/fullscreen.dart';
-import 'package:PiliBro/router/app_pages.dart';
-import 'package:PiliBro/services/account_service.dart';
-import 'package:PiliBro/services/download/download_service.dart';
-import 'package:PiliBro/services/logger.dart';
-import 'package:PiliBro/services/playback_stats_service.dart';
-import 'package:PiliBro/services/playback_archive_service.dart';
-import 'package:PiliBro/services/service_locator.dart';
-import 'package:PiliBro/services/traffic_stats_service.dart';
-import 'package:PiliBro/utils/bili_session.dart';
-import 'package:PiliBro/utils/cache_manager.dart';
-import 'package:PiliBro/utils/connectivity_utils.dart';
-import 'package:PiliBro/utils/date_utils.dart';
-import 'package:PiliBro/utils/desktop/calc_window_position.dart';
-import 'package:PiliBro/utils/device_utils.dart';
-import 'package:PiliBro/utils/extension/core_palettes_ext.dart';
-import 'package:PiliBro/utils/extension/theme_ext.dart';
-import 'package:PiliBro/utils/font_utils.dart';
-import 'package:PiliBro/utils/ios/pip_helper.dart';
-import 'package:PiliBro/utils/json_file_handler.dart';
-import 'package:PiliBro/utils/max_screen_size.dart';
-import 'package:PiliBro/utils/orientation_policy.dart';
-import 'package:PiliBro/utils/path_utils.dart';
-import 'package:PiliBro/utils/platform_utils.dart';
-import 'package:PiliBro/utils/request_utils.dart';
-import 'package:PiliBro/utils/storage.dart';
-import 'package:PiliBro/utils/storage_key.dart';
-import 'package:PiliBro/utils/storage_pref.dart';
-import 'package:PiliBro/utils/theme_utils.dart';
-import 'package:PiliBro/utils/utils.dart';
+import 'package:PiliPro/build_config.dart';
+import 'package:PiliPro/common/constants.dart';
+import 'package:PiliPro/common/widgets/back_detector.dart';
+import 'package:PiliPro/common/widgets/custom_toast.dart';
+import 'package:PiliPro/common/widgets/route_aware_mixin.dart';
+import 'package:PiliPro/common/widgets/scale_app.dart';
+import 'package:PiliPro/common/widgets/scroll_behavior.dart';
+import 'package:PiliPro/http/init.dart';
+import 'package:PiliPro/models/common/theme/theme_color_type.dart';
+import 'package:PiliPro/pages/setting/first_run_device_setup.dart';
+import 'package:PiliPro/plugin/pl_player/utils/fullscreen.dart';
+import 'package:PiliPro/router/app_pages.dart';
+import 'package:PiliPro/services/account_service.dart';
+import 'package:PiliPro/services/download/download_service.dart';
+import 'package:PiliPro/services/logger.dart';
+import 'package:PiliPro/services/playback_stats_service.dart';
+import 'package:PiliPro/services/playback_archive_service.dart';
+import 'package:PiliPro/services/service_locator.dart';
+import 'package:PiliPro/services/traffic_stats_service.dart';
+import 'package:PiliPro/utils/bili_session.dart';
+import 'package:PiliPro/utils/cache_manager.dart';
+import 'package:PiliPro/utils/connectivity_utils.dart';
+import 'package:PiliPro/utils/date_utils.dart';
+import 'package:PiliPro/utils/desktop/calc_window_position.dart';
+import 'package:PiliPro/utils/device_utils.dart';
+import 'package:PiliPro/utils/extension/core_palettes_ext.dart';
+import 'package:PiliPro/utils/extension/theme_ext.dart';
+import 'package:PiliPro/utils/font_utils.dart';
+import 'package:PiliPro/utils/ios/pip_helper.dart';
+import 'package:PiliPro/utils/json_file_handler.dart';
+import 'package:PiliPro/utils/max_screen_size.dart';
+import 'package:PiliPro/utils/orientation_policy.dart';
+import 'package:PiliPro/utils/path_utils.dart';
+import 'package:PiliPro/utils/platform_utils.dart';
+import 'package:PiliPro/utils/request_utils.dart';
+import 'package:PiliPro/utils/storage.dart';
+import 'package:PiliPro/utils/storage_key.dart';
+import 'package:PiliPro/utils/storage_pref.dart';
+import 'package:PiliPro/utils/theme_utils.dart';
+import 'package:PiliPro/utils/utils.dart';
 import 'package:catcher_2/catcher_2.dart';
 import 'package:collection/collection.dart';
 import 'package:dynamic_color/dynamic_color.dart' show DynamicColorPlugin;
@@ -188,6 +188,9 @@ void main() async {
       });
     }
   } else if (Platform.isWindows) {
+    // Windows 上启用 SMTC：复用项目统一的 VideoPlayerServiceHandler，
+    // 播放控制/媒体信息/进度已由各 controller 接好，此处只需激活服务。
+    await setupServiceLocator();
     if (await WebViewEnvironment.getAvailableVersion() != null) {
       webViewEnvironment = await WebViewEnvironment.create(
         settings: WebViewEnvironmentSettings(

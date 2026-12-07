@@ -1,8 +1,8 @@
-import 'package:PiliBro/common/widgets/scaffold/simple_scaffold.dart';
-import 'package:PiliBro/common/widgets/time_picker.dart';
-import 'package:PiliBro/pages/dynamics_create_reserve/controller.dart';
-import 'package:PiliBro/utils/date_utils.dart';
-import 'package:PiliBro/utils/utils.dart';
+import 'package:PiliPro/common/widgets/scaffold/simple_scaffold.dart';
+import 'package:PiliPro/common/widgets/time_picker.dart';
+import 'package:PiliPro/pages/dynamics_create_reserve/controller.dart';
+import 'package:PiliPro/utils/date_utils.dart';
+import 'package:PiliPro/utils/utils.dart';
 import 'package:flutter/services.dart'
     show TextInputFormatter, LengthLimitingTextInputFormatter;
 import 'package:flutter_smart_dialog/flutter_smart_dialog.dart';

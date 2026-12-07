@@ -1,13 +1,13 @@
-import 'package:PiliBro/common/style.dart';
-import 'package:PiliBro/common/widgets/badge.dart';
-import 'package:PiliBro/common/widgets/button/icon_button.dart';
-import 'package:PiliBro/common/widgets/image/network_img_layer.dart';
-import 'package:PiliBro/common/widgets/select_mask.dart';
-import 'package:PiliBro/models/common/badge_type.dart';
-import 'package:PiliBro/models_new/fav/fav_pgc/list.dart';
-import 'package:PiliBro/pages/common/multi_select/base.dart';
-import 'package:PiliBro/utils/page_utils.dart';
-import 'package:PiliBro/utils/platform_utils.dart';
+import 'package:PiliPro/common/style.dart';
+import 'package:PiliPro/common/widgets/badge.dart';
+import 'package:PiliPro/common/widgets/button/icon_button.dart';
+import 'package:PiliPro/common/widgets/image/network_img_layer.dart';
+import 'package:PiliPro/common/widgets/select_mask.dart';
+import 'package:PiliPro/models/common/badge_type.dart';
+import 'package:PiliPro/models_new/fav/fav_pgc/list.dart';
+import 'package:PiliPro/pages/common/multi_select/base.dart';
+import 'package:PiliPro/utils/page_utils.dart';
+import 'package:PiliPro/utils/platform_utils.dart';
 import 'package:material_ui/material_ui.dart';
 
 class FavPgcItem extends StatelessWidget {

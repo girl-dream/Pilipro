@@ -1,7 +1,7 @@
-import 'package:PiliBro/models/model_avatar.dart';
-import 'package:PiliBro/models_new/article/article_view/ops.dart';
-import 'package:PiliBro/models_new/article/article_view/opus.dart';
-import 'package:PiliBro/utils/extension/iterable_ext.dart';
+import 'package:PiliPro/models/model_avatar.dart';
+import 'package:PiliPro/models_new/article/article_view/ops.dart';
+import 'package:PiliPro/models_new/article/article_view/opus.dart';
+import 'package:PiliPro/utils/extension/iterable_ext.dart';
 
 class ArticleViewData {
   int? id;

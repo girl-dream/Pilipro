@@ -96,7 +96,7 @@ class PathProviderWindows extends PathProviderPlatform {
     if (directory.path.length <= MAX_PATH) {
       if (!directory.existsSync()) {
         final Directory oldDirectory =
-            Directory(path.join(baseDir, 'com.example', 'pilibro'));
+            Directory(path.join(baseDir, 'com.example', 'PiliPro'));
         if (oldDirectory.existsSync()) {
           // Both locations are beneath RoamingAppData, so rename moves the data
           // directory rather than copying it. Create only the new parent path.

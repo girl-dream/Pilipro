@@ -1,14 +1,14 @@
-import 'package:PiliBro/common/widgets/dialog/dialog.dart';
-import 'package:PiliBro/http/black.dart';
-import 'package:PiliBro/http/loading_state.dart';
-import 'package:PiliBro/http/video.dart';
-import 'package:PiliBro/models_new/blacklist/data.dart';
-import 'package:PiliBro/models_new/blacklist/list.dart';
-import 'package:PiliBro/pages/common/common_list_controller.dart';
-import 'package:PiliBro/utils/accounts.dart';
-import 'package:PiliBro/utils/extension/num_ext.dart';
-import 'package:PiliBro/utils/global_data.dart';
-import 'package:PiliBro/utils/storage_pref.dart';
+import 'package:PiliPro/common/widgets/dialog/dialog.dart';
+import 'package:PiliPro/http/black.dart';
+import 'package:PiliPro/http/loading_state.dart';
+import 'package:PiliPro/http/video.dart';
+import 'package:PiliPro/models_new/blacklist/data.dart';
+import 'package:PiliPro/models_new/blacklist/list.dart';
+import 'package:PiliPro/pages/common/common_list_controller.dart';
+import 'package:PiliPro/utils/accounts.dart';
+import 'package:PiliPro/utils/extension/num_ext.dart';
+import 'package:PiliPro/utils/global_data.dart';
+import 'package:PiliPro/utils/storage_pref.dart';
 import 'package:flutter_smart_dialog/flutter_smart_dialog.dart';
 import 'package:material_ui/material_ui.dart';
 

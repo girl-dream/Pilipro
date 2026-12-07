@@ -1,8 +1,8 @@
-import 'package:PiliBro/models/common/badge_type.dart';
-import 'package:PiliBro/models/common/episode_panel_type.dart';
-import 'package:PiliBro/models/common/pgc_episode_type.dart';
-import 'package:PiliBro/models_new/video/video_detail/arc.dart';
-import 'package:PiliBro/models_new/video/video_detail/page.dart';
+import 'package:PiliPro/models/common/badge_type.dart';
+import 'package:PiliPro/models/common/episode_panel_type.dart';
+import 'package:PiliPro/models/common/pgc_episode_type.dart';
+import 'package:PiliPro/models_new/video/video_detail/arc.dart';
+import 'package:PiliPro/models_new/video/video_detail/page.dart';
 
 typedef ShowEpisodes = void Function({
   required EpisodeType? type,

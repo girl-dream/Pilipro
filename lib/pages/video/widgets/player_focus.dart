@@ -2,13 +2,13 @@ import 'dart:async';
 import 'dart:io' show exit, Platform;
 import 'dart:math' as math;
 
-import 'package:PiliBro/pages/common/common_intro_controller.dart';
-import 'package:PiliBro/pages/video/introduction/ugc/controller.dart';
-import 'package:PiliBro/plugin/pl_player/controller.dart';
-import 'package:PiliBro/services/playback_stats_service.dart';
-import 'package:PiliBro/utils/platform_utils.dart';
-import 'package:PiliBro/utils/storage.dart';
-import 'package:PiliBro/utils/storage_key.dart';
+import 'package:PiliPro/pages/common/common_intro_controller.dart';
+import 'package:PiliPro/pages/video/introduction/ugc/controller.dart';
+import 'package:PiliPro/plugin/pl_player/controller.dart';
+import 'package:PiliPro/services/playback_stats_service.dart';
+import 'package:PiliPro/utils/platform_utils.dart';
+import 'package:PiliPro/utils/storage.dart';
+import 'package:PiliPro/utils/storage_key.dart';
 import 'package:collection/collection.dart';
 import 'package:flutter/services.dart'
     show KeyDownEvent, KeyUpEvent, LogicalKeyboardKey, HardwareKeyboard;

@@ -1,9 +1,9 @@
-import 'package:PiliBro/common/widgets/loading_widget/http_error.dart';
-import 'package:PiliBro/common/widgets/loading_widget/loading_widget.dart';
-import 'package:PiliBro/common/widgets/scaffold/simple_scaffold.dart';
-import 'package:PiliBro/http/loading_state.dart';
-import 'package:PiliBro/pages/log_table/controller.dart';
-import 'package:PiliBro/utils/extension/widget_ext.dart';
+import 'package:PiliPro/common/widgets/loading_widget/http_error.dart';
+import 'package:PiliPro/common/widgets/loading_widget/loading_widget.dart';
+import 'package:PiliPro/common/widgets/scaffold/simple_scaffold.dart';
+import 'package:PiliPro/http/loading_state.dart';
+import 'package:PiliPro/pages/log_table/controller.dart';
+import 'package:PiliPro/utils/extension/widget_ext.dart';
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart';
 

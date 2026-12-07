@@ -58,12 +58,12 @@
             cd ..
             ln -sf ./build/ios/Build/Products/Release-iphoneos Payload
             find Payload/Runner.app/Frameworks -type d -name "*.framework" -exec codesign --force --sign - --preserve-metadata=identifier,entitlements {} \;
-            zip -r9 "PiliBro_ios_${{ env.version }}.ipa" Payload/Runner.app
+            zip -r9 "PiliPro_ios_${{ env.version }}.ipa" Payload/Runner.app
 
         - name: Upload iOS
           uses: actions/upload-artifact@v7
           with:
             name: release-ios
-            path: PiliBro_ios_*.ipa
+            path: PiliPro_ios_*.ipa
             if-no-files-found: error
             retention-days: 7

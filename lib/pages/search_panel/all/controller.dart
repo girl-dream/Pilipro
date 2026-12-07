@@ -1,7 +1,7 @@
-import 'package:PiliBro/http/loading_state.dart';
-import 'package:PiliBro/models/search/result.dart';
-import 'package:PiliBro/models/search/search_esports.dart';
-import 'package:PiliBro/pages/search_panel/video/controller.dart';
+import 'package:PiliPro/http/loading_state.dart';
+import 'package:PiliPro/models/search/result.dart';
+import 'package:PiliPro/models/search/search_esports.dart';
+import 'package:PiliPro/pages/search_panel/video/controller.dart';
 
 class SearchAllController extends SearchVideoController with SearchVideoMixin {
   SearchAllController({

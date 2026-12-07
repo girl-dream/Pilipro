@@ -1,4 +1,4 @@
-import 'package:PiliBro/utils/extension/num_ext.dart';
+import 'package:PiliPro/utils/extension/num_ext.dart';
 import 'package:material_ui/material_ui.dart';
 
 class SliderDialog extends StatefulWidget {

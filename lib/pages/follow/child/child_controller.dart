@@ -1,11 +1,11 @@
-import 'package:PiliBro/http/follow.dart';
-import 'package:PiliBro/http/loading_state.dart';
-import 'package:PiliBro/http/member.dart';
-import 'package:PiliBro/http/user.dart';
-import 'package:PiliBro/models_new/follow/data.dart';
-import 'package:PiliBro/models_new/follow/list.dart';
-import 'package:PiliBro/pages/common/common_list_controller.dart';
-import 'package:PiliBro/pages/follow/controller.dart';
+import 'package:PiliPro/http/follow.dart';
+import 'package:PiliPro/http/loading_state.dart';
+import 'package:PiliPro/http/member.dart';
+import 'package:PiliPro/http/user.dart';
+import 'package:PiliPro/models_new/follow/data.dart';
+import 'package:PiliPro/models_new/follow/list.dart';
+import 'package:PiliPro/pages/common/common_list_controller.dart';
+import 'package:PiliPro/pages/follow/controller.dart';
 import 'package:get/get.dart';
 
 class FollowChildController

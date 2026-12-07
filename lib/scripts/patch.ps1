@@ -16,7 +16,7 @@ $BottomSheetAndroidPatch = "lib/scripts/bottom_sheet_android.patch"
 
 # Upstream issue #1906
 $BottomSheetIOSFlutterPatch = "lib/scripts/bottom_sheet_ios_flutter.patch"
-$BottomSheetIOSPiliBroPatch = "lib/scripts/bottom_sheet_ios_pilibro.patch"
+$BottomSheetIOSPiliProPatch = "lib/scripts/bottom_sheet_ios_PiliPro.patch"
 
 # Upstream issue #1662
 # handle bottom scroll event
@@ -106,9 +106,9 @@ $GeetestIOSPatch = "lib/scripts/geetest_ios.patch"
 $DoubleTapGesturePatch = "lib/scripts/double_tap_gesture.patch"
 
 if ($platform.ToLower() -eq "ios") {
-    git apply $BottomSheetIOSPiliBroPatch
+    git apply $BottomSheetIOSPiliProPatch
     if ($LASTEXITCODE -eq 0) {
-        Write-Host "$BottomSheetIOSPiliBroPatch applied"
+        Write-Host "$BottomSheetIOSPiliProPatch applied"
     } else {
         throw "$LASTEXITCODE"
     }

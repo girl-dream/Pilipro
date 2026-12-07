@@ -1,5 +1,5 @@
-import 'package:PiliBro/models_new/space/space_season_series/page.dart';
-import 'package:PiliBro/models_new/space/space_season_series/season.dart';
+import 'package:PiliPro/models_new/space/space_season_series/page.dart';
+import 'package:PiliPro/models_new/space/space_season_series/season.dart';
 
 class SpaceSsData {
   SpaceSsPage? page;

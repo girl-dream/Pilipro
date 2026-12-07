@@ -1,8 +1,8 @@
-import 'package:PiliBro/common/widgets/pair.dart';
-import 'package:PiliBro/common/widgets/reorder_mixin.dart';
-import 'package:PiliBro/common/widgets/scaffold/simple_scaffold.dart';
-import 'package:PiliBro/models/common/enum_with_label.dart';
-import 'package:PiliBro/utils/storage.dart';
+import 'package:PiliPro/common/widgets/pair.dart';
+import 'package:PiliPro/common/widgets/reorder_mixin.dart';
+import 'package:PiliPro/common/widgets/scaffold/simple_scaffold.dart';
+import 'package:PiliPro/models/common/enum_with_label.dart';
+import 'package:PiliPro/utils/storage.dart';
 import 'package:flutter_smart_dialog/flutter_smart_dialog.dart';
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart';

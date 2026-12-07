@@ -1,5 +1,5 @@
-import 'package:PiliBro/utils/extension/iterable_ext.dart';
-import 'package:PiliBro/utils/parse_int.dart';
+import 'package:PiliPro/utils/extension/iterable_ext.dart';
+import 'package:PiliPro/utils/parse_int.dart';
 
 class SimpleVoteInfo {
   int? choiceCnt;

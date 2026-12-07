@@ -1,8 +1,8 @@
-import 'package:PiliBro/common/widgets/badge.dart';
-import 'package:PiliBro/common/widgets/image/network_img_layer.dart';
-import 'package:PiliBro/models/common/badge_type.dart';
-import 'package:PiliBro/models_new/space/space_shop/item.dart';
-import 'package:PiliBro/utils/extension/theme_ext.dart';
+import 'package:PiliPro/common/widgets/badge.dart';
+import 'package:PiliPro/common/widgets/image/network_img_layer.dart';
+import 'package:PiliPro/models/common/badge_type.dart';
+import 'package:PiliPro/models_new/space/space_shop/item.dart';
+import 'package:PiliPro/utils/extension/theme_ext.dart';
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart';
 

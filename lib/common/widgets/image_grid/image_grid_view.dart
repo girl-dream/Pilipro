@@ -1,38 +1,38 @@
 /*
- * This file is part of PiliBro
+ * This file is part of PiliPro
  *
- * PiliBro is free software: you can redistribute it and/or modify
+ * PiliPro is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
  * the Free Software Foundation, either version 3 of the License, or
  * (at your option) any later version.
  *
- * PiliBro is distributed in the hope that it will be useful,
+ * PiliPro is distributed in the hope that it will be useful,
  * but WITHOUT ANY WARRANTY; without even the implied warranty of
  * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
  * GNU General Public License for more details.
  *
  * You should have received a copy of the GNU General Public License
- * along with PiliBro.  If not, see <https://www.gnu.org/licenses/>.
+ * along with PiliPro.  If not, see <https://www.gnu.org/licenses/>.
  */
 
 import 'dart:io' show Platform;
 
-import 'package:PiliBro/common/assets.dart';
-import 'package:PiliBro/common/style.dart';
-import 'package:PiliBro/common/widgets/badge.dart';
-import 'package:PiliBro/common/widgets/image/network_img_layer.dart';
-import 'package:PiliBro/common/widgets/image_grid/image_grid_builder.dart';
-import 'package:PiliBro/common/widgets/image_viewer/gallery_viewer.dart';
-import 'package:PiliBro/common/widgets/scaffold/mini_scaffold.dart';
-import 'package:PiliBro/models/common/image_preview_type.dart';
-import 'package:PiliBro/utils/extension/context_ext.dart';
-import 'package:PiliBro/utils/extension/num_ext.dart';
-import 'package:PiliBro/utils/extension/size_ext.dart';
-import 'package:PiliBro/utils/global_data.dart';
-import 'package:PiliBro/utils/image_utils.dart';
-import 'package:PiliBro/utils/page_utils.dart';
-import 'package:PiliBro/utils/platform_utils.dart';
-import 'package:PiliBro/utils/storage_pref.dart';
+import 'package:PiliPro/common/assets.dart';
+import 'package:PiliPro/common/style.dart';
+import 'package:PiliPro/common/widgets/badge.dart';
+import 'package:PiliPro/common/widgets/image/network_img_layer.dart';
+import 'package:PiliPro/common/widgets/image_grid/image_grid_builder.dart';
+import 'package:PiliPro/common/widgets/image_viewer/gallery_viewer.dart';
+import 'package:PiliPro/common/widgets/scaffold/mini_scaffold.dart';
+import 'package:PiliPro/models/common/image_preview_type.dart';
+import 'package:PiliPro/utils/extension/context_ext.dart';
+import 'package:PiliPro/utils/extension/num_ext.dart';
+import 'package:PiliPro/utils/extension/size_ext.dart';
+import 'package:PiliPro/utils/global_data.dart';
+import 'package:PiliPro/utils/image_utils.dart';
+import 'package:PiliPro/utils/page_utils.dart';
+import 'package:PiliPro/utils/platform_utils.dart';
+import 'package:PiliPro/utils/storage_pref.dart';
 import 'package:flutter/services.dart' show HapticFeedback;
 import 'package:get/get_core/src/get_main.dart';
 import 'package:get/get_navigation/src/extension_navigation.dart';

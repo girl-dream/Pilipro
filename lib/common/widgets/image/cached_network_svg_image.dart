@@ -2,7 +2,7 @@
 
 import 'dart:developer';
 
-import 'package:PiliBro/utils/cache_manager.dart';
+import 'package:PiliPro/utils/cache_manager.dart';
 import 'package:flutter/foundation.dart' show kDebugMode;
 import 'package:flutter/scheduler.dart';
 import 'package:flutter_svg/flutter_svg.dart';

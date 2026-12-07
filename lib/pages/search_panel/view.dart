@@ -1,9 +1,9 @@
-import 'package:PiliBro/common/widgets/flutter/refresh_indicator.dart';
-import 'package:PiliBro/common/widgets/loading_widget/http_error.dart';
-import 'package:PiliBro/http/loading_state.dart';
-import 'package:PiliBro/models/common/search/search_type.dart';
-import 'package:PiliBro/models/search/result.dart';
-import 'package:PiliBro/pages/search_panel/controller.dart';
+import 'package:PiliPro/common/widgets/flutter/refresh_indicator.dart';
+import 'package:PiliPro/common/widgets/loading_widget/http_error.dart';
+import 'package:PiliPro/http/loading_state.dart';
+import 'package:PiliPro/models/common/search/search_type.dart';
+import 'package:PiliPro/models/search/result.dart';
+import 'package:PiliPro/pages/search_panel/controller.dart';
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart';
 

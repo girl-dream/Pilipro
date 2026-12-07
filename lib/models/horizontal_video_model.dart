@@ -1,5 +1,5 @@
-import 'package:PiliBro/models/model_video.dart';
-import 'package:PiliBro/models_new/video/video_detail/dimension.dart';
+import 'package:PiliPro/models/model_video.dart';
+import 'package:PiliPro/models_new/video/video_detail/dimension.dart';
 
 abstract class HorizontalVideoModel extends BaseVideoItemModel {
   bool? isPugv;

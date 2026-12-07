@@ -1,7 +1,7 @@
-import 'package:PiliBro/grpc/bilibili/main/community/reply/v1.pb.dart'
+import 'package:PiliPro/grpc/bilibili/main/community/reply/v1.pb.dart'
     show VoteCard;
-import 'package:PiliBro/pages/dynamics/widgets/vote.dart';
-import 'package:PiliBro/utils/num_utils.dart';
+import 'package:PiliPro/pages/dynamics/widgets/vote.dart';
+import 'package:PiliPro/utils/num_utils.dart';
 import 'package:material_ui/material_ui.dart';
 
 Widget buildVoteCard(

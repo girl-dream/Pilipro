@@ -1,7 +1,7 @@
-import 'package:PiliBro/common/style.dart';
-import 'package:PiliBro/utils/extension/theme_ext.dart';
-import 'package:PiliBro/utils/font_utils.dart';
-import 'package:PiliBro/utils/storage_pref.dart';
+import 'package:PiliPro/common/style.dart';
+import 'package:PiliPro/utils/extension/theme_ext.dart';
+import 'package:PiliPro/utils/font_utils.dart';
+import 'package:PiliPro/utils/storage_pref.dart';
 import 'package:cupertino_ui/cupertino_ui.dart' show CupertinoThemeData;
 import 'package:flutter/foundation.dart' show PlatformDispatcher;
 import 'package:material_ui/material_ui.dart';

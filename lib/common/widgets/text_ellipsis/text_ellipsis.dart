@@ -1,5 +1,5 @@
-import 'package:PiliBro/common/widgets/flutter/text/text.dart';
-import 'package:PiliBro/common/widgets/text_ellipsis/rich_text_ellipsis.dart';
+import 'package:PiliPro/common/widgets/flutter/text/text.dart';
+import 'package:PiliPro/common/widgets/text_ellipsis/rich_text_ellipsis.dart';
 import 'package:material_ui/material_ui.dart';
 
 class TextEllipsis extends BaseText {

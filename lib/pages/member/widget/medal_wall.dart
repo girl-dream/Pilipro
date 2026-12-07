@@ -1,12 +1,12 @@
-import 'package:PiliBro/common/assets.dart';
-import 'package:PiliBro/common/widgets/image/network_img_layer.dart';
-import 'package:PiliBro/common/widgets/pendant_avatar.dart';
-import 'package:PiliBro/models_new/live/live_medal_wall/data.dart';
-import 'package:PiliBro/pages/member/widget/medal_widget.dart';
-import 'package:PiliBro/utils/app_scheme.dart';
-import 'package:PiliBro/utils/extension/num_ext.dart';
-import 'package:PiliBro/utils/extension/theme_ext.dart';
-import 'package:PiliBro/utils/page_utils.dart';
+import 'package:PiliPro/common/assets.dart';
+import 'package:PiliPro/common/widgets/image/network_img_layer.dart';
+import 'package:PiliPro/common/widgets/pendant_avatar.dart';
+import 'package:PiliPro/models_new/live/live_medal_wall/data.dart';
+import 'package:PiliPro/pages/member/widget/medal_widget.dart';
+import 'package:PiliPro/utils/app_scheme.dart';
+import 'package:PiliPro/utils/extension/num_ext.dart';
+import 'package:PiliPro/utils/extension/theme_ext.dart';
+import 'package:PiliPro/utils/page_utils.dart';
 import 'package:material_ui/material_ui.dart';
 
 class MedalWall extends StatelessWidget {

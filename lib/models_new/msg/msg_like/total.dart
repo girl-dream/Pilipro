@@ -1,5 +1,5 @@
-import 'package:PiliBro/models_new/msg/msg_like/cursor.dart';
-import 'package:PiliBro/models_new/msg/msg_like/item.dart';
+import 'package:PiliPro/models_new/msg/msg_like/cursor.dart';
+import 'package:PiliPro/models_new/msg/msg_like/item.dart';
 
 class Total {
   Cursor? cursor;

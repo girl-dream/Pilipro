@@ -1,4 +1,4 @@
-import 'package:PiliBro/utils/bili_device.dart';
+import 'package:PiliPro/utils/bili_device.dart';
 
 /// 首页推荐来源。设置里存一个整数：低 3 位依次是 Web、手机、平板勾没勾，
 /// 往上三个字节依次是三者的权重（1～255）

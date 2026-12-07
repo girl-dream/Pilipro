@@ -1,12 +1,12 @@
 import 'dart:async';
 import 'dart:math' show max, min;
 
-import 'package:PiliBro/pages/video/controller.dart';
-import 'package:PiliBro/plugin/pl_player/models/play_status.dart';
-import 'package:PiliBro/services/playback_stats_service.dart';
-import 'package:PiliBro/services/service_locator.dart';
-import 'package:PiliBro/utils/platform_utils.dart';
-import 'package:PiliBro/utils/storage.dart';
+import 'package:PiliPro/pages/video/controller.dart';
+import 'package:PiliPro/plugin/pl_player/models/play_status.dart';
+import 'package:PiliPro/services/playback_stats_service.dart';
+import 'package:PiliPro/services/service_locator.dart';
+import 'package:PiliPro/utils/platform_utils.dart';
+import 'package:PiliPro/utils/storage.dart';
 import 'package:flutter/gestures.dart' show PointerScrollEvent;
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart';

@@ -1,4 +1,4 @@
-import 'package:PiliBro/main.dart';
+import 'package:PiliPro/main.dart';
 import 'package:get/get.dart';
 
 extension GetExt on GetInterface {

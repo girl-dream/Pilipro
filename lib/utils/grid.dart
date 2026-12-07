@@ -1,8 +1,8 @@
 import 'dart:math';
 
-import 'package:PiliBro/common/skeleton/video_card_h.dart';
-import 'package:PiliBro/common/sliver_single_child_delegate.dart';
-import 'package:PiliBro/utils/storage_pref.dart';
+import 'package:PiliPro/common/skeleton/video_card_h.dart';
+import 'package:PiliPro/common/sliver_single_child_delegate.dart';
+import 'package:PiliPro/utils/storage_pref.dart';
 import 'package:flutter/rendering.dart';
 import 'package:material_ui/material_ui.dart';
 

@@ -1,45 +1,45 @@
 /*
- * This file is part of PiliBro
+ * This file is part of PiliPro
  *
- * PiliBro is free software: you can redistribute it and/or modify
+ * PiliPro is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
  * the Free Software Foundation, either version 3 of the License, or
  * (at your option) any later version.
  *
- * PiliBro is distributed in the hope that it will be useful,
+ * PiliPro is distributed in the hope that it will be useful,
  * but WITHOUT ANY WARRANTY; without even the implied warranty of
  * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
  * GNU General Public License for more details.
  *
  * You should have received a copy of the GNU General Public License
- * along with PiliBro.  If not, see <https://www.gnu.org/licenses/>.
+ * along with PiliPro.  If not, see <https://www.gnu.org/licenses/>.
  */
 
 import 'dart:async';
 import 'dart:io' show File, Platform;
 
-import 'package:PiliBro/common/widgets/colored_box_transition.dart';
-import 'package:PiliBro/common/widgets/dialog/simple_dialog_option.dart';
-import 'package:PiliBro/common/widgets/gesture/image_double_tap_gesture_recognizer.dart';
-import 'package:PiliBro/common/widgets/gesture/image_horizontal_drag_gesture_recognizer.dart';
-import 'package:PiliBro/common/widgets/gesture/image_tap_gesture_recognizer.dart';
-import 'package:PiliBro/common/widgets/image_viewer/image.dart';
-import 'package:PiliBro/common/widgets/image_viewer/loading_indicator.dart';
-import 'package:PiliBro/common/widgets/image_viewer/viewer.dart';
-import 'package:PiliBro/common/widgets/scroll_physics.dart'
+import 'package:PiliPro/common/widgets/colored_box_transition.dart';
+import 'package:PiliPro/common/widgets/dialog/simple_dialog_option.dart';
+import 'package:PiliPro/common/widgets/gesture/image_double_tap_gesture_recognizer.dart';
+import 'package:PiliPro/common/widgets/gesture/image_horizontal_drag_gesture_recognizer.dart';
+import 'package:PiliPro/common/widgets/gesture/image_tap_gesture_recognizer.dart';
+import 'package:PiliPro/common/widgets/image_viewer/image.dart';
+import 'package:PiliPro/common/widgets/image_viewer/loading_indicator.dart';
+import 'package:PiliPro/common/widgets/image_viewer/viewer.dart';
+import 'package:PiliPro/common/widgets/scroll_physics.dart'
     show tabBarScrollPhysics;
-import 'package:PiliBro/main.dart' show tmpPadding;
-import 'package:PiliBro/models/common/image_preview_type.dart';
-import 'package:PiliBro/plugin/pl_player/utils/fullscreen.dart';
-import 'package:PiliBro/utils/device_utils.dart';
-import 'package:PiliBro/utils/extension/num_ext.dart';
-import 'package:PiliBro/utils/extension/string_ext.dart';
-import 'package:PiliBro/utils/image_utils.dart';
-import 'package:PiliBro/utils/max_screen_size.dart';
-import 'package:PiliBro/utils/page_utils.dart';
-import 'package:PiliBro/utils/platform_utils.dart';
-import 'package:PiliBro/utils/storage_pref.dart';
-import 'package:PiliBro/utils/utils.dart';
+import 'package:PiliPro/main.dart' show tmpPadding;
+import 'package:PiliPro/models/common/image_preview_type.dart';
+import 'package:PiliPro/plugin/pl_player/utils/fullscreen.dart';
+import 'package:PiliPro/utils/device_utils.dart';
+import 'package:PiliPro/utils/extension/num_ext.dart';
+import 'package:PiliPro/utils/extension/string_ext.dart';
+import 'package:PiliPro/utils/image_utils.dart';
+import 'package:PiliPro/utils/max_screen_size.dart';
+import 'package:PiliPro/utils/page_utils.dart';
+import 'package:PiliPro/utils/platform_utils.dart';
+import 'package:PiliPro/utils/storage_pref.dart';
+import 'package:PiliPro/utils/utils.dart';
 import 'package:cached_network_image_ce/cached_network_image.dart';
 import 'package:flutter/gestures.dart' show LongPressGestureRecognizer;
 import 'package:flutter/services.dart' show HapticFeedback;

@@ -1,13 +1,13 @@
-import 'package:PiliBro/pages/setting/models/dm_settings.dart';
-import 'package:PiliBro/pages/setting/models/dyn_settings.dart';
-import 'package:PiliBro/pages/setting/models/extra_settings.dart';
-import 'package:PiliBro/pages/setting/models/model.dart';
-import 'package:PiliBro/pages/setting/models/play_settings.dart';
-import 'package:PiliBro/pages/setting/models/privacy_settings.dart';
-import 'package:PiliBro/pages/setting/models/recommend_settings.dart';
-import 'package:PiliBro/pages/setting/models/reply_settings.dart';
-import 'package:PiliBro/pages/setting/models/style_settings.dart';
-import 'package:PiliBro/pages/setting/models/video_settings.dart';
+import 'package:PiliPro/pages/setting/models/dm_settings.dart';
+import 'package:PiliPro/pages/setting/models/dyn_settings.dart';
+import 'package:PiliPro/pages/setting/models/extra_settings.dart';
+import 'package:PiliPro/pages/setting/models/model.dart';
+import 'package:PiliPro/pages/setting/models/play_settings.dart';
+import 'package:PiliPro/pages/setting/models/privacy_settings.dart';
+import 'package:PiliPro/pages/setting/models/recommend_settings.dart';
+import 'package:PiliPro/pages/setting/models/reply_settings.dart';
+import 'package:PiliPro/pages/setting/models/style_settings.dart';
+import 'package:PiliPro/pages/setting/models/video_settings.dart';
 
 enum SettingType {
   privacySetting('隐私设置'),

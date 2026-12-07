@@ -1,8 +1,8 @@
 import 'dart:io' show Platform;
 
-import 'package:PiliBro/plugin/pl_player/controller.dart';
-import 'package:PiliBro/plugin/pl_player/models/hwdec_type.dart';
-import 'package:PiliBro/utils/path_utils.dart';
+import 'package:PiliPro/plugin/pl_player/controller.dart';
+import 'package:PiliPro/plugin/pl_player/models/hwdec_type.dart';
+import 'package:PiliPro/utils/path_utils.dart';
 import 'package:path/path.dart' as path;
 
 class DecoderLabMode {
@@ -42,10 +42,10 @@ class DecoderBenchmarkResult {
 final decoderLabLogPath = path.join(appSupportDirPath, 'mpv-decoder-lab.log');
 
 extension DecoderLabController on PlPlayerController {
-  static const _androidVoProperty = 'user-data/pilibro-decoder-lab-vo';
-  static const _androidHwdecProperty = 'user-data/pilibro-decoder-lab-hwdec';
+  static const _androidVoProperty = 'user-data/PiliPro-decoder-lab-vo';
+  static const _androidHwdecProperty = 'user-data/PiliPro-decoder-lab-hwdec';
   static const _androidFallbackProperty =
-      'user-data/pilibro-decoder-lab-hwdec-fallback';
+      'user-data/PiliPro-decoder-lab-hwdec-fallback';
 
   bool _decoderLabPrimary(String hwdec) {
     if (Platform.isAndroid) {

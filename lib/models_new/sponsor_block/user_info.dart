@@ -1,5 +1,5 @@
-import 'package:PiliBro/utils/duration_utils.dart';
-import 'package:PiliBro/utils/num_utils.dart';
+import 'package:PiliPro/utils/duration_utils.dart';
+import 'package:PiliPro/utils/num_utils.dart';
 
 class UserInfo {
   final int viewCount;

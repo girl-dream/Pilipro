@@ -1,4 +1,4 @@
-import 'package:PiliBro/models_new/pgc/pgc_timeline/episode.dart';
+import 'package:PiliPro/models_new/pgc/pgc_timeline/episode.dart';
 
 class TimelineResult {
   String? date;

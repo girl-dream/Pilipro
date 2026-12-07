@@ -1,4 +1,4 @@
-import 'package:PiliBro/models_new/video/video_detail/section.dart';
+import 'package:PiliPro/models_new/video/video_detail/section.dart';
 
 class UgcSeason {
   int? id;

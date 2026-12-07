@@ -1,6 +1,6 @@
-import 'package:PiliBro/services/audio_handler.dart';
-import 'package:PiliBro/services/audio_session.dart';
-import 'package:PiliBro/services/playback_focus.dart';
+import 'package:PiliPro/services/audio_handler.dart';
+import 'package:PiliPro/services/audio_session.dart';
+import 'package:PiliPro/services/playback_focus.dart';
 
 VideoPlayerServiceHandler? videoPlayerServiceHandler;
 AudioSessionHandler? audioSessionHandler;

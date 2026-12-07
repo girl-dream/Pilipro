@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 
 if [ "$1" = "remove" ] || [ "$1" = "deconfigure" ]; then
-    echo "Stopping PiliBro if running..."
-    pkill -x pilibro || true
+    echo "Stopping PiliPro if running..."
+    pkill -x PiliPro || true
 fi
 
 exit 0

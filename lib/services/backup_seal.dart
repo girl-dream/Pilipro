@@ -20,7 +20,7 @@ import 'package:pointycastle/key_derivators/argon2.dart';
 final class BackupSeal {
   BackupSeal._(this._key, this._salt);
 
-  static const _tag = 'pilibroSealed';
+  static const _tag = 'PiliProSealed';
   static const _memoryPowerOf2 = 16;
   static const _iterations = 2;
 

@@ -1,4 +1,4 @@
-import 'package:PiliBro/common/skeleton/skeleton.dart';
+import 'package:PiliPro/common/skeleton/skeleton.dart';
 import 'package:material_ui/material_ui.dart';
 
 class MsgFeedTopSkeleton extends StatelessWidget {

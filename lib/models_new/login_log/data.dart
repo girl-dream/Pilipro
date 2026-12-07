@@ -1,4 +1,4 @@
-import 'package:PiliBro/models_new/login_log/list.dart';
+import 'package:PiliPro/models_new/login_log/list.dart';
 
 class LoginLogData {
   List<LoginLogItem>? list;

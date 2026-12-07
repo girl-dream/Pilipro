@@ -1,4 +1,4 @@
-import 'package:PiliBro/models/video/play/url.dart';
+import 'package:PiliPro/models/video/play/url.dart';
 
 part 'audio_quality.dart';
 part 'live_quality.dart';

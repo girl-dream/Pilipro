@@ -1,8 +1,8 @@
-import 'package:PiliBro/common/widgets/scaffold/simple_scaffold.dart';
-import 'package:PiliBro/common/widgets/view_safe_area.dart';
-import 'package:PiliBro/models/common/video/video_type.dart';
-import 'package:PiliBro/services/watch_log_service.dart';
-import 'package:PiliBro/utils/page_utils.dart';
+import 'package:PiliPro/common/widgets/scaffold/simple_scaffold.dart';
+import 'package:PiliPro/common/widgets/view_safe_area.dart';
+import 'package:PiliPro/models/common/video/video_type.dart';
+import 'package:PiliPro/services/watch_log_service.dart';
+import 'package:PiliPro/utils/page_utils.dart';
 import 'package:material_ui/material_ui.dart';
 
 /// The per-session watch log kept on this device (WatchLogService), as

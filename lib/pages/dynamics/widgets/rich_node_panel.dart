@@ -1,18 +1,18 @@
 import 'dart:io' show Platform;
 
-import 'package:PiliBro/common/widgets/emote_tooltip.dart';
-import 'package:PiliBro/common/widgets/gesture/tap_gesture_recognizer.dart';
-import 'package:PiliBro/common/widgets/image/network_img_layer.dart';
-import 'package:PiliBro/common/widgets/image_grid/image_grid_view.dart';
-import 'package:PiliBro/http/dynamics.dart';
-import 'package:PiliBro/http/loading_state.dart';
-import 'package:PiliBro/http/search.dart';
-import 'package:PiliBro/models/common/image_preview_type.dart'
+import 'package:PiliPro/common/widgets/emote_tooltip.dart';
+import 'package:PiliPro/common/widgets/gesture/tap_gesture_recognizer.dart';
+import 'package:PiliPro/common/widgets/image/network_img_layer.dart';
+import 'package:PiliPro/common/widgets/image_grid/image_grid_view.dart';
+import 'package:PiliPro/http/dynamics.dart';
+import 'package:PiliPro/http/loading_state.dart';
+import 'package:PiliPro/http/search.dart';
+import 'package:PiliPro/models/common/image_preview_type.dart'
     show SourceModel;
-import 'package:PiliBro/models/dynamics/result.dart';
-import 'package:PiliBro/pages/dynamics/widgets/vote.dart';
-import 'package:PiliBro/utils/page_utils.dart';
-import 'package:PiliBro/utils/parse_string.dart';
+import 'package:PiliPro/models/dynamics/result.dart';
+import 'package:PiliPro/pages/dynamics/widgets/vote.dart';
+import 'package:PiliPro/utils/page_utils.dart';
+import 'package:PiliPro/utils/parse_string.dart';
 import 'package:flutter/foundation.dart' show kDebugMode;
 import 'package:flutter_smart_dialog/flutter_smart_dialog.dart';
 import 'package:get/get.dart';

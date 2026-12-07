@@ -1,10 +1,10 @@
-import 'package:PiliBro/common/widgets/dialog/qr_dialog.dart';
+import 'package:PiliPro/common/widgets/dialog/qr_dialog.dart';
 import 'dart:async';
 import 'dart:io' show File, Platform;
 
-import 'package:PiliBro/common/widgets/dialog/simple_dialog_option.dart';
-import 'package:PiliBro/grpc/audio.dart';
-import 'package:PiliBro/grpc/bilibili/app/listener/v1.pb.dart'
+import 'package:PiliPro/common/widgets/dialog/simple_dialog_option.dart';
+import 'package:PiliPro/grpc/audio.dart';
+import 'package:PiliPro/grpc/bilibili/app/listener/v1.pb.dart'
     show
         Author,
         BKArcPart,
@@ -19,48 +19,48 @@ import 'package:PiliBro/grpc/bilibili/app/listener/v1.pb.dart'
         ListOrder,
         DashItem,
         ResponseUrl;
-import 'package:PiliBro/http/browser_ua.dart';
-import 'package:PiliBro/http/constants.dart';
-import 'package:PiliBro/http/loading_state.dart';
-import 'package:PiliBro/http/video.dart';
-import 'package:PiliBro/models/common/audio_normalization.dart';
-import 'package:PiliBro/models/common/network_profile.dart';
-import 'package:PiliBro/models/common/video/base_quality.dart';
-import 'package:PiliBro/models/common/video/video_type.dart';
-import 'package:PiliBro/models_new/download/bili_download_entry_info.dart';
-import 'package:PiliBro/models_new/video/video_detail/data.dart';
-import 'package:PiliBro/models/video/play/url.dart' as http_model show Volume;
-import 'package:PiliBro/pages/common/common_intro_controller.dart'
+import 'package:PiliPro/http/browser_ua.dart';
+import 'package:PiliPro/http/constants.dart';
+import 'package:PiliPro/http/loading_state.dart';
+import 'package:PiliPro/http/video.dart';
+import 'package:PiliPro/models/common/audio_normalization.dart';
+import 'package:PiliPro/models/common/network_profile.dart';
+import 'package:PiliPro/models/common/video/base_quality.dart';
+import 'package:PiliPro/models/common/video/video_type.dart';
+import 'package:PiliPro/models_new/download/bili_download_entry_info.dart';
+import 'package:PiliPro/models_new/video/video_detail/data.dart';
+import 'package:PiliPro/models/video/play/url.dart' as http_model show Volume;
+import 'package:PiliPro/pages/common/common_intro_controller.dart'
     show FavMixin;
-import 'package:PiliBro/pages/dynamics_repost/view.dart';
-import 'package:PiliBro/pages/main_reply/view.dart';
-import 'package:PiliBro/pages/sponsor_block/block_mixin.dart';
-import 'package:PiliBro/pages/video/controller.dart';
-import 'package:PiliBro/pages/video/introduction/ugc/widgets/triple_mixin.dart';
-import 'package:PiliBro/plugin/pl_player/controller.dart';
-import 'package:PiliBro/plugin/pl_player/models/play_repeat.dart';
-import 'package:PiliBro/plugin/pl_player/models/play_status.dart';
-import 'package:PiliBro/services/playback_focus.dart';
-import 'package:PiliBro/services/service_locator.dart';
-import 'package:PiliBro/services/download/download_service.dart';
-import 'package:PiliBro/services/shutdown_timer_service.dart';
-import 'package:PiliBro/utils/accounts.dart';
-import 'package:PiliBro/utils/android/android_helper.dart';
-import 'package:PiliBro/utils/bili_device.dart';
-import 'package:PiliBro/utils/connectivity_utils.dart';
-import 'package:PiliBro/utils/extension/iterable_ext.dart';
-import 'package:PiliBro/utils/extension/num_ext.dart';
-import 'package:PiliBro/utils/global_data.dart';
-import 'package:PiliBro/utils/id_utils.dart';
-import 'package:PiliBro/utils/page_utils.dart';
-import 'package:PiliBro/utils/path_utils.dart';
-import 'package:PiliBro/utils/platform_utils.dart';
-import 'package:PiliBro/utils/share_utils.dart';
-import 'package:PiliBro/utils/storage.dart';
-import 'package:PiliBro/utils/storage_key.dart';
-import 'package:PiliBro/utils/storage_pref.dart';
-import 'package:PiliBro/utils/utils.dart';
-import 'package:PiliBro/utils/video_utils.dart';
+import 'package:PiliPro/pages/dynamics_repost/view.dart';
+import 'package:PiliPro/pages/main_reply/view.dart';
+import 'package:PiliPro/pages/sponsor_block/block_mixin.dart';
+import 'package:PiliPro/pages/video/controller.dart';
+import 'package:PiliPro/pages/video/introduction/ugc/widgets/triple_mixin.dart';
+import 'package:PiliPro/plugin/pl_player/controller.dart';
+import 'package:PiliPro/plugin/pl_player/models/play_repeat.dart';
+import 'package:PiliPro/plugin/pl_player/models/play_status.dart';
+import 'package:PiliPro/services/playback_focus.dart';
+import 'package:PiliPro/services/service_locator.dart';
+import 'package:PiliPro/services/download/download_service.dart';
+import 'package:PiliPro/services/shutdown_timer_service.dart';
+import 'package:PiliPro/utils/accounts.dart';
+import 'package:PiliPro/utils/android/android_helper.dart';
+import 'package:PiliPro/utils/bili_device.dart';
+import 'package:PiliPro/utils/connectivity_utils.dart';
+import 'package:PiliPro/utils/extension/iterable_ext.dart';
+import 'package:PiliPro/utils/extension/num_ext.dart';
+import 'package:PiliPro/utils/global_data.dart';
+import 'package:PiliPro/utils/id_utils.dart';
+import 'package:PiliPro/utils/page_utils.dart';
+import 'package:PiliPro/utils/path_utils.dart';
+import 'package:PiliPro/utils/platform_utils.dart';
+import 'package:PiliPro/utils/share_utils.dart';
+import 'package:PiliPro/utils/storage.dart';
+import 'package:PiliPro/utils/storage_key.dart';
+import 'package:PiliPro/utils/storage_pref.dart';
+import 'package:PiliPro/utils/utils.dart';
+import 'package:PiliPro/utils/video_utils.dart';
 import 'package:fixnum/fixnum.dart' show Int64;
 import 'package:flutter_smart_dialog/flutter_smart_dialog.dart';
 import 'package:get/get.dart';

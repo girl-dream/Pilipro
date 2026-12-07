@@ -1,9 +1,9 @@
 import 'dart:io' show Platform;
-import 'package:PiliBro/plugin/pl_player/models/fullscreen_mode.dart';
-import 'package:PiliBro/plugin/pl_player/models/orientation_mode.dart';
-import 'package:PiliBro/plugin/pl_player/utils/fullscreen.dart';
-import 'package:PiliBro/plugin/pl_player/utils/orientation_platform.dart';
-import 'package:PiliBro/utils/storage_pref.dart';
+import 'package:PiliPro/plugin/pl_player/models/fullscreen_mode.dart';
+import 'package:PiliPro/plugin/pl_player/models/orientation_mode.dart';
+import 'package:PiliPro/plugin/pl_player/utils/fullscreen.dart';
+import 'package:PiliPro/plugin/pl_player/utils/orientation_platform.dart';
+import 'package:PiliPro/utils/storage_pref.dart';
 import 'package:flutter/services.dart' show DeviceOrientation;
 import 'package:flutter/widgets.dart' show WidgetsBinding, WidgetsBindingObserver;
 

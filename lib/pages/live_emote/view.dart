@@ -1,15 +1,15 @@
 import 'dart:math';
 
-import 'package:PiliBro/common/widgets/emote_tooltip.dart';
-import 'package:PiliBro/common/widgets/image/network_img_layer.dart';
-import 'package:PiliBro/common/widgets/loading_widget/loading_widget.dart';
-import 'package:PiliBro/common/widgets/scroll_physics.dart'
+import 'package:PiliPro/common/widgets/emote_tooltip.dart';
+import 'package:PiliPro/common/widgets/image/network_img_layer.dart';
+import 'package:PiliPro/common/widgets/loading_widget/loading_widget.dart';
+import 'package:PiliPro/common/widgets/scroll_physics.dart'
     show tabBarView, platformClampingPhysics;
-import 'package:PiliBro/http/loading_state.dart';
-import 'package:PiliBro/models/common/image_type.dart';
-import 'package:PiliBro/models_new/live/live_emote/datum.dart';
-import 'package:PiliBro/models_new/live/live_emote/emoticon.dart';
-import 'package:PiliBro/pages/live_emote/controller.dart';
+import 'package:PiliPro/http/loading_state.dart';
+import 'package:PiliPro/models/common/image_type.dart';
+import 'package:PiliPro/models_new/live/live_emote/datum.dart';
+import 'package:PiliPro/models_new/live/live_emote/emoticon.dart';
+import 'package:PiliPro/pages/live_emote/controller.dart';
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart';
 

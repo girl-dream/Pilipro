@@ -1,9 +1,9 @@
-import 'package:PiliBro/common/widgets/custom_tooltip.dart';
-import 'package:PiliBro/common/widgets/image/network_img_layer.dart';
-import 'package:PiliBro/utils/extension/string_ext.dart';
-import 'package:PiliBro/utils/extension/theme_ext.dart';
-import 'package:PiliBro/utils/platform_utils.dart';
-import 'package:PiliBro/utils/storage_pref.dart';
+import 'package:PiliPro/common/widgets/custom_tooltip.dart';
+import 'package:PiliPro/common/widgets/image/network_img_layer.dart';
+import 'package:PiliPro/utils/extension/string_ext.dart';
+import 'package:PiliPro/utils/extension/theme_ext.dart';
+import 'package:PiliPro/utils/platform_utils.dart';
+import 'package:PiliPro/utils/storage_pref.dart';
 import 'package:material_ui/material_ui.dart';
 
 bool enableEmoteTooltip = Pref.enableEmoteTooltip;

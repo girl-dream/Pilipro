@@ -1,20 +1,20 @@
-import 'package:PiliBro/http/api.dart';
-import 'package:PiliBro/http/init.dart';
-import 'package:PiliBro/http/loading_state.dart';
-import 'package:PiliBro/models/common/fav_order_type.dart';
-import 'package:PiliBro/models_new/fav/fav_article/data.dart';
-import 'package:PiliBro/models_new/fav/fav_detail/data.dart';
-import 'package:PiliBro/models_new/fav/fav_folder/data.dart';
-import 'package:PiliBro/models_new/fav/fav_folder/list.dart';
-import 'package:PiliBro/models_new/fav/fav_note/list.dart';
-import 'package:PiliBro/models_new/fav/fav_pgc/data.dart';
-import 'package:PiliBro/models_new/fav/fav_topic/data.dart';
-import 'package:PiliBro/models_new/space/space_cheese/data.dart';
-import 'package:PiliBro/models_new/space/space_fav/data.dart';
-import 'package:PiliBro/models_new/sub/sub_detail/data.dart';
-import 'package:PiliBro/utils/accounts.dart';
-import 'package:PiliBro/utils/app_sign.dart';
-import 'package:PiliBro/utils/bili_device.dart';
+import 'package:PiliPro/http/api.dart';
+import 'package:PiliPro/http/init.dart';
+import 'package:PiliPro/http/loading_state.dart';
+import 'package:PiliPro/models/common/fav_order_type.dart';
+import 'package:PiliPro/models_new/fav/fav_article/data.dart';
+import 'package:PiliPro/models_new/fav/fav_detail/data.dart';
+import 'package:PiliPro/models_new/fav/fav_folder/data.dart';
+import 'package:PiliPro/models_new/fav/fav_folder/list.dart';
+import 'package:PiliPro/models_new/fav/fav_note/list.dart';
+import 'package:PiliPro/models_new/fav/fav_pgc/data.dart';
+import 'package:PiliPro/models_new/fav/fav_topic/data.dart';
+import 'package:PiliPro/models_new/space/space_cheese/data.dart';
+import 'package:PiliPro/models_new/space/space_fav/data.dart';
+import 'package:PiliPro/models_new/sub/sub_detail/data.dart';
+import 'package:PiliPro/utils/accounts.dart';
+import 'package:PiliPro/utils/app_sign.dart';
+import 'package:PiliPro/utils/bili_device.dart';
 import 'package:dio/dio.dart';
 
 abstract final class FavHttp {

@@ -5,11 +5,11 @@
 
 import 'dart:collection';
 
-import 'package:PiliBro/grpc/bilibili/community/service/dm/v1.pb.dart';
-import 'package:PiliBro/utils/danmaku_merge/models.dart';
-import 'package:PiliBro/utils/danmaku_merge/normalizer.dart';
-import 'package:PiliBro/utils/danmaku_merge/pinyin_encoder.dart';
-import 'package:PiliBro/utils/danmaku_merge/similarity_matcher.dart';
+import 'package:PiliPro/grpc/bilibili/community/service/dm/v1.pb.dart';
+import 'package:PiliPro/utils/danmaku_merge/models.dart';
+import 'package:PiliPro/utils/danmaku_merge/normalizer.dart';
+import 'package:PiliPro/utils/danmaku_merge/pinyin_encoder.dart';
+import 'package:PiliPro/utils/danmaku_merge/similarity_matcher.dart';
 
 class DanmakuClusterer {
   DanmakuClusterer({

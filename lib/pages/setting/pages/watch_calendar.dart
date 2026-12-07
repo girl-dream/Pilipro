@@ -1,6 +1,6 @@
-import 'package:PiliBro/common/widgets/scaffold/simple_scaffold.dart';
-import 'package:PiliBro/common/widgets/view_safe_area.dart';
-import 'package:PiliBro/services/watch_log_service.dart';
+import 'package:PiliPro/common/widgets/scaffold/simple_scaffold.dart';
+import 'package:PiliPro/common/widgets/view_safe_area.dart';
+import 'package:PiliPro/services/watch_log_service.dart';
 import 'package:collection/collection.dart' show lowerBound;
 import 'package:flutter_smart_dialog/flutter_smart_dialog.dart';
 import 'package:material_ui/material_ui.dart';

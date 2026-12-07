@@ -1,5 +1,5 @@
-import 'package:PiliBro/models_new/dynamic/dyn_topic_pub_search/page_info.dart';
-import 'package:PiliBro/models_new/dynamic/dyn_topic_top/topic_item.dart';
+import 'package:PiliPro/models_new/dynamic/dyn_topic_pub_search/page_info.dart';
+import 'package:PiliPro/models_new/dynamic/dyn_topic_top/topic_item.dart';
 
 class TopicPubSearchData {
   List<TopicItem>? topicItems;

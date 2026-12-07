@@ -1,4 +1,4 @@
-import 'package:PiliBro/models_new/video/video_ai_conclusion/part_outline.dart';
+import 'package:PiliPro/models_new/video/video_ai_conclusion/part_outline.dart';
 
 class Outline {
   String? title;

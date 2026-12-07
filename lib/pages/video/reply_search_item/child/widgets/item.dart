@@ -1,13 +1,13 @@
-import 'package:PiliBro/common/style.dart';
-import 'package:PiliBro/common/widgets/badge.dart';
-import 'package:PiliBro/common/widgets/image/image_save.dart';
-import 'package:PiliBro/common/widgets/image/network_img_layer.dart';
-import 'package:PiliBro/grpc/bilibili/main/community/reply/v1.pb.dart'
+import 'package:PiliPro/common/style.dart';
+import 'package:PiliPro/common/widgets/badge.dart';
+import 'package:PiliPro/common/widgets/image/image_save.dart';
+import 'package:PiliPro/common/widgets/image/network_img_layer.dart';
+import 'package:PiliPro/grpc/bilibili/main/community/reply/v1.pb.dart'
     show SearchItem, SearchItemVideoSubType;
-import 'package:PiliBro/models/common/badge_type.dart';
-import 'package:PiliBro/models/common/reply/reply_search_type.dart';
-import 'package:PiliBro/utils/duration_utils.dart';
-import 'package:PiliBro/utils/platform_utils.dart';
+import 'package:PiliPro/models/common/badge_type.dart';
+import 'package:PiliPro/models/common/reply/reply_search_type.dart';
+import 'package:PiliPro/utils/duration_utils.dart';
+import 'package:PiliPro/utils/platform_utils.dart';
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart';
 

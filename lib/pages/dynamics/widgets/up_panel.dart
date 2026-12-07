@@ -1,14 +1,14 @@
-import 'package:PiliBro/common/assets.dart';
-import 'package:PiliBro/common/widgets/image/network_img_layer.dart';
-import 'package:PiliBro/models/common/dynamic/up_panel_position.dart';
-import 'package:PiliBro/models/dynamics/up.dart';
-import 'package:PiliBro/pages/dynamics/controller.dart';
-import 'package:PiliBro/pages/live_follow/view.dart';
-import 'package:PiliBro/utils/accounts.dart';
-import 'package:PiliBro/utils/extension/num_ext.dart';
-import 'package:PiliBro/utils/feed_back.dart';
-import 'package:PiliBro/utils/page_utils.dart';
-import 'package:PiliBro/utils/platform_utils.dart';
+import 'package:PiliPro/common/assets.dart';
+import 'package:PiliPro/common/widgets/image/network_img_layer.dart';
+import 'package:PiliPro/models/common/dynamic/up_panel_position.dart';
+import 'package:PiliPro/models/dynamics/up.dart';
+import 'package:PiliPro/pages/dynamics/controller.dart';
+import 'package:PiliPro/pages/live_follow/view.dart';
+import 'package:PiliPro/utils/accounts.dart';
+import 'package:PiliPro/utils/extension/num_ext.dart';
+import 'package:PiliPro/utils/feed_back.dart';
+import 'package:PiliPro/utils/page_utils.dart';
+import 'package:PiliPro/utils/platform_utils.dart';
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart';
 

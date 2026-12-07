@@ -1,4 +1,4 @@
-import 'package:PiliBro/models_new/bubble/meta.dart';
+import 'package:PiliPro/models_new/bubble/meta.dart';
 
 class DynList {
   String? dynId;

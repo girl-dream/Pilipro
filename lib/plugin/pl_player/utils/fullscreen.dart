@@ -1,10 +1,10 @@
 import 'dart:async';
 import 'dart:io' show Platform;
 
-import 'package:PiliBro/plugin/pl_player/models/orientation_mode.dart';
-import 'package:PiliBro/plugin/pl_player/utils/orientation_platform.dart';
-import 'package:PiliBro/utils/desktop/window_controller.dart';
-import 'package:PiliBro/utils/device_utils.dart';
+import 'package:PiliPro/plugin/pl_player/models/orientation_mode.dart';
+import 'package:PiliPro/plugin/pl_player/utils/orientation_platform.dart';
+import 'package:PiliPro/utils/desktop/window_controller.dart';
+import 'package:PiliPro/utils/device_utils.dart';
 import 'package:flutter/services.dart'
     show SystemChrome, SystemUiOverlay, DeviceOrientation;
 

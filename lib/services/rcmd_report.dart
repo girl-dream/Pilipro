@@ -1,10 +1,10 @@
 import 'dart:convert' show utf8;
 
-import 'package:PiliBro/http/video.dart';
-import 'package:PiliBro/models/home/rcmd/result.dart';
-import 'package:PiliBro/utils/accounts/account.dart';
-import 'package:PiliBro/utils/bili_device.dart';
-import 'package:PiliBro/utils/utils.dart';
+import 'package:PiliPro/http/video.dart';
+import 'package:PiliPro/models/home/rcmd/result.dart';
+import 'package:PiliPro/utils/accounts/account.dart';
+import 'package:PiliPro/utils/bili_device.dart';
+import 'package:PiliPro/utils/utils.dart';
 import 'package:crypto/crypto.dart' show sha1;
 
 /// 从 App 推荐点开的视频，照官方 App（参考 BBSpace）在打开和离开时各报一次播放，

@@ -1,24 +1,24 @@
 import 'dart:io' show File, Platform;
 import 'dart:ui' show PlatformDispatcher;
 
-import 'package:PiliBro/common/constants.dart';
-import 'package:PiliBro/grpc/bilibili/app/listener/v1.pb.dart' show DetailItem;
-import 'package:PiliBro/models_new/download/bili_download_entry_info.dart';
-import 'package:PiliBro/models_new/live/live_room_info_h5/data.dart';
-import 'package:PiliBro/models_new/pgc/pgc_info_model/episode.dart';
-import 'package:PiliBro/models_new/video/video_detail/data.dart';
-import 'package:PiliBro/models_new/video/video_detail/page.dart';
-import 'package:PiliBro/pages/common/common_intro_controller.dart';
-import 'package:PiliBro/pages/video/introduction/local/controller.dart';
-import 'package:PiliBro/pages/video/introduction/pgc/controller.dart';
-import 'package:PiliBro/pages/video/introduction/ugc/controller.dart';
-import 'package:PiliBro/plugin/pl_player/controller.dart';
-import 'package:PiliBro/plugin/pl_player/models/play_status.dart';
-import 'package:PiliBro/services/playback_stats_service.dart';
-import 'package:PiliBro/utils/android/bindings.g.dart';
-import 'package:PiliBro/utils/image_utils.dart';
-import 'package:PiliBro/utils/path_utils.dart';
-import 'package:PiliBro/utils/storage_pref.dart';
+import 'package:PiliPro/common/constants.dart';
+import 'package:PiliPro/grpc/bilibili/app/listener/v1.pb.dart' show DetailItem;
+import 'package:PiliPro/models_new/download/bili_download_entry_info.dart';
+import 'package:PiliPro/models_new/live/live_room_info_h5/data.dart';
+import 'package:PiliPro/models_new/pgc/pgc_info_model/episode.dart';
+import 'package:PiliPro/models_new/video/video_detail/data.dart';
+import 'package:PiliPro/models_new/video/video_detail/page.dart';
+import 'package:PiliPro/pages/common/common_intro_controller.dart';
+import 'package:PiliPro/pages/video/introduction/local/controller.dart';
+import 'package:PiliPro/pages/video/introduction/pgc/controller.dart';
+import 'package:PiliPro/pages/video/introduction/ugc/controller.dart';
+import 'package:PiliPro/plugin/pl_player/controller.dart';
+import 'package:PiliPro/plugin/pl_player/models/play_status.dart';
+import 'package:PiliPro/services/playback_stats_service.dart';
+import 'package:PiliPro/utils/android/bindings.g.dart';
+import 'package:PiliPro/utils/image_utils.dart';
+import 'package:PiliPro/utils/path_utils.dart';
+import 'package:PiliPro/utils/storage_pref.dart';
 import 'package:audio_service/audio_service.dart';
 import 'package:audio_service_mpris/audio_service_mpris.dart';
 import 'package:collection/collection.dart';
@@ -30,7 +30,7 @@ import 'package:path/path.dart' as path;
 Future<VideoPlayerServiceHandler> initAudioService() {
   if (Platform.isLinux) {
     AudioServiceMpris.init(
-      dBusName: r'org.shubaobao.pilibro.audio',
+      dBusName: r'org.shubaobao.PiliPro.audio',
       identity: 'Audio Service ${Constants.appName}',
       canGoNext: true,
       canGoPrevious: true,
@@ -42,7 +42,7 @@ Future<VideoPlayerServiceHandler> initAudioService() {
   return AudioService.init(
     builder: VideoPlayerServiceHandler.new,
     config: const AudioServiceConfig(
-      androidNotificationChannelId: r'org.shubaobao.pilibro.audio',
+      androidNotificationChannelId: r'org.shubaobao.PiliPro.audio',
       androidNotificationChannelName: 'Audio Service ${Constants.appName}',
       androidNotificationOngoing: true,
       androidStopForegroundOnPause: true,
@@ -196,6 +196,7 @@ class VideoPlayerServiceHandler extends BaseAudioHandler with SeekHandler {
         updatePosition: position,
         speed: speed,
         controls: [
+          if (!isLive) MediaControl.skipToPrevious,
           if (!isLive)
             const MediaControl(
               androidIcon: 'drawable/ic_player_rewind_10s',
@@ -220,6 +221,7 @@ class VideoPlayerServiceHandler extends BaseAudioHandler with SeekHandler {
               label: 'Fast Forward',
               action: .fastForward,
             ),
+          if (!isLive) MediaControl.skipToNext,
         ],
         playing: playing,
         systemActions: const {.seek},

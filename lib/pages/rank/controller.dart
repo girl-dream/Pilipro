@@ -1,8 +1,8 @@
 import 'dart:async';
 
-import 'package:PiliBro/models/common/rank_type.dart';
-import 'package:PiliBro/pages/common/common_controller.dart';
-import 'package:PiliBro/pages/rank/zone/controller.dart';
+import 'package:PiliPro/models/common/rank_type.dart';
+import 'package:PiliPro/pages/common/common_controller.dart';
+import 'package:PiliPro/pages/rank/zone/controller.dart';
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart';
 

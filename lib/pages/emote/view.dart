@@ -1,16 +1,16 @@
-import 'package:PiliBro/common/widgets/button/icon_button.dart';
-import 'package:PiliBro/common/widgets/emote_tooltip.dart';
-import 'package:PiliBro/common/widgets/image/network_img_layer.dart';
-import 'package:PiliBro/common/widgets/loading_widget/loading_widget.dart';
-import 'package:PiliBro/common/widgets/scroll_physics.dart'
+import 'package:PiliPro/common/widgets/button/icon_button.dart';
+import 'package:PiliPro/common/widgets/emote_tooltip.dart';
+import 'package:PiliPro/common/widgets/image/network_img_layer.dart';
+import 'package:PiliPro/common/widgets/loading_widget/loading_widget.dart';
+import 'package:PiliPro/common/widgets/scroll_physics.dart'
     show tabBarView, platformClampingPhysics;
-import 'package:PiliBro/http/loading_state.dart';
-import 'package:PiliBro/models/common/image_type.dart';
-import 'package:PiliBro/models_new/emote/emote.dart';
-import 'package:PiliBro/models_new/emote/package.dart';
-import 'package:PiliBro/pages/emote/controller.dart';
-import 'package:PiliBro/utils/extension/theme_ext.dart';
-import 'package:PiliBro/utils/theme_utils.dart';
+import 'package:PiliPro/http/loading_state.dart';
+import 'package:PiliPro/models/common/image_type.dart';
+import 'package:PiliPro/models_new/emote/emote.dart';
+import 'package:PiliPro/models_new/emote/package.dart';
+import 'package:PiliPro/pages/emote/controller.dart';
+import 'package:PiliPro/utils/extension/theme_ext.dart';
+import 'package:PiliPro/utils/theme_utils.dart';
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart';
 

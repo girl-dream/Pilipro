@@ -1,6 +1,6 @@
-## PiliBro for Windows (32-bit)
+## PiliPro for Windows (32-bit)
 
-This is the 32-bit (x86) portable build of PiliBro. Extract the archive anywhere and run `pilibro.exe`. Nothing is installed and no registry keys are written; delete the folder to remove it.
+This is the 32-bit (x86) portable build of PiliPro. Extract the archive anywhere and run `PiliPro.exe`. Nothing is installed and no registry keys are written; delete the folder to remove it.
 
 ## Requirements
 
@@ -16,20 +16,20 @@ This is the 32-bit (x86) portable build of PiliBro. Extract the archive anywhere
 
 Not supported. The Flutter engine calls system functions that only exist in Windows 8 or later, for example `GetHostNameW` in `WS2_32.dll`, so it fails to start with "The procedure entry point ... could not be located". Installing runtimes does not help, because these are part of Windows itself.
 
-The third-party tool VxKex adds many of these functions to Windows 7 SP1. Install it, open the Properties of `pilibro.exe`, enable it on the VxKex tab, then start the program. This is untested and unsupported, but it costs nothing to try.
+The third-party tool VxKex adds many of these functions to Windows 7 SP1. Install it, open the Properties of `PiliPro.exe`, enable it on the VxKex tab, then start the program. This is untested and unsupported, but it costs nothing to try.
 
 # Can't run on Windows 7? Error message: Here's a solution!
 
 [The error message looks like this]
 
-  pilibro.exe - Entry point not found  
+  PiliPro.exe - Entry point not found  
   The program entry point GetHostNameW could not be located in the dynamic link library WS2_32.dll.
 
 ## Why
 
   GetHostNameW is a feature added to the system starting with Windows 8; it is not included in the WS2_32.dll that comes with Windows 7.  
   This has nothing to do with runtime libraries like VC++; even if you install every possible runtime library, it won’t fix the issue because the missing component is a Windows system file itself.  
-  PiliBro is built on Flutter, and Flutter officially only supports Windows 10 and later, so the engine directly calls on system features exclusive to Windows 8 and Windows 10.  
+  PiliPro is built on Flutter, and Flutter officially only supports Windows 10 and later, so the engine directly calls on system features exclusive to Windows 8 and Windows 10.  
   The 64-bit version also won’t run on Windows 7.
 
 ## Solution: VxKex (Applicable to Windows 7)
@@ -37,8 +37,8 @@ The third-party tool VxKex adds many of these functions to Windows 7 SP1. Instal
   VxKex is a third-party tool specifically designed to add system features introduced in Windows 8 and Windows 10 to Windows 7; many applications that only support Windows 10 rely on it to run on Windows 7.
   1. Your system must be Windows 7 SP1. It is recommended to install the two patches, KB2533623 and KB2670838, first.
   2. Download and install from the GitHub release page: https://github.com/i486/VxKex
-  3. Right-click pilibro.exe → Properties → VxKex tab → Check the “Enable” box.
-  4. Double-click pilibro.exe to run it.
+  3. Right-click PiliPro.exe → Properties → VxKex tab → Check the “Enable” box.
+  4. Double-click PiliPro.exe to run it.
 
 ## Alternative Solution: VxKex-Next
 (If the previous installation fails, or if you’re using Windows 8/8.1)

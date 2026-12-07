@@ -138,7 +138,7 @@ val desktopIconResourcesTask = tasks.register<GenerateDesktopIconResources>(
 }
 
 android {
-    namespace = "org.shubaobao.pilibro"
+    namespace = "org.shubaobao.PiliPro"
     compileSdk = 37
     ndkVersion = flutter.ndkVersion
 
@@ -148,7 +148,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "org.shubaobao.pilibro"
+        applicationId = "org.shubaobao.PiliPro"
         minSdk = flutter.minSdkVersion
         targetSdk = 37
         versionCode = flutter.versionCode
@@ -189,7 +189,7 @@ android {
                 resValue(
                     type = "string",
                     name = "app_name",
-                    value = "PiliBro",
+                    value = "PiliPro",
                 )
             }
             proguardFiles(

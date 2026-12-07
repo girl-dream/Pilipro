@@ -1,14 +1,14 @@
 import 'dart:io' show Platform;
 
-import 'package:PiliBro/plugin/pl_player/models/auto_fullscreen_mode.dart';
-import 'package:PiliBro/plugin/pl_player/models/fullscreen_mode.dart';
-import 'package:PiliBro/plugin/pl_player/models/hwdec_type.dart';
-import 'package:PiliBro/plugin/pl_player/models/orientation_mode.dart';
-import 'package:PiliBro/utils/device_utils.dart';
-import 'package:PiliBro/utils/orientation_policy.dart';
-import 'package:PiliBro/utils/storage.dart';
-import 'package:PiliBro/utils/storage_key.dart';
-import 'package:PiliBro/utils/storage_pref.dart';
+import 'package:PiliPro/plugin/pl_player/models/auto_fullscreen_mode.dart';
+import 'package:PiliPro/plugin/pl_player/models/fullscreen_mode.dart';
+import 'package:PiliPro/plugin/pl_player/models/hwdec_type.dart';
+import 'package:PiliPro/plugin/pl_player/models/orientation_mode.dart';
+import 'package:PiliPro/utils/device_utils.dart';
+import 'package:PiliPro/utils/orientation_policy.dart';
+import 'package:PiliPro/utils/storage.dart';
+import 'package:PiliPro/utils/storage_key.dart';
+import 'package:PiliPro/utils/storage_pref.dart';
 
 abstract final class DevicePresets {
   static Future<void> applyPhone({bool applyNow = true}) async {

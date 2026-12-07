@@ -1,18 +1,13 @@
 import 'dart:ffi';
 import 'dart:io' show File, Platform;
 
-import 'package:PiliBro/common/constants.dart';
-import 'package:PiliBro/utils/page_utils.dart';
+import 'package:PiliPro/utils/page_utils.dart';
 import 'package:ffi/ffi.dart';
 import 'package:flutter_smart_dialog/flutter_smart_dialog.dart';
 import 'package:material_ui/material_ui.dart';
 
 /// 电脑位宽与视频流畅度诊断，只有 Windows 有。设置里手动打开；首次启动查出问题时自动弹一次
 abstract final class PcCheck {
-  // 与 64 位版自带内核同一个 mpv 提交，只是按通用 x86-64 编译
-  static const _genericMpv =
-      'https://github.com/1-Reality/BiliVideo-Lab/releases/download/deps-mirror/mpv-dev-x86_64-20261021-git-e471496c56.7z';
-
   static final _exe = DynamicLibrary.executable();
 
   static bool get _app32 => Abi.current() == Abi.windowsIA32;
@@ -38,6 +33,10 @@ abstract final class PcCheck {
   }
 
   static void show() {
+    // if (Abi.current() == Abi.windowsArm64) {
+    //   _showArm64();
+    //   return;
+    // }
     final app32 = _app32, os64 = _os64, v3 = _v3, installed = _installed;
     final gpu = _exe
         .lookupFunction<Pointer<Utf16> Function(), Pointer<Utf16> Function()>(
@@ -99,30 +98,86 @@ abstract final class PcCheck {
                   const Text(
                     '1. 点下面的按钮，下载通用版内核的压缩包（约 31.622MB | 解压后 115.498 M/121.1085 MB | NTFS压缩后 72.8 MiB）。已经下过 rar 便携包的，它里面的 libmpv-2.dll 就是通用版，直接跳到第 3 步。\n'
                     '2. 用 7-Zip、Bandizip 或 WinRAR 解压（较新的 Windows 11 也可以直接右键「全部解压缩」），解压出来的文件里有一个 libmpv-2.dll。\n'
-                    '3. 完全退出 PiliBro：关掉窗口后，右下角托盘里如果还有它的图标，右键选「退出 PiliBro」。\n'
-                    '4. 在桌面上右键 PiliBro 的快捷方式，选「打开文件所在的位置」。桌面上没有快捷方式的，在开始菜单里右键 PiliBro，选「更多」→「打开文件位置」，再对打开的快捷方式做一次同样的操作。\n'
-                    '5. 打开的文件夹里能看到 pilibro.exe 和 libmpv-2.dll。把第 2 步解压出来的 libmpv-2.dll 拖进这个文件夹，选「替换目标中的文件」；提示需要管理员权限，点「继续」。\n'
-                    '6. 重新打开 PiliBro。以后每次更新都会装回自带的内核，再做一遍第 3 到 5 步就行，第 2 步解压出来的文件留着别删。',
-                  ),
-                  TextButton(
-                    onPressed: () => PageUtils.launchURL(_genericMpv),
-                    child: const Text('下载通用版内核'),
+                    '3. 完全退出 PiliPro：关掉窗口后，右下角托盘里如果还有它的图标，右键选「退出 PiliPro」。\n'
+                    '4. 在桌面上右键 PiliPro 的快捷方式，选「打开文件所在的位置」。桌面上没有快捷方式的，在开始菜单里右键 PiliPro，选「更多」→「打开文件位置」，再对打开的快捷方式做一次同样的操作。\n'
+                    '5. 打开的文件夹里能看到 PiliPro.exe 和 libmpv-2.dll。把第 2 步解压出来的 libmpv-2.dll 拖进这个文件夹，选「替换目标中的文件」；提示需要管理员权限，点「继续」。\n'
+                    '6. 重新打开 PiliPro。以后每次更新都会装回自带的内核，再做一遍第 3 到 5 步就行，第 2 步解压出来的文件留着别删。',
                   ),
                 ],
                 if (gpu.isNotEmpty) ...[
                   const Divider(),
                   Text('显卡：$gpu', style: head),
                   Text(
-                    '有核显和独显两张卡的电脑，可以在 Windows 设置里搜索「图形设置」，给 PiliBro 指定用哪张。独显解码不一定更强：不支持 HEVC（H.265）、AV1 硬解的老亮机卡，看视频反而不如新一点的核显。播放卡顿时两张都试试。',
+                    '有核显和独显两张卡的电脑，可以在 Windows 设置里搜索「图形设置」，给 PiliPro 指定用哪张。独显解码不一定更强：不支持 HEVC（H.265）、AV1 硬解的老亮机卡，看视频反而不如新一点的核显。播放卡顿时两张都试试。',
                     style: note,
                   ),
                 ],
               ],
             ),
           ),
-          actions: [
+          actions: const [
             TextButton(
               onPressed: SmartDialog.dismiss,
-              child: const Text('知道了'),
-            ), ],);
-      },    );  }}
+              child: Text('知道了'),
+            ),
+          ],
+        );
+      },
+    );
+  }
+
+  /// Windows on ARM（ARM64）诊断：没有两套 mpv 内核和安装包，跳过位宽/AVX2 诊断，仅保留显卡提示
+  static void _showArm64() {
+    final gpu = _exe
+        .lookupFunction<Pointer<Utf16> Function(), Pointer<Utf16> Function()>(
+          'PcCheckGpu',
+        )()
+        .toDartString();
+    SmartDialog.show(
+      useSystem: true,
+      animationType: SmartAnimationType.centerFade_otherSlide,
+      builder: (context) {
+        final theme = Theme.of(context);
+        final head = theme.textTheme.titleSmall;
+        return AlertDialog(
+          title: const Text('电脑位宽与视频流畅度诊断'),
+          content: SingleChildScrollView(
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.start,
+              spacing: 8,
+              children: [
+                Text(
+                  'ARM 架构，没有两套 mpv 内核和安装包，诊断功能不适用。',
+                  style: head,
+                ),
+                const Text(
+                  '64 位自带的播放内核可以直接用。',
+                  style: TextStyle(color: Colors.green),
+                ),
+                const Text(
+                  '已跳过诊断，请直接看实际用 DX11 直通播放视频的体验。',
+                  style: TextStyle(color: Color(0xFF0091BD)),
+                ),
+                if (gpu.isNotEmpty) ...[
+                  const Divider(),
+                  Text('显卡：$gpu', style: head),
+                  Text(
+                    '有核显和独显两张卡的电脑，可以在 Windows 设置里搜索「图形设置」，给 PiliPro 指定用哪张。独显解码不一定更强：不支持 HEVC（H.265）、AV1 硬解的老亮机卡，看视频反而不如新一点的核显。播放卡顿时两张都试试。',
+                    style: TextStyle(color: theme.colorScheme.outline),
+                  ),
+                ],
+              ],
+            ),
+          ),
+          actions: const [
+            TextButton(
+              onPressed: SmartDialog.dismiss,
+              child: Text('知道了'),
+            ),
+          ],
+        );
+      },
+    );
+  }
+}

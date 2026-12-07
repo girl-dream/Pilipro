@@ -1,13 +1,13 @@
 import 'dart:async';
 import 'dart:math';
-import 'package:PiliBro/common/assets.dart';
-import 'package:PiliBro/models_new/video/video_detail/episode.dart';
-import 'package:PiliBro/models_new/video/video_detail/page.dart';
-import 'package:PiliBro/pages/video/controller.dart';
-import 'package:PiliBro/pages/video/introduction/ugc/controller.dart';
-import 'package:PiliBro/utils/extension/num_ext.dart';
-import 'package:PiliBro/utils/id_utils.dart';
-import 'package:PiliBro/utils/scroll_offset_helper.dart';
+import 'package:PiliPro/common/assets.dart';
+import 'package:PiliPro/models_new/video/video_detail/episode.dart';
+import 'package:PiliPro/models_new/video/video_detail/page.dart';
+import 'package:PiliPro/pages/video/controller.dart';
+import 'package:PiliPro/pages/video/introduction/ugc/controller.dart';
+import 'package:PiliPro/utils/extension/num_ext.dart';
+import 'package:PiliPro/utils/id_utils.dart';
+import 'package:PiliPro/utils/scroll_offset_helper.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'package:material_ui/material_ui.dart';
 

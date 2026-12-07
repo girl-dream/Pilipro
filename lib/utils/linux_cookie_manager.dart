@@ -1,8 +1,8 @@
 import 'dart:convert' show jsonEncode;
 import 'dart:io' show Cookie, Platform;
 
-import 'package:PiliBro/utils/accounts.dart';
-import 'package:PiliBro/utils/accounts/account.dart';
+import 'package:PiliPro/utils/accounts.dart';
+import 'package:PiliPro/utils/accounts/account.dart';
 import 'package:flutter/foundation.dart' show debugPrint, kDebugMode;
 import 'package:webview_all_linux/webview_all_linux.dart';
 

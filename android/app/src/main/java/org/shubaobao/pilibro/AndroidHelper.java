@@ -1,6 +1,6 @@
-package org.shubaobao.pilibro;
+package org.shubaobao.pilipro;
 
-import static org.shubaobao.pilibro.MediaHelper.getRemoteAction;
+import static org.shubaobao.pilipro.MediaHelper.getRemoteAction;
 
 import android.annotation.SuppressLint;
 import android.app.Activity;

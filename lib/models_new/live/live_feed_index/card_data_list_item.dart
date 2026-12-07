@@ -1,6 +1,6 @@
-import 'package:PiliBro/models_new/live/live_feed_index/feedback.dart';
-import 'package:PiliBro/models_new/live/live_feed_index/watched_show.dart';
-import 'package:PiliBro/utils/parse_string.dart';
+import 'package:PiliPro/models_new/live/live_feed_index/feedback.dart';
+import 'package:PiliPro/models_new/live/live_feed_index/watched_show.dart';
+import 'package:PiliPro/utils/parse_string.dart';
 
 class CardLiveItem {
   final int? roomid;

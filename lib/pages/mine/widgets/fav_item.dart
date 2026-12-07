@@ -1,7 +1,7 @@
-import 'package:PiliBro/common/widgets/image/network_img_layer.dart';
-import 'package:PiliBro/models_new/fav/fav_folder/list.dart';
-import 'package:PiliBro/utils/bili_utils.dart';
-import 'package:PiliBro/utils/utils.dart';
+import 'package:PiliPro/common/widgets/image/network_img_layer.dart';
+import 'package:PiliPro/models_new/fav/fav_folder/list.dart';
+import 'package:PiliPro/utils/bili_utils.dart';
+import 'package:PiliPro/utils/utils.dart';
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart';
 

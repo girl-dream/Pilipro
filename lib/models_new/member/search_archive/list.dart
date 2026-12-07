@@ -1,5 +1,5 @@
-import 'package:PiliBro/models_new/member/search_archive/slist.dart';
-import 'package:PiliBro/models_new/member/search_archive/vlist.dart';
+import 'package:PiliPro/models_new/member/search_archive/slist.dart';
+import 'package:PiliPro/models_new/member/search_archive/vlist.dart';
 
 class SearchArchiveList {
   List<ListTag>? tags;

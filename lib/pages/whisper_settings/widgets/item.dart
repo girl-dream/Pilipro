@@ -1,6 +1,6 @@
 import 'dart:math';
 
-import 'package:PiliBro/grpc/bilibili/app/im/v1.pb.dart'
+import 'package:PiliPro/grpc/bilibili/app/im/v1.pb.dart'
     show SelectItem, Setting, SettingSwitch;
 import 'package:material_ui/material_ui.dart';
 

@@ -1,5 +1,5 @@
-import 'package:PiliBro/models_new/video/video_detail/dimension.dart';
-import 'package:PiliBro/models_new/video/video_detail/episode.dart'
+import 'package:PiliPro/models_new/video/video_detail/dimension.dart';
+import 'package:PiliPro/models_new/video/video_detail/episode.dart'
     show BaseEpisodeItem;
 
 class EpisodeItem extends BaseEpisodeItem {

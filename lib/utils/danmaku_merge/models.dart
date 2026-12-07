@@ -1,7 +1,7 @@
 // Inspired by pakku.js (https://github.com/xmcp/pakku.js)
 // This file defines internal merge models used by the danmaku merge pipeline.
 
-import 'package:PiliBro/grpc/bilibili/community/service/dm/v1.pb.dart';
+import 'package:PiliPro/grpc/bilibili/community/service/dm/v1.pb.dart';
 
 enum DanmakuMergeReason {
   exact,

@@ -1,10 +1,10 @@
-import 'package:PiliBro/common/style.dart';
-import 'package:PiliBro/common/widgets/image/image_save.dart';
-import 'package:PiliBro/common/widgets/image/network_img_layer.dart';
-import 'package:PiliBro/models/search/result.dart';
-import 'package:PiliBro/utils/num_utils.dart';
-import 'package:PiliBro/utils/page_utils.dart';
-import 'package:PiliBro/utils/platform_utils.dart';
+import 'package:PiliPro/common/style.dart';
+import 'package:PiliPro/common/widgets/image/image_save.dart';
+import 'package:PiliPro/common/widgets/image/network_img_layer.dart';
+import 'package:PiliPro/models/search/result.dart';
+import 'package:PiliPro/utils/num_utils.dart';
+import 'package:PiliPro/utils/page_utils.dart';
+import 'package:PiliPro/utils/platform_utils.dart';
 import 'package:material_ui/material_ui.dart';
 
 class LiveItem extends StatelessWidget {

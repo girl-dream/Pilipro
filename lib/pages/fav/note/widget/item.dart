@@ -1,10 +1,10 @@
-import 'package:PiliBro/common/style.dart';
-import 'package:PiliBro/common/widgets/image/network_img_layer.dart';
-import 'package:PiliBro/common/widgets/select_mask.dart';
-import 'package:PiliBro/models_new/fav/fav_note/list.dart';
-import 'package:PiliBro/pages/fav/note/controller.dart';
-import 'package:PiliBro/utils/page_utils.dart';
-import 'package:PiliBro/utils/platform_utils.dart';
+import 'package:PiliPro/common/style.dart';
+import 'package:PiliPro/common/widgets/image/network_img_layer.dart';
+import 'package:PiliPro/common/widgets/select_mask.dart';
+import 'package:PiliPro/models_new/fav/fav_note/list.dart';
+import 'package:PiliPro/pages/fav/note/controller.dart';
+import 'package:PiliPro/utils/page_utils.dart';
+import 'package:PiliPro/utils/platform_utils.dart';
 import 'package:material_ui/material_ui.dart';
 
 class FavNoteItem extends StatelessWidget {

@@ -1,5 +1,5 @@
-import 'package:PiliBro/models_new/space/space_article/stats.dart';
-import 'package:PiliBro/utils/extension/iterable_ext.dart';
+import 'package:PiliPro/models_new/space/space_article/stats.dart';
+import 'package:PiliPro/utils/extension/iterable_ext.dart';
 
 class SpaceArticleItem {
   String? title;

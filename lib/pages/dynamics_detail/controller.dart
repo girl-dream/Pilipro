@@ -1,14 +1,14 @@
 import 'dart:async';
 
-import 'package:PiliBro/common/widgets/scroll_physics.dart' show ReloadMixin;
-import 'package:PiliBro/http/dynamics.dart';
-import 'package:PiliBro/http/loading_state.dart';
-import 'package:PiliBro/http/reply.dart';
-import 'package:PiliBro/models/dynamics/result.dart';
-import 'package:PiliBro/models_new/dynamic/dyn_mention/item.dart';
-import 'package:PiliBro/pages/common/dyn/common_dyn_controller.dart';
-import 'package:PiliBro/pages/common/reply/reply_controller.dart';
-import 'package:PiliBro/utils/id_utils.dart';
+import 'package:PiliPro/common/widgets/scroll_physics.dart' show ReloadMixin;
+import 'package:PiliPro/http/dynamics.dart';
+import 'package:PiliPro/http/loading_state.dart';
+import 'package:PiliPro/http/reply.dart';
+import 'package:PiliPro/models/dynamics/result.dart';
+import 'package:PiliPro/models_new/dynamic/dyn_mention/item.dart';
+import 'package:PiliPro/pages/common/dyn/common_dyn_controller.dart';
+import 'package:PiliPro/pages/common/reply/reply_controller.dart';
+import 'package:PiliPro/utils/id_utils.dart';
 import 'package:flutter_smart_dialog/flutter_smart_dialog.dart';
 import 'package:get/get.dart';
 

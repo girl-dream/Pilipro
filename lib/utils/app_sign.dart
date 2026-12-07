@@ -1,6 +1,6 @@
 import 'dart:convert' show utf8;
 
-import 'package:PiliBro/utils/bili_device.dart';
+import 'package:PiliPro/utils/bili_device.dart';
 import 'package:crypto/crypto.dart';
 
 abstract final class AppSign {

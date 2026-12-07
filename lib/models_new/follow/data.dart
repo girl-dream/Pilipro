@@ -1,4 +1,4 @@
-import 'package:PiliBro/models_new/follow/list.dart';
+import 'package:PiliPro/models_new/follow/list.dart';
 
 class FollowData {
   List<FollowItemModel>? list;

@@ -1,6 +1,6 @@
 import 'dart:math' as math;
 
-import 'package:PiliBro/plugin/pl_player/controller.dart';
+import 'package:PiliPro/plugin/pl_player/controller.dart';
 import 'package:material_ui/material_ui.dart';
 
 /// 百分位整数直接拼倍速文字：150 → 1.5，105 → 1.05，200 → 2

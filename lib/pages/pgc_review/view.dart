@@ -1,11 +1,11 @@
-import 'package:PiliBro/common/widgets/dialog/simple_dialog_option.dart';
-import 'package:PiliBro/common/widgets/scaffold/simple_scaffold.dart';
-import 'package:PiliBro/models/common/pgc_review_type.dart';
-import 'package:PiliBro/pages/pgc_review/child/controller.dart';
-import 'package:PiliBro/pages/pgc_review/child/view.dart';
-import 'package:PiliBro/pages/pgc_review/post/view.dart';
-import 'package:PiliBro/utils/extension/scroll_controller_ext.dart';
-import 'package:PiliBro/utils/extension/theme_ext.dart';
+import 'package:PiliPro/common/widgets/dialog/simple_dialog_option.dart';
+import 'package:PiliPro/common/widgets/scaffold/simple_scaffold.dart';
+import 'package:PiliPro/models/common/pgc_review_type.dart';
+import 'package:PiliPro/pages/pgc_review/child/controller.dart';
+import 'package:PiliPro/pages/pgc_review/child/view.dart';
+import 'package:PiliPro/pages/pgc_review/post/view.dart';
+import 'package:PiliPro/utils/extension/scroll_controller_ext.dart';
+import 'package:PiliPro/utils/extension/theme_ext.dart';
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart';
 

@@ -1,8 +1,8 @@
-import 'package:PiliBro/models/model_owner.dart';
-import 'package:PiliBro/models/model_video.dart';
-import 'package:PiliBro/models_new/space/space_archive/badge.dart';
-import 'package:PiliBro/models_new/space/space_archive/history.dart';
-import 'package:PiliBro/models_new/space/space_archive/season.dart';
+import 'package:PiliPro/models/model_owner.dart';
+import 'package:PiliPro/models/model_video.dart';
+import 'package:PiliPro/models_new/space/space_archive/badge.dart';
+import 'package:PiliPro/models_new/space/space_archive/history.dart';
+import 'package:PiliPro/models_new/space/space_archive/season.dart';
 
 class SpaceArchiveItem extends BaseSimpleVideoItemModel {
   String? uri;

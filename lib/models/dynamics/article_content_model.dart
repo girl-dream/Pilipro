@@ -1,14 +1,14 @@
-import 'package:PiliBro/common/style.dart' as common_style;
-import 'package:PiliBro/models/dynamics/eva3_comment.dart';
-import 'package:PiliBro/models/dynamics/eva3_opus.dart';
-import 'package:PiliBro/models/dynamics/eva3_toy.dart';
-import 'package:PiliBro/models/dynamics/eva3_user.dart';
-import 'package:PiliBro/models/dynamics/eva3_video.dart';
-import 'package:PiliBro/models/dynamics/eva3_vote.dart';
-import 'package:PiliBro/models/dynamics/result.dart';
-import 'package:PiliBro/models/dynamics/vote_model.dart';
-import 'package:PiliBro/utils/color_utils.dart';
-import 'package:PiliBro/utils/parse_int.dart';
+import 'package:PiliPro/common/style.dart' as common_style;
+import 'package:PiliPro/models/dynamics/eva3_comment.dart';
+import 'package:PiliPro/models/dynamics/eva3_opus.dart';
+import 'package:PiliPro/models/dynamics/eva3_toy.dart';
+import 'package:PiliPro/models/dynamics/eva3_user.dart';
+import 'package:PiliPro/models/dynamics/eva3_video.dart';
+import 'package:PiliPro/models/dynamics/eva3_vote.dart';
+import 'package:PiliPro/models/dynamics/result.dart';
+import 'package:PiliPro/models/dynamics/vote_model.dart';
+import 'package:PiliPro/utils/color_utils.dart';
+import 'package:PiliPro/utils/parse_int.dart';
 
 class ArticleContentModel {
   int? align;

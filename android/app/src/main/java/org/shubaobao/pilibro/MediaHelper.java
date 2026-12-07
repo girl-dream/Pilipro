@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package org.shubaobao.pilibro;
+package org.shubaobao.PiliPro;
 
 import android.app.PendingIntent;
 import android.app.RemoteAction;

@@ -1,8 +1,8 @@
-import 'package:PiliBro/models/dynamics/result.dart';
-import 'package:PiliBro/pages/dynamics_repost/view.dart';
-import 'package:PiliBro/utils/num_utils.dart';
-import 'package:PiliBro/utils/page_utils.dart';
-import 'package:PiliBro/utils/request_utils.dart';
+import 'package:PiliPro/models/dynamics/result.dart';
+import 'package:PiliPro/pages/dynamics_repost/view.dart';
+import 'package:PiliPro/utils/num_utils.dart';
+import 'package:PiliPro/utils/page_utils.dart';
+import 'package:PiliPro/utils/request_utils.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'package:material_ui/material_ui.dart';
 

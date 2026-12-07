@@ -1,5 +1,5 @@
 abstract final class Constants {
-  static const appName = 'PiliBro';
+  static const appName = 'PiliPro';
   static const sourceBranch = 'dev';
 
   static const baseHeaders = {

@@ -1,14 +1,14 @@
 import 'dart:io' show Platform;
 
-import 'package:PiliBro/common/widgets/scaffold/simple_scaffold.dart';
-import 'package:PiliBro/models/common/focus_reaction.dart';
-import 'package:PiliBro/pages/setting/models/model.dart';
-import 'package:PiliBro/pages/setting/widgets/duck_volume_dialog.dart';
-import 'package:PiliBro/services/service_locator.dart';
-import 'package:PiliBro/utils/device_utils.dart';
-import 'package:PiliBro/utils/storage.dart';
-import 'package:PiliBro/utils/storage_key.dart';
-import 'package:PiliBro/utils/storage_pref.dart';
+import 'package:PiliPro/common/widgets/scaffold/simple_scaffold.dart';
+import 'package:PiliPro/models/common/focus_reaction.dart';
+import 'package:PiliPro/pages/setting/models/model.dart';
+import 'package:PiliPro/pages/setting/widgets/duck_volume_dialog.dart';
+import 'package:PiliPro/services/service_locator.dart';
+import 'package:PiliPro/utils/device_utils.dart';
+import 'package:PiliPro/utils/storage.dart';
+import 'package:PiliPro/utils/storage_key.dart';
+import 'package:PiliPro/utils/storage_pref.dart';
 import 'package:material_ui/material_ui.dart';
 
 /// 后台播放与声音：每一项对应底层的一处判断。常用里是视频和听视频共用的

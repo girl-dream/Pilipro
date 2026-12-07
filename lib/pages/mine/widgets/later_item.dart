@@ -1,6 +1,6 @@
-import 'package:PiliBro/common/widgets/image/network_img_layer.dart';
-import 'package:PiliBro/models_new/later/list.dart';
-import 'package:PiliBro/pages/later/widgets/video_card_h_later.dart'
+import 'package:PiliPro/common/widgets/image/network_img_layer.dart';
+import 'package:PiliPro/models_new/later/list.dart';
+import 'package:PiliPro/pages/later/widgets/video_card_h_later.dart'
     show onPushLater;
 import 'package:material_ui/material_ui.dart';
 

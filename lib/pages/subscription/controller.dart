@@ -1,10 +1,10 @@
-import 'package:PiliBro/http/fav.dart';
-import 'package:PiliBro/http/loading_state.dart';
-import 'package:PiliBro/http/user.dart';
-import 'package:PiliBro/models_new/sub/sub/data.dart';
-import 'package:PiliBro/models_new/sub/sub/list.dart';
-import 'package:PiliBro/pages/common/common_list_controller.dart';
-import 'package:PiliBro/utils/accounts.dart';
+import 'package:PiliPro/http/fav.dart';
+import 'package:PiliPro/http/loading_state.dart';
+import 'package:PiliPro/http/user.dart';
+import 'package:PiliPro/models_new/sub/sub/data.dart';
+import 'package:PiliPro/models_new/sub/sub/list.dart';
+import 'package:PiliPro/pages/common/common_list_controller.dart';
+import 'package:PiliPro/utils/accounts.dart';
 import 'package:flutter_smart_dialog/flutter_smart_dialog.dart';
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart';

@@ -1,8 +1,8 @@
 import 'dart:io' show Platform;
 
-import 'package:PiliBro/plugin/pl_player/models/orientation_mode.dart';
-import 'package:PiliBro/utils/device_utils.dart';
-import 'package:PiliBro/utils/orientation_policy.dart';
+import 'package:PiliPro/plugin/pl_player/models/orientation_mode.dart';
+import 'package:PiliPro/utils/device_utils.dart';
+import 'package:PiliPro/utils/orientation_policy.dart';
 
 abstract final class BrotherDiagnosticListener {
   static const int metrics = 1;

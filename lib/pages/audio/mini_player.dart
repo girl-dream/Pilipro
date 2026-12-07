@@ -1,15 +1,15 @@
 import 'dart:io' show File;
 
-import 'package:PiliBro/common/widgets/image/network_img_layer.dart';
-import 'package:PiliBro/grpc/bilibili/app/listener/v1.pbenum.dart'
+import 'package:PiliPro/common/widgets/image/network_img_layer.dart';
+import 'package:PiliPro/grpc/bilibili/app/listener/v1.pbenum.dart'
     show PlaylistSource;
-import 'package:PiliBro/models/common/video/video_type.dart';
-import 'package:PiliBro/pages/audio/controller.dart';
-import 'package:PiliBro/pages/audio/session.dart';
-import 'package:PiliBro/pages/audio/view.dart';
-import 'package:PiliBro/utils/page_utils.dart';
-import 'package:PiliBro/utils/path_utils.dart';
-import 'package:PiliBro/utils/storage_pref.dart';
+import 'package:PiliPro/models/common/video/video_type.dart';
+import 'package:PiliPro/pages/audio/controller.dart';
+import 'package:PiliPro/pages/audio/session.dart';
+import 'package:PiliPro/pages/audio/view.dart';
+import 'package:PiliPro/utils/page_utils.dart';
+import 'package:PiliPro/utils/path_utils.dart';
+import 'package:PiliPro/utils/storage_pref.dart';
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:path/path.dart' as path;

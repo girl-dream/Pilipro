@@ -1,10 +1,10 @@
 import 'dart:async';
 import 'dart:io';
 
-import 'package:PiliBro/http/init.dart';
-import 'package:PiliBro/models_new/download/bili_download_entry_info.dart';
-import 'package:PiliBro/utils/extension/file_ext.dart';
-import 'package:PiliBro/utils/extension/string_ext.dart';
+import 'package:PiliPro/http/init.dart';
+import 'package:PiliPro/models_new/download/bili_download_entry_info.dart';
+import 'package:PiliPro/utils/extension/file_ext.dart';
+import 'package:PiliPro/utils/extension/string_ext.dart';
 import 'package:dio/dio.dart';
 
 class DownloadManager {

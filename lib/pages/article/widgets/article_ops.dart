@@ -1,12 +1,12 @@
 import 'dart:math' as math;
 
-import 'package:PiliBro/common/style.dart';
-import 'package:PiliBro/models_new/article/article_view/ops.dart';
-import 'package:PiliBro/pages/article/widgets/sliver_list_ext.dart';
-import 'package:PiliBro/pages/dynamics/widgets/vote.dart';
-import 'package:PiliBro/utils/app_scheme.dart';
-import 'package:PiliBro/utils/extension/num_ext.dart';
-import 'package:PiliBro/utils/image_utils.dart';
+import 'package:PiliPro/common/style.dart';
+import 'package:PiliPro/models_new/article/article_view/ops.dart';
+import 'package:PiliPro/pages/article/widgets/sliver_list_ext.dart';
+import 'package:PiliPro/pages/dynamics/widgets/vote.dart';
+import 'package:PiliPro/utils/app_scheme.dart';
+import 'package:PiliPro/utils/extension/num_ext.dart';
+import 'package:PiliPro/utils/image_utils.dart';
 import 'package:cached_network_image_ce/cached_network_image.dart';
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart';

@@ -1,17 +1,17 @@
 import 'dart:io' show Platform;
 import 'dart:math' as math;
 
-import 'package:PiliBro/common/widgets/custom_icon.dart';
-import 'package:PiliBro/common/widgets/extra_hittest_stack.dart';
-import 'package:PiliBro/common/widgets/scaffold/simple_scaffold.dart';
-import 'package:PiliBro/models_new/live/live_superchat/item.dart';
-import 'package:PiliBro/pages/live_room/superchat/superchat_card.dart';
-import 'package:PiliBro/plugin/pl_player/utils/fullscreen.dart';
-import 'package:PiliBro/utils/extension/num_ext.dart';
-import 'package:PiliBro/utils/platform_utils.dart';
-import 'package:PiliBro/utils/storage.dart';
-import 'package:PiliBro/utils/storage_key.dart';
-import 'package:PiliBro/utils/storage_pref.dart';
+import 'package:PiliPro/common/widgets/custom_icon.dart';
+import 'package:PiliPro/common/widgets/extra_hittest_stack.dart';
+import 'package:PiliPro/common/widgets/scaffold/simple_scaffold.dart';
+import 'package:PiliPro/models_new/live/live_superchat/item.dart';
+import 'package:PiliPro/pages/live_room/superchat/superchat_card.dart';
+import 'package:PiliPro/plugin/pl_player/utils/fullscreen.dart';
+import 'package:PiliPro/utils/extension/num_ext.dart';
+import 'package:PiliPro/utils/platform_utils.dart';
+import 'package:PiliPro/utils/storage.dart';
+import 'package:PiliPro/utils/storage_key.dart';
+import 'package:PiliPro/utils/storage_pref.dart';
 import 'package:material_ui/material_ui.dart';
 
 const kFullScreenSCWidth = 255.0;

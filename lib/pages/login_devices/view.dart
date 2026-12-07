@@ -1,12 +1,12 @@
-import 'package:PiliBro/common/widgets/flutter/list_tile.dart';
-import 'package:PiliBro/common/widgets/flutter/refresh_indicator.dart';
-import 'package:PiliBro/common/widgets/loading_widget/http_error.dart';
-import 'package:PiliBro/common/widgets/scaffold/simple_scaffold.dart';
-import 'package:PiliBro/common/widgets/view_sliver_safe_area.dart';
-import 'package:PiliBro/http/loading_state.dart';
-import 'package:PiliBro/models_new/login_devices/device.dart';
-import 'package:PiliBro/pages/login_devices/controller.dart';
-import 'package:PiliBro/utils/extension/widget_ext.dart';
+import 'package:PiliPro/common/widgets/flutter/list_tile.dart';
+import 'package:PiliPro/common/widgets/flutter/refresh_indicator.dart';
+import 'package:PiliPro/common/widgets/loading_widget/http_error.dart';
+import 'package:PiliPro/common/widgets/scaffold/simple_scaffold.dart';
+import 'package:PiliPro/common/widgets/view_sliver_safe_area.dart';
+import 'package:PiliPro/http/loading_state.dart';
+import 'package:PiliPro/models_new/login_devices/device.dart';
+import 'package:PiliPro/pages/login_devices/controller.dart';
+import 'package:PiliPro/utils/extension/widget_ext.dart';
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart' hide ListTile;
 

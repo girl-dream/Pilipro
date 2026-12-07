@@ -1,7 +1,7 @@
-import 'package:PiliBro/common/widgets/pendant_avatar.dart';
-import 'package:PiliBro/models/search/result.dart';
-import 'package:PiliBro/utils/bili_utils.dart';
-import 'package:PiliBro/utils/num_utils.dart';
+import 'package:PiliPro/common/widgets/pendant_avatar.dart';
+import 'package:PiliPro/models/search/result.dart';
+import 'package:PiliPro/utils/bili_utils.dart';
+import 'package:PiliPro/utils/num_utils.dart';
 import 'package:get/get_core/src/get_main.dart';
 import 'package:get/get_navigation/src/extension_navigation.dart';
 import 'package:material_ui/material_ui.dart';

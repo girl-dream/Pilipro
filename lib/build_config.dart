@@ -1,5 +1,5 @@
 abstract final class BuildConfig {
-  static const editionName = r'Pilipro';
+  static const editionName = r'PiliPro';
   static const int versionCode = int.fromEnvironment(
     'pili.code',
     defaultValue: 1,

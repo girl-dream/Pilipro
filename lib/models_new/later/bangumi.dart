@@ -1,4 +1,4 @@
-import 'package:PiliBro/models_new/later/season.dart';
+import 'package:PiliPro/models_new/later/season.dart';
 
 class Bangumi {
   int? epId;

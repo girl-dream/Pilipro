@@ -1,4 +1,4 @@
-import 'package:PiliBro/models/common/enum_with_label.dart';
+import 'package:PiliPro/models/common/enum_with_label.dart';
 
 enum ArchiveOrderTypeWeb with EnumWithLabel {
   pubdate('最新发布'),

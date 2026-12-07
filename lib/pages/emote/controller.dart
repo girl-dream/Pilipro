@@ -1,7 +1,7 @@
-import 'package:PiliBro/http/loading_state.dart';
-import 'package:PiliBro/http/reply.dart';
-import 'package:PiliBro/models_new/emote/package.dart';
-import 'package:PiliBro/pages/common/common_list_controller.dart';
+import 'package:PiliPro/http/loading_state.dart';
+import 'package:PiliPro/http/reply.dart';
+import 'package:PiliPro/models_new/emote/package.dart';
+import 'package:PiliPro/pages/common/common_list_controller.dart';
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart';
 

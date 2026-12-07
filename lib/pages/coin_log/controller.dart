@@ -1,8 +1,8 @@
-import 'package:PiliBro/http/loading_state.dart';
-import 'package:PiliBro/http/user.dart';
-import 'package:PiliBro/models_new/coin_log/data.dart';
-import 'package:PiliBro/models_new/coin_log/list.dart';
-import 'package:PiliBro/pages/log_table/controller.dart';
+import 'package:PiliPro/http/loading_state.dart';
+import 'package:PiliPro/http/user.dart';
+import 'package:PiliPro/models_new/coin_log/data.dart';
+import 'package:PiliPro/models_new/coin_log/list.dart';
+import 'package:PiliPro/pages/log_table/controller.dart';
 
 class CoinLogController extends LogController<CoinLogData, CoinLogItem> {
   @override

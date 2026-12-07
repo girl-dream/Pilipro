@@ -1,21 +1,21 @@
 import 'dart:io' show Platform;
 
-import 'package:PiliBro/common/widgets/custom_icon.dart';
-import 'package:PiliBro/common/widgets/scaffold/simple_scaffold.dart';
-import 'package:PiliBro/models/common/audio_normalization.dart';
-import 'package:PiliBro/pages/setting/models/model.dart';
-import 'package:PiliBro/pages/setting/models/play_settings.dart'
+import 'package:PiliPro/common/widgets/custom_icon.dart';
+import 'package:PiliPro/common/widgets/scaffold/simple_scaffold.dart';
+import 'package:PiliPro/models/common/audio_normalization.dart';
+import 'package:PiliPro/pages/setting/models/model.dart';
+import 'package:PiliPro/pages/setting/models/play_settings.dart'
     show audioNormalization, showMaxVolumeDialog, showPlayerVolumeDialog;
-import 'package:PiliBro/pages/setting/models/video_settings.dart'
+import 'package:PiliPro/pages/setting/models/video_settings.dart'
     show showAudioOutputDialog;
-import 'package:PiliBro/services/service_locator.dart';
-import 'package:PiliBro/utils/android/android_helper.dart';
-import 'package:PiliBro/utils/audio_first_mode.dart';
-import 'package:PiliBro/utils/desktop/window_controller.dart';
-import 'package:PiliBro/utils/ios/pip_helper.dart';
-import 'package:PiliBro/utils/platform_utils.dart';
-import 'package:PiliBro/utils/storage_key.dart';
-import 'package:PiliBro/utils/storage_pref.dart';
+import 'package:PiliPro/services/service_locator.dart';
+import 'package:PiliPro/utils/android/android_helper.dart';
+import 'package:PiliPro/utils/audio_first_mode.dart';
+import 'package:PiliPro/utils/desktop/window_controller.dart';
+import 'package:PiliPro/utils/ios/pip_helper.dart';
+import 'package:PiliPro/utils/platform_utils.dart';
+import 'package:PiliPro/utils/storage_key.dart';
+import 'package:PiliPro/utils/storage_pref.dart';
 import 'package:flutter/foundation.dart' show kDebugMode;
 import 'package:flutter_smart_dialog/flutter_smart_dialog.dart';
 import 'package:get/get.dart';
@@ -143,7 +143,7 @@ class AudioSettingsPage extends StatelessWidget {
   Widget build(BuildContext context) {
     final settings = audioSettings;
     return SimpleScaffold(
-      appBar: AppBar(title: const Text(r'特色播放~ pilipro的播放器工具箱')),
+      appBar: AppBar(title: const Text(r'特色播放~ PiliPro的播放器工具箱')),
       body: ListView.builder(
         padding: EdgeInsets.only(
           bottom: MediaQuery.viewPaddingOf(context).bottom + 100,

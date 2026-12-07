@@ -1,21 +1,21 @@
 import 'dart:async';
 import 'dart:io' show Platform;
 
-import 'package:PiliBro/common/widgets/route_aware_mixin.dart'
+import 'package:PiliPro/common/widgets/route_aware_mixin.dart'
     show routeObserver;
-import 'package:PiliBro/common/widgets/selection_text.dart';
-import 'package:PiliBro/http/browser_ua.dart';
-import 'package:PiliBro/main.dart' show webViewEnvironment;
-import 'package:PiliBro/models/common/webview_menu_type.dart';
-import 'package:PiliBro/plugin/linux_webview.dart';
-import 'package:PiliBro/utils/app_scheme.dart';
-import 'package:PiliBro/utils/cache_manager.dart';
-import 'package:PiliBro/utils/extension/num_ext.dart';
-import 'package:PiliBro/utils/extension/string_ext.dart';
-import 'package:PiliBro/utils/linux_cookie_manager.dart';
-import 'package:PiliBro/utils/login_utils.dart';
-import 'package:PiliBro/utils/page_utils.dart';
-import 'package:PiliBro/utils/utils.dart';
+import 'package:PiliPro/common/widgets/selection_text.dart';
+import 'package:PiliPro/http/browser_ua.dart';
+import 'package:PiliPro/main.dart' show webViewEnvironment;
+import 'package:PiliPro/models/common/webview_menu_type.dart';
+import 'package:PiliPro/plugin/linux_webview.dart';
+import 'package:PiliPro/utils/app_scheme.dart';
+import 'package:PiliPro/utils/cache_manager.dart';
+import 'package:PiliPro/utils/extension/num_ext.dart';
+import 'package:PiliPro/utils/extension/string_ext.dart';
+import 'package:PiliPro/utils/linux_cookie_manager.dart';
+import 'package:PiliPro/utils/login_utils.dart';
+import 'package:PiliPro/utils/page_utils.dart';
+import 'package:PiliPro/utils/utils.dart';
 import 'package:flutter/foundation.dart' show kDebugMode;
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
@@ -217,12 +217,12 @@ class _WebviewPageState extends State<WebviewPage> with RouteAware {
 document.addEventListener('click', function(e) {
   var finishBtn = e.target && e.target.closest ? e.target.closest('.finish-btn') : null;
   if (finishBtn) {
-    window.PiliBro.postMessage('finishButtonClicked');
+    window.PiliPro.postMessage('finishButtonClicked');
     return;
   }
   var infoBar = e.target && e.target.closest ? e.target.closest('.info-bar') : null;
   if (infoBar) {
-    window.PiliBro.postMessage('infoBarClicked');
+    window.PiliPro.postMessage('infoBarClicked');
     return;
   }
 }, true);
@@ -569,7 +569,7 @@ class _LinuxContextMenuButton extends StatefulWidget {
 
 class _LinuxContextMenuButtonState extends State<_LinuxContextMenuButton> {
   static const _channel = MethodChannel(
-    'org.shubaobao.pilibro/linux_context_menu',
+    'org.shubaobao.PiliPro/linux_context_menu',
   );
   static int _nextRequestId = 0;
   int? _requestId;

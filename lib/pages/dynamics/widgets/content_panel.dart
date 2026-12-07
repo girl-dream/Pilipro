@@ -1,19 +1,19 @@
 // 内容
-import 'package:PiliBro/common/widgets/custom_icon.dart';
-import 'package:PiliBro/common/widgets/image/network_img_layer.dart';
-import 'package:PiliBro/common/widgets/image_grid/image_grid_view.dart';
-import 'package:PiliBro/common/widgets/selection_text.dart';
-import 'package:PiliBro/common/widgets/text_more/text_more.dart';
-import 'package:PiliBro/models/dynamics/result.dart';
-import 'package:PiliBro/pages/dynamics/widgets/rich_node_panel.dart';
-import 'package:PiliBro/utils/extension/iterable_ext.dart';
-import 'package:PiliBro/utils/extension/selectable_region_ext.dart';
-import 'package:PiliBro/utils/page_utils.dart';
+import 'package:PiliPro/common/widgets/custom_icon.dart';
+import 'package:PiliPro/common/widgets/image/network_img_layer.dart';
+import 'package:PiliPro/common/widgets/image_grid/image_grid_view.dart';
+import 'package:PiliPro/common/widgets/selection_text.dart';
+import 'package:PiliPro/common/widgets/text_more/text_more.dart';
+import 'package:PiliPro/models/dynamics/result.dart';
+import 'package:PiliPro/pages/dynamics/widgets/rich_node_panel.dart';
+import 'package:PiliPro/utils/extension/iterable_ext.dart';
+import 'package:PiliPro/utils/extension/selectable_region_ext.dart';
+import 'package:PiliPro/utils/page_utils.dart';
 import 'package:collection/collection.dart' show IterableExtension;
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart';
 
-part 'package:PiliBro/common/widgets/context_menu/dyn_menu_helper.dart';
+part 'package:PiliPro/common/widgets/context_menu/dyn_menu_helper.dart';
 
 Widget content(
   BuildContext context, {

@@ -1,6 +1,6 @@
-import 'package:PiliBro/utils/extension/get_ext.dart';
-import 'package:PiliBro/utils/extension/iterable_ext.dart';
-import 'package:PiliBro/utils/page_utils.dart';
+import 'package:PiliPro/utils/extension/get_ext.dart';
+import 'package:PiliPro/utils/extension/iterable_ext.dart';
+import 'package:PiliPro/utils/page_utils.dart';
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart';
 

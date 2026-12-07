@@ -1,4 +1,4 @@
-package org.shubaobao.pilibro
+package org.shubaobao.PiliPro
 
 import android.annotation.TargetApi
 import android.app.UiModeManager
@@ -42,7 +42,7 @@ class MainActivity : AudioServiceActivity() {
         super.configureFlutterEngine(flutterEngine)
         // Android 17 (API 37) blocks local-network traffic until ACCESS_LOCAL_NETWORK
         // is granted; it is asked for only when the router page opens.
-        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "pilibro/local_network")
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "PiliPro/local_network")
             .setMethodCallHandler { _, result ->
                 if (Build.VERSION.SDK_INT < 37 ||
                     checkSelfPermission(LOCAL_NETWORK) == PackageManager.PERMISSION_GRANTED
@@ -55,7 +55,7 @@ class MainActivity : AudioServiceActivity() {
                 }
             }
 
-        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "pilibro/orientation")
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "PiliPro/orientation")
             .setMethodCallHandler { call, result ->
                 when (call.method) {
                     "systemAutoRotate" -> result.success(
@@ -74,7 +74,7 @@ class MainActivity : AudioServiceActivity() {
                 }
             }
 
-        EventChannel(flutterEngine.dartExecutor.binaryMessenger, "pilibro/orientation_proposed")
+        EventChannel(flutterEngine.dartExecutor.binaryMessenger, "PiliPro/orientation_proposed")
             .setStreamHandler(object : EventChannel.StreamHandler {
                 override fun onListen(arguments: Any?, events: EventChannel.EventSink) {
                     startProposedRotation(events)
@@ -85,7 +85,7 @@ class MainActivity : AudioServiceActivity() {
                 }
             })
 
-        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "pilibro/desktop_icon")
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "PiliPro/desktop_icon")
             .setMethodCallHandler { call, result ->
                 when (call.method) {
                     "getCurrentBuiltInIcon" -> {
@@ -123,7 +123,7 @@ class MainActivity : AudioServiceActivity() {
 
         PlaybackBridge(applicationContext, flutterEngine.dartExecutor.binaryMessenger)
 
-        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "pilibro/device")
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "PiliPro/device")
             .setMethodCallHandler { call, result ->
                 when (call.method) {
                     "firstRunHints" -> result.success(firstRunDeviceHints())
@@ -374,7 +374,7 @@ class MainActivity : AudioServiceActivity() {
         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.O) {
             @Suppress("DEPRECATION")
             sendBroadcast(Intent("com.android.launcher.action.INSTALL_SHORTCUT").apply {
-                putExtra(Intent.EXTRA_SHORTCUT_NAME, "PiliBro")
+                putExtra(Intent.EXTRA_SHORTCUT_NAME, "PiliPro")
                 putExtra(Intent.EXTRA_SHORTCUT_ICON, bitmap)
                 putExtra(Intent.EXTRA_SHORTCUT_INTENT, shortcutIntent)
             })
@@ -385,7 +385,7 @@ class MainActivity : AudioServiceActivity() {
         if (!manager.isRequestPinShortcutSupported) return 0
 
         val shortcut = ShortcutInfo.Builder(this, "custom_desktop_icon")
-            .setShortLabel("PiliBro")
+            .setShortLabel("PiliPro")
             .setIcon(Icon.createWithAdaptiveBitmap(bitmap))
             .setIntent(shortcutIntent)
             .build()

@@ -1,5 +1,5 @@
-import 'package:PiliBro/models/model_avatar.dart';
-import 'package:PiliBro/models_new/live/live_feed_index/watched_show.dart';
+import 'package:PiliPro/models/model_avatar.dart';
+import 'package:PiliPro/models_new/live/live_feed_index/watched_show.dart';
 
 class MemberInfoModel {
   MemberInfoModel({

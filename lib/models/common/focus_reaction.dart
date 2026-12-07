@@ -1,4 +1,4 @@
-import 'package:PiliBro/models/common/enum_with_label.dart';
+import 'package:PiliPro/models/common/enum_with_label.dart';
 
 /// 其他 App 出声时怎么反应；压低多少见「压低到」
 enum FocusReaction with EnumWithLabel {

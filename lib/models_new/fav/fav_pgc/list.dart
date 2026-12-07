@@ -1,5 +1,5 @@
-import 'package:PiliBro/models_new/fav/fav_pgc/new_ep.dart';
-import 'package:PiliBro/pages/common/multi_select/base.dart';
+import 'package:PiliPro/models_new/fav/fav_pgc/new_ep.dart';
+import 'package:PiliPro/pages/common/multi_select/base.dart';
 
 class FavPgcItemModel with MultiSelectData {
   int? seasonId;

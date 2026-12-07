@@ -1,8 +1,8 @@
-import 'package:PiliBro/common/widgets/pendant_avatar.dart';
-import 'package:PiliBro/grpc/bilibili/app/dynamic/v2.pb.dart'
+import 'package:PiliPro/common/widgets/pendant_avatar.dart';
+import 'package:PiliPro/grpc/bilibili/app/dynamic/v2.pb.dart'
     show ModuleAuthor;
-import 'package:PiliBro/utils/bili_utils.dart';
-import 'package:PiliBro/utils/extension/theme_ext.dart';
+import 'package:PiliPro/utils/bili_utils.dart';
+import 'package:PiliPro/utils/extension/theme_ext.dart';
 import 'package:get/get_core/src/get_main.dart';
 import 'package:get/get_navigation/src/extension_navigation.dart';
 import 'package:material_ui/material_ui.dart';

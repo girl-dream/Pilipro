@@ -1,16 +1,16 @@
 import 'dart:async' show StreamSubscription;
 
-import 'package:PiliBro/common/assets.dart';
-import 'package:PiliBro/models_new/pgc/pgc_info_model/episode.dart';
-import 'package:PiliBro/models_new/pgc/pgc_info_model/new_ep.dart';
-import 'package:PiliBro/models_new/video/video_detail/episode.dart'
+import 'package:PiliPro/common/assets.dart';
+import 'package:PiliPro/models_new/pgc/pgc_info_model/episode.dart';
+import 'package:PiliPro/models_new/pgc/pgc_info_model/new_ep.dart';
+import 'package:PiliPro/models_new/video/video_detail/episode.dart'
     hide EpisodeItem;
-import 'package:PiliBro/pages/video/introduction/pgc/controller.dart';
-import 'package:PiliBro/utils/accounts.dart';
-import 'package:PiliBro/utils/extension/num_ext.dart';
-import 'package:PiliBro/utils/extension/theme_ext.dart';
-import 'package:PiliBro/utils/scroll_offset_helper.dart';
-import 'package:PiliBro/utils/utils.dart';
+import 'package:PiliPro/pages/video/introduction/pgc/controller.dart';
+import 'package:PiliPro/utils/accounts.dart';
+import 'package:PiliPro/utils/extension/num_ext.dart';
+import 'package:PiliPro/utils/extension/theme_ext.dart';
+import 'package:PiliPro/utils/scroll_offset_helper.dart';
+import 'package:PiliPro/utils/utils.dart';
 import 'package:flutter_smart_dialog/flutter_smart_dialog.dart';
 import 'package:flutter_svg/svg.dart';
 import 'package:material_ui/material_ui.dart';

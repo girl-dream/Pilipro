@@ -1,5 +1,5 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="org.shubaobao.pilibro">
+    package="org.shubaobao.pilipro">
 
     <uses-permission android:name="android.permission.READ_PHONE_STATE" />
 
@@ -92,7 +92,7 @@
                 android:name="io.flutter.embedding.android.NormalTheme"
                 android:resource="@style/NormalTheme" />
 
-            <intent-filter android:label="PiliBro">
+            <intent-filter android:label="PiliPro">
                 <action android:name="android.intent.action.VIEW" />
 
                 <category android:name="android.intent.category.DEFAULT" />
@@ -118,10 +118,10 @@
                 <!--<data android:host="bangumi.bilibili.com"/>-->
                 <!--<data android:host="space.bilibili.com"/>-->
             </intent-filter>
-            <intent-filter android:label="PiliBro">
+            <intent-filter android:label="PiliPro">
                 <action android:name="android.intent.action.VIEW" />
                 <action android:name="android.intent.action.SEARCH" />
-                <action android:name="org.shubaobao.pilibro.SHORTCUT" />
+                <action android:name="org.shubaobao.PiliPro.SHORTCUT" />
 
                 <category android:name="android.intent.category.DEFAULT" />
                 <category android:name="android.intent.category.BROWSABLE" />

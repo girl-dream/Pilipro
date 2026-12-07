@@ -4,9 +4,9 @@ import 'dart:io' show Platform;
 import 'package:flutter/services.dart';
 
 abstract final class OrientationPlatform {
-  static const _channel = MethodChannel('pilibro/orientation');
+  static const _channel = MethodChannel('PiliPro/orientation');
   static const _proposedRotationChannel =
-      EventChannel('pilibro/orientation_proposed');
+      EventChannel('PiliPro/orientation_proposed');
 
   static final Stream<int> proposedRotations = _proposedRotationChannel
       .receiveBroadcastStream()

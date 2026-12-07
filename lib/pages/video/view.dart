@@ -2,88 +2,88 @@ import 'dart:async' show scheduleMicrotask;
 import 'dart:io' show Platform;
 import 'dart:math';
 
-import 'package:PiliBro/common/assets.dart';
-import 'package:PiliBro/common/style.dart';
-import 'package:PiliBro/common/widgets/custom_icon.dart';
-import 'package:PiliBro/common/widgets/flutter/pop_scope.dart';
-import 'package:PiliBro/common/widgets/image/network_img_layer.dart';
-import 'package:PiliBro/common/widgets/keep_alive_wrapper.dart';
-import 'package:PiliBro/common/widgets/progress_bar/audio_video_progress_bar.dart'
+import 'package:PiliPro/common/assets.dart';
+import 'package:PiliPro/common/style.dart';
+import 'package:PiliPro/common/widgets/custom_icon.dart';
+import 'package:PiliPro/common/widgets/flutter/pop_scope.dart';
+import 'package:PiliPro/common/widgets/image/network_img_layer.dart';
+import 'package:PiliPro/common/widgets/keep_alive_wrapper.dart';
+import 'package:PiliPro/common/widgets/progress_bar/audio_video_progress_bar.dart'
     as player;
-import 'package:PiliBro/common/widgets/route_aware_mixin.dart';
-import 'package:PiliBro/common/widgets/scaffold/mini_scaffold.dart';
-import 'package:PiliBro/common/widgets/scaffold/simple_scaffold.dart';
-import 'package:PiliBro/common/widgets/scroll_behavior.dart'
+import 'package:PiliPro/common/widgets/route_aware_mixin.dart';
+import 'package:PiliPro/common/widgets/scaffold/mini_scaffold.dart';
+import 'package:PiliPro/common/widgets/scaffold/simple_scaffold.dart';
+import 'package:PiliPro/common/widgets/scroll_behavior.dart'
     show NoOverscrollIndicator;
-import 'package:PiliBro/common/widgets/scroll_physics.dart'
+import 'package:PiliPro/common/widgets/scroll_physics.dart'
     show tabBarView, platformAlwaysClampingPhysics, platformClampingPhysics;
-import 'package:PiliBro/common/widgets/simple_app_bar.dart';
-import 'package:PiliBro/common/widgets/sliver/video_header.dart';
-import 'package:PiliBro/common/widgets/svg/play_icon.dart';
-import 'package:PiliBro/common/widgets/video_card/video_card_h.dart';
-import 'package:PiliBro/models/common/episode_panel_type.dart';
-import 'package:PiliBro/models/common/pgc_episode_type.dart';
-import 'package:PiliBro/models/model_hot_video_item.dart';
-import 'package:PiliBro/models_new/pgc/pgc_info_model/result.dart';
-import 'package:PiliBro/models_new/video/video_detail/episode.dart' as ugc;
-import 'package:PiliBro/models_new/video/video_tag/data.dart';
-import 'package:PiliBro/pages/common/common_intro_controller.dart';
-import 'package:PiliBro/pages/danmaku/view.dart';
-import 'package:PiliBro/pages/episode_panel/view.dart';
-import 'package:PiliBro/pages/video/ai_conclusion/view.dart';
-import 'package:PiliBro/pages/audio/mini_player.dart'
+import 'package:PiliPro/common/widgets/simple_app_bar.dart';
+import 'package:PiliPro/common/widgets/sliver/video_header.dart';
+import 'package:PiliPro/common/widgets/svg/play_icon.dart';
+import 'package:PiliPro/common/widgets/video_card/video_card_h.dart';
+import 'package:PiliPro/models/common/episode_panel_type.dart';
+import 'package:PiliPro/models/common/pgc_episode_type.dart';
+import 'package:PiliPro/models/model_hot_video_item.dart';
+import 'package:PiliPro/models_new/pgc/pgc_info_model/result.dart';
+import 'package:PiliPro/models_new/video/video_detail/episode.dart' as ugc;
+import 'package:PiliPro/models_new/video/video_tag/data.dart';
+import 'package:PiliPro/pages/common/common_intro_controller.dart';
+import 'package:PiliPro/pages/danmaku/view.dart';
+import 'package:PiliPro/pages/episode_panel/view.dart';
+import 'package:PiliPro/pages/video/ai_conclusion/view.dart';
+import 'package:PiliPro/pages/audio/mini_player.dart'
     show LastVideo, PlaybackBar;
-import 'package:PiliBro/pages/audio/session.dart';
-import 'package:PiliBro/pages/video/controller.dart';
-import 'package:PiliBro/pages/video/introduction/local/controller.dart';
-import 'package:PiliBro/pages/video/introduction/local/view.dart';
-import 'package:PiliBro/pages/video/introduction/pgc/controller.dart';
-import 'package:PiliBro/pages/video/introduction/pgc/view.dart';
-import 'package:PiliBro/pages/video/introduction/pgc/widgets/intro_detail.dart';
-import 'package:PiliBro/pages/video/introduction/pgc/widgets/season.dart'
+import 'package:PiliPro/pages/audio/session.dart';
+import 'package:PiliPro/pages/video/controller.dart';
+import 'package:PiliPro/pages/video/introduction/local/controller.dart';
+import 'package:PiliPro/pages/video/introduction/local/view.dart';
+import 'package:PiliPro/pages/video/introduction/pgc/controller.dart';
+import 'package:PiliPro/pages/video/introduction/pgc/view.dart';
+import 'package:PiliPro/pages/video/introduction/pgc/widgets/intro_detail.dart';
+import 'package:PiliPro/pages/video/introduction/pgc/widgets/season.dart'
     as pgc;
-import 'package:PiliBro/pages/video/introduction/ugc/controller.dart';
-import 'package:PiliBro/pages/video/introduction/ugc/view.dart';
-import 'package:PiliBro/pages/video/introduction/ugc/widgets/page.dart';
-import 'package:PiliBro/pages/video/introduction/ugc/widgets/season.dart'
+import 'package:PiliPro/pages/video/introduction/ugc/controller.dart';
+import 'package:PiliPro/pages/video/introduction/ugc/view.dart';
+import 'package:PiliPro/pages/video/introduction/ugc/widgets/page.dart';
+import 'package:PiliPro/pages/video/introduction/ugc/widgets/season.dart'
     as ugc;
-import 'package:PiliBro/pages/video/member/controller.dart';
-import 'package:PiliBro/pages/video/member/view.dart';
-import 'package:PiliBro/pages/video/related/view.dart';
-import 'package:PiliBro/pages/video/reply/controller.dart';
-import 'package:PiliBro/pages/video/reply/view.dart';
-import 'package:PiliBro/pages/video/view_point/view.dart';
-import 'package:PiliBro/pages/video/widgets/header_control.dart';
-import 'package:PiliBro/pages/video/widgets/intro_layout.dart';
-import 'package:PiliBro/pages/video/widgets/player_focus.dart';
-import 'package:PiliBro/plugin/pl_player/controller.dart';
-import 'package:PiliBro/plugin/pl_player/models/auto_fullscreen_mode.dart';
-import 'package:PiliBro/plugin/pl_player/models/fullscreen_mode.dart';
-import 'package:PiliBro/plugin/pl_player/models/orientation_mode.dart';
-import 'package:PiliBro/plugin/pl_player/models/play_repeat.dart';
-import 'package:PiliBro/plugin/pl_player/models/play_status.dart';
-import 'package:PiliBro/plugin/pl_player/utils/fullscreen.dart';
-import 'package:PiliBro/plugin/pl_player/view/view.dart';
-import 'package:PiliBro/services/playback_stats_service.dart';
-import 'package:PiliBro/services/pip_overlay_service.dart';
-import 'package:PiliBro/services/service_locator.dart';
-import 'package:PiliBro/services/shutdown_timer_service.dart'
+import 'package:PiliPro/pages/video/member/controller.dart';
+import 'package:PiliPro/pages/video/member/view.dart';
+import 'package:PiliPro/pages/video/related/view.dart';
+import 'package:PiliPro/pages/video/reply/controller.dart';
+import 'package:PiliPro/pages/video/reply/view.dart';
+import 'package:PiliPro/pages/video/view_point/view.dart';
+import 'package:PiliPro/pages/video/widgets/header_control.dart';
+import 'package:PiliPro/pages/video/widgets/intro_layout.dart';
+import 'package:PiliPro/pages/video/widgets/player_focus.dart';
+import 'package:PiliPro/plugin/pl_player/controller.dart';
+import 'package:PiliPro/plugin/pl_player/models/auto_fullscreen_mode.dart';
+import 'package:PiliPro/plugin/pl_player/models/fullscreen_mode.dart';
+import 'package:PiliPro/plugin/pl_player/models/orientation_mode.dart';
+import 'package:PiliPro/plugin/pl_player/models/play_repeat.dart';
+import 'package:PiliPro/plugin/pl_player/models/play_status.dart';
+import 'package:PiliPro/plugin/pl_player/utils/fullscreen.dart';
+import 'package:PiliPro/plugin/pl_player/view/view.dart';
+import 'package:PiliPro/services/playback_stats_service.dart';
+import 'package:PiliPro/services/pip_overlay_service.dart';
+import 'package:PiliPro/services/service_locator.dart';
+import 'package:PiliPro/services/shutdown_timer_service.dart'
     show shutdownTimerService;
-import 'package:PiliBro/utils/accounts.dart';
-import 'package:PiliBro/utils/android/bindings.g.dart';
-import 'package:PiliBro/utils/extension/scroll_controller_ext.dart';
-import 'package:PiliBro/utils/extension/theme_ext.dart';
-import 'package:PiliBro/utils/feed_back.dart';
-import 'package:PiliBro/utils/image_utils.dart';
-import 'package:PiliBro/utils/max_screen_size.dart';
-import 'package:PiliBro/utils/mobile_observer.dart';
-import 'package:PiliBro/utils/num_utils.dart';
-import 'package:PiliBro/utils/page_utils.dart';
-import 'package:PiliBro/utils/platform_utils.dart';
-import 'package:PiliBro/utils/storage.dart';
-import 'package:PiliBro/utils/storage_key.dart';
-import 'package:PiliBro/utils/storage_pref.dart';
-import 'package:PiliBro/utils/theme_utils.dart';
+import 'package:PiliPro/utils/accounts.dart';
+import 'package:PiliPro/utils/android/bindings.g.dart';
+import 'package:PiliPro/utils/extension/scroll_controller_ext.dart';
+import 'package:PiliPro/utils/extension/theme_ext.dart';
+import 'package:PiliPro/utils/feed_back.dart';
+import 'package:PiliPro/utils/image_utils.dart';
+import 'package:PiliPro/utils/max_screen_size.dart';
+import 'package:PiliPro/utils/mobile_observer.dart';
+import 'package:PiliPro/utils/num_utils.dart';
+import 'package:PiliPro/utils/page_utils.dart';
+import 'package:PiliPro/utils/platform_utils.dart';
+import 'package:PiliPro/utils/storage.dart';
+import 'package:PiliPro/utils/storage_key.dart';
+import 'package:PiliPro/utils/storage_pref.dart';
+import 'package:PiliPro/utils/theme_utils.dart';
 import 'package:collection/collection.dart' show IterableExtension;
 import 'package:extended_nested_scroll_view/extended_nested_scroll_view.dart';
 import 'package:flutter/foundation.dart' show kDebugMode, clampDouble;
@@ -208,7 +208,7 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
     final playerController = videoDetailController.plPlayerController;
     if (Platform.isAndroid && !playerController.keyboardControl) {
       _relatedExitFocusNode = FocusNode(
-        debugLabel: 'PiliBroRelatedAfterFullscreen',
+        debugLabel: 'PiliProRelatedAfterFullscreen',
       );
       final callback = _focusRelatedAfterFullscreen;
       _fullscreenExitFocusCallback = callback;

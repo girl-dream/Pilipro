@@ -1,4 +1,4 @@
-import 'package:PiliBro/models/common/enum_with_label.dart';
+import 'package:PiliPro/models/common/enum_with_label.dart';
 
 enum SuperChatType implements EnumWithLabel {
   valid('有效时间内显示'),

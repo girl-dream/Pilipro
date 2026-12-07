@@ -1,4 +1,4 @@
-import 'package:PiliBro/models/dynamics/article_content_model.dart';
+import 'package:PiliPro/models/dynamics/article_content_model.dart';
 
 class ArticleOpus {
   List<ArticleContentModel>? content;

@@ -1,7 +1,7 @@
 import 'dart:math';
 
-import 'package:PiliBro/models_new/space/space/tab2.dart';
-import 'package:PiliBro/pages/member/controller.dart';
+import 'package:PiliPro/models_new/space/space/tab2.dart';
+import 'package:PiliPro/pages/member/controller.dart';
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart';
 

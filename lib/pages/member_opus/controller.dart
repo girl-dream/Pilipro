@@ -1,10 +1,10 @@
-import 'package:PiliBro/grpc/bilibili/app/dynamic/v2.pb.dart'
+import 'package:PiliPro/grpc/bilibili/app/dynamic/v2.pb.dart'
     show OpusSpaceFlowResp, OpusFlowItem, SectionOpusCollection;
-import 'package:PiliBro/grpc/space.dart';
-import 'package:PiliBro/http/loading_state.dart';
-import 'package:PiliBro/models_new/space/space/tab2.dart';
-import 'package:PiliBro/pages/common/common_list_controller.dart';
-import 'package:PiliBro/pages/member/controller.dart';
+import 'package:PiliPro/grpc/space.dart';
+import 'package:PiliPro/http/loading_state.dart';
+import 'package:PiliPro/models_new/space/space/tab2.dart';
+import 'package:PiliPro/pages/common/common_list_controller.dart';
+import 'package:PiliPro/pages/member/controller.dart';
 import 'package:collection/collection.dart';
 import 'package:flutter/foundation.dart' show kDebugMode;
 import 'package:get/get.dart';

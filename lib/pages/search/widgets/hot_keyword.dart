@@ -1,7 +1,7 @@
-import 'package:PiliBro/common/assets.dart';
-import 'package:PiliBro/models_new/search/search_trending/list.dart';
-import 'package:PiliBro/utils/extension/string_ext.dart';
-import 'package:PiliBro/utils/image_utils.dart';
+import 'package:PiliPro/common/assets.dart';
+import 'package:PiliPro/models_new/search/search_trending/list.dart';
+import 'package:PiliPro/utils/extension/string_ext.dart';
+import 'package:PiliPro/utils/image_utils.dart';
 import 'package:cached_network_image_ce/cached_network_image.dart';
 import 'package:flutter/rendering.dart'
     show

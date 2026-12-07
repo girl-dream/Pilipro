@@ -1,10 +1,10 @@
-import 'package:PiliBro/common/widgets/image/network_img_layer.dart';
-import 'package:PiliBro/models_new/match/match_info/contest.dart';
-import 'package:PiliBro/models_new/match/match_info/team.dart';
-import 'package:PiliBro/pages/match_info/widgets/team_info_layout.dart';
-import 'package:PiliBro/utils/app_scheme.dart';
-import 'package:PiliBro/utils/date_utils.dart';
-import 'package:PiliBro/utils/page_utils.dart';
+import 'package:PiliPro/common/widgets/image/network_img_layer.dart';
+import 'package:PiliPro/models_new/match/match_info/contest.dart';
+import 'package:PiliPro/models_new/match/match_info/team.dart';
+import 'package:PiliPro/pages/match_info/widgets/team_info_layout.dart';
+import 'package:PiliPro/utils/app_scheme.dart';
+import 'package:PiliPro/utils/date_utils.dart';
+import 'package:PiliPro/utils/page_utils.dart';
 import 'package:intl/intl.dart';
 import 'package:material_ui/material_ui.dart';
 

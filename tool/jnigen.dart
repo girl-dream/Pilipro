@@ -8,7 +8,7 @@ void main(List<String> args) async {
     input: Input(
       sourcePath: [packageRoot.resolve('android/app/src/main/java')],
       classes: [
-        r'org.shubaobao.pilibro.AndroidHelper',
+        r'org.shubaobao.PiliPro.AndroidHelper',
         'java.lang.Runnable',
       ],
       androidSdk: AndroidSdk(

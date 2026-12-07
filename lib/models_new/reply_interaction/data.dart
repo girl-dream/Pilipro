@@ -1,4 +1,4 @@
-import 'package:PiliBro/models_new/reply_interaction/interact_status.dart';
+import 'package:PiliPro/models_new/reply_interaction/interact_status.dart';
 
 class ReplyInteractData {
   InteractStatus upReplySelection;

@@ -1,10 +1,10 @@
 import 'dart:io' show Platform;
 
-import 'package:PiliBro/models/common/focus_reaction.dart';
-import 'package:PiliBro/pages/audio/session.dart';
-import 'package:PiliBro/plugin/pl_player/controller.dart';
-import 'package:PiliBro/services/service_locator.dart';
-import 'package:PiliBro/utils/storage_pref.dart';
+import 'package:PiliPro/models/common/focus_reaction.dart';
+import 'package:PiliPro/pages/audio/session.dart';
+import 'package:PiliPro/plugin/pl_player/controller.dart';
+import 'package:PiliPro/services/service_locator.dart';
+import 'package:PiliPro/utils/storage_pref.dart';
 import 'package:flutter/services.dart' show MethodCall, MethodChannel;
 import 'package:media_kit/media_kit.dart';
 
@@ -13,7 +13,7 @@ import 'package:media_kit/media_kit.dart';
 /// 安卓用自己的原生实现（PlaybackBridge），按焦点变化的类型分别反应；
 /// 其他平台仍交给 audio_session。设置都在事件发生时现读
 abstract final class PlaybackFocus {
-  static const _channel = MethodChannel('pilibro/playback');
+  static const _channel = MethodChannel('PiliPro/playback');
 
   // 被压低的播放器和它压低前的音量
   static Player? _ducked;

@@ -1,4 +1,4 @@
-import 'package:PiliBro/models_new/space/space_fav/media_list_response.dart';
+import 'package:PiliPro/models_new/space/space_fav/media_list_response.dart';
 
 class SpaceFavData {
   int? id;

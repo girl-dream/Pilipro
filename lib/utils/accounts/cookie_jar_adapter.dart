@@ -1,4 +1,4 @@
-import 'package:PiliBro/utils/accounts/account.dart';
+import 'package:PiliPro/utils/accounts/account.dart';
 import 'package:cookie_jar/cookie_jar.dart';
 import 'package:hive_ce/hive.dart';
 

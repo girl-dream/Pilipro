@@ -1,8 +1,8 @@
-import 'package:PiliBro/grpc/bilibili/app/viewunite/v1.pb.dart'
+import 'package:PiliPro/grpc/bilibili/app/viewunite/v1.pb.dart'
     show ViewReq, ViewReply;
-import 'package:PiliBro/grpc/grpc_req.dart';
-import 'package:PiliBro/grpc/url.dart';
-import 'package:PiliBro/http/loading_state.dart';
+import 'package:PiliPro/grpc/grpc_req.dart';
+import 'package:PiliPro/grpc/url.dart';
+import 'package:PiliPro/http/loading_state.dart';
 
 abstract final class ViewGrpc {
   static Future<LoadingState<ViewReply>> view({

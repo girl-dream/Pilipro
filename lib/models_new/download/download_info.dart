@@ -1,5 +1,5 @@
-import 'package:PiliBro/models_new/download/bili_download_entry_info.dart';
-import 'package:PiliBro/pages/common/multi_select/base.dart'
+import 'package:PiliPro/models_new/download/bili_download_entry_info.dart';
+import 'package:PiliPro/pages/common/multi_select/base.dart'
     show MultiSelectData;
 
 class DownloadPageInfo with MultiSelectData {

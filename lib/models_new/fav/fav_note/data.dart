@@ -1,4 +1,4 @@
-import 'package:PiliBro/models_new/fav/fav_note/list.dart';
+import 'package:PiliPro/models_new/fav/fav_note/list.dart';
 
 class FavNoteData {
   List<FavNoteItemModel>? list;

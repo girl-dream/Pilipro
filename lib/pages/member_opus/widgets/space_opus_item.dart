@@ -1,8 +1,8 @@
-import 'package:PiliBro/common/widgets/image/network_img_layer.dart';
-import 'package:PiliBro/common/widgets/stat/stat.dart';
-import 'package:PiliBro/models/common/stat_type.dart';
-import 'package:PiliBro/models_new/space/space_opus/item.dart';
-import 'package:PiliBro/utils/page_utils.dart';
+import 'package:PiliPro/common/widgets/image/network_img_layer.dart';
+import 'package:PiliPro/common/widgets/stat/stat.dart';
+import 'package:PiliPro/models/common/stat_type.dart';
+import 'package:PiliPro/models_new/space/space_opus/item.dart';
+import 'package:PiliPro/utils/page_utils.dart';
 import 'package:material_ui/material_ui.dart';
 
 class SpaceOpusItem extends StatelessWidget {

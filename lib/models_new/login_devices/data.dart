@@ -1,4 +1,4 @@
-import 'package:PiliBro/models_new/login_devices/device.dart';
+import 'package:PiliPro/models_new/login_devices/device.dart';
 
 class LoginDevicesData {
   List<LoginDevice>? devices;

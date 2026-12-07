@@ -1,8 +1,8 @@
-import 'package:PiliBro/http/api.dart';
-import 'package:PiliBro/http/error_msg.dart';
-import 'package:PiliBro/http/init.dart';
-import 'package:PiliBro/http/loading_state.dart';
-import 'package:PiliBro/models_new/follow/data.dart';
+import 'package:PiliPro/http/api.dart';
+import 'package:PiliPro/http/error_msg.dart';
+import 'package:PiliPro/http/init.dart';
+import 'package:PiliPro/http/loading_state.dart';
+import 'package:PiliPro/models_new/follow/data.dart';
 
 abstract final class FanHttp {
   static Future<LoadingState<FollowData>> fans({

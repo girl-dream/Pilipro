@@ -1,11 +1,11 @@
-import 'package:PiliBro/common/widgets/dialog/dialog.dart';
-import 'package:PiliBro/http/loading_state.dart';
-import 'package:PiliBro/models_new/download/bili_download_entry_info.dart';
-import 'package:PiliBro/pages/common/multi_select/base.dart'
+import 'package:PiliPro/common/widgets/dialog/dialog.dart';
+import 'package:PiliPro/http/loading_state.dart';
+import 'package:PiliPro/models_new/download/bili_download_entry_info.dart';
+import 'package:PiliPro/pages/common/multi_select/base.dart'
     show BaseMultiSelectMixin;
-import 'package:PiliBro/pages/common/search/common_search_controller.dart';
-import 'package:PiliBro/services/download/download_service.dart';
-import 'package:PiliBro/utils/storage.dart';
+import 'package:PiliPro/pages/common/search/common_search_controller.dart';
+import 'package:PiliPro/services/download/download_service.dart';
+import 'package:PiliPro/utils/storage.dart';
 import 'package:flutter/widgets.dart' show Text;
 import 'package:flutter_smart_dialog/flutter_smart_dialog.dart';
 import 'package:get/get.dart';

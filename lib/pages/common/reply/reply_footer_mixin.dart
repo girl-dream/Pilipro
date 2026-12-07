@@ -1,7 +1,7 @@
-import 'package:PiliBro/common/widgets/loading_widget/http_error.dart';
-import 'package:PiliBro/grpc/bilibili/main/community/reply/v1.pb.dart'
+import 'package:PiliPro/common/widgets/loading_widget/http_error.dart';
+import 'package:PiliPro/grpc/bilibili/main/community/reply/v1.pb.dart'
     show FoldCard;
-import 'package:PiliBro/pages/common/reply/fold/reply_fold_mixin.dart';
+import 'package:PiliPro/pages/common/reply/fold/reply_fold_mixin.dart';
 import 'package:material_ui/material_ui.dart';
 
 mixin ReplyFooterMixin<T extends StatefulWidget, R> on State<T> {

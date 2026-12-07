@@ -1,4 +1,4 @@
-import 'package:PiliBro/models/model_avatar.dart';
+import 'package:PiliPro/models/model_avatar.dart';
 
 class Staff {
   dynamic mid;

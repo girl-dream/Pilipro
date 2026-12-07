@@ -2,34 +2,34 @@ import 'dart:async';
 import 'dart:io';
 import 'dart:math' show max;
 
-import 'package:PiliBro/common/widgets/button/toolbar_icon_button.dart';
-import 'package:PiliBro/common/widgets/custom_icon.dart';
-import 'package:PiliBro/common/widgets/flutter/text_field/controller.dart'
+import 'package:PiliPro/common/widgets/button/toolbar_icon_button.dart';
+import 'package:PiliPro/common/widgets/custom_icon.dart';
+import 'package:PiliPro/common/widgets/flutter/text_field/controller.dart'
     show RichTextType, RichTextEditingDeltaReplacement;
-import 'package:PiliBro/common/widgets/flutter/text_field/text_field.dart';
-import 'package:PiliBro/common/widgets/scroll_physics.dart'
+import 'package:PiliPro/common/widgets/flutter/text_field/text_field.dart';
+import 'package:PiliPro/common/widgets/scroll_physics.dart'
     show platformClampingPhysics;
-import 'package:PiliBro/common/widgets/view_safe_area.dart';
-import 'package:PiliBro/grpc/bilibili/main/community/reply/v1.pb.dart'
+import 'package:PiliPro/common/widgets/view_safe_area.dart';
+import 'package:PiliPro/grpc/bilibili/main/community/reply/v1.pb.dart'
     show ReplyInfo;
-import 'package:PiliBro/http/loading_state.dart';
-import 'package:PiliBro/http/video.dart';
-import 'package:PiliBro/models/dynamics/result.dart' show FilePicModel;
-import 'package:PiliBro/models_new/dynamic/dyn_mention/item.dart';
-import 'package:PiliBro/pages/common/publish/common_rich_text_pub_page.dart';
-import 'package:PiliBro/pages/dynamics_mention/controller.dart';
-import 'package:PiliBro/pages/emote/controller.dart';
-import 'package:PiliBro/pages/emote/view.dart';
-import 'package:PiliBro/pages/video/controller.dart';
-import 'package:PiliBro/pages/video/reply_search_item/view.dart';
-import 'package:PiliBro/utils/duration_utils.dart';
-import 'package:PiliBro/utils/extension/context_ext.dart';
-import 'package:PiliBro/utils/grid.dart';
-import 'package:PiliBro/utils/latex_to_unicode.dart';
-import 'package:PiliBro/utils/path_utils.dart';
-import 'package:PiliBro/utils/storage_pref.dart';
-import 'package:PiliBro/utils/theme_utils.dart';
-import 'package:PiliBro/utils/utils.dart';
+import 'package:PiliPro/http/loading_state.dart';
+import 'package:PiliPro/http/video.dart';
+import 'package:PiliPro/models/dynamics/result.dart' show FilePicModel;
+import 'package:PiliPro/models_new/dynamic/dyn_mention/item.dart';
+import 'package:PiliPro/pages/common/publish/common_rich_text_pub_page.dart';
+import 'package:PiliPro/pages/dynamics_mention/controller.dart';
+import 'package:PiliPro/pages/emote/controller.dart';
+import 'package:PiliPro/pages/emote/view.dart';
+import 'package:PiliPro/pages/video/controller.dart';
+import 'package:PiliPro/pages/video/reply_search_item/view.dart';
+import 'package:PiliPro/utils/duration_utils.dart';
+import 'package:PiliPro/utils/extension/context_ext.dart';
+import 'package:PiliPro/utils/grid.dart';
+import 'package:PiliPro/utils/latex_to_unicode.dart';
+import 'package:PiliPro/utils/path_utils.dart';
+import 'package:PiliPro/utils/storage_pref.dart';
+import 'package:PiliPro/utils/theme_utils.dart';
+import 'package:PiliPro/utils/utils.dart';
 import 'package:flutter_smart_dialog/flutter_smart_dialog.dart';
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart' hide TextField;

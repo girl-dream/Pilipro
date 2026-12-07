@@ -1,4 +1,4 @@
-import 'package:PiliBro/models_new/space/space_opus/item.dart';
+import 'package:PiliPro/models_new/space/space_opus/item.dart';
 
 class SpaceOpusData {
   bool? hasMore;

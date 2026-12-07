@@ -1,8 +1,8 @@
-import 'package:PiliBro/common/widgets/gesture/tap_gesture_recognizer.dart';
-import 'package:PiliBro/models_new/video/video_ai_conclusion/model_result.dart';
-import 'package:PiliBro/pages/common/slide/common_slide_page.dart';
-import 'package:PiliBro/pages/video/controller.dart';
-import 'package:PiliBro/utils/duration_utils.dart';
+import 'package:PiliPro/common/widgets/gesture/tap_gesture_recognizer.dart';
+import 'package:PiliPro/models_new/video/video_ai_conclusion/model_result.dart';
+import 'package:PiliPro/pages/common/slide/common_slide_page.dart';
+import 'package:PiliPro/pages/video/controller.dart';
+import 'package:PiliPro/utils/duration_utils.dart';
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart';
 

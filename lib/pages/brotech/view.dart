@@ -2,9 +2,9 @@ import 'dart:async';
 import 'dart:collection';
 import 'dart:io' show FileStat, FileSystemEntityType, Platform;
 
-import 'package:PiliBro/main.dart' show webViewEnvironment;
-import 'package:PiliBro/services/brotech_scripts.dart';
-import 'package:PiliBro/utils/storage.dart';
+import 'package:PiliPro/main.dart' show webViewEnvironment;
+import 'package:PiliPro/services/brotech_scripts.dart';
+import 'package:PiliPro/utils/storage.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_inappwebview/flutter_inappwebview.dart';
 import 'package:flutter_smart_dialog/flutter_smart_dialog.dart';
@@ -20,7 +20,7 @@ class BroTechPage extends StatefulWidget {
 }
 
 class _BroTechPageState extends State<BroTechPage> {
-  static const _localNetworkChannel = MethodChannel('pilibro/local_network');
+  static const _localNetworkChannel = MethodChannel('PiliPro/local_network');
   static const _runAtKey = 'broTechRunAt';
   static const _consentKey = 'broTechConsent';
   // 地址框输入彩蛋后写入此键，用于解锁账号密码输入
@@ -104,7 +104,7 @@ class _BroTechPageState extends State<BroTechPage> {
   }
 
   void _onHostSubmitted(String value) {
-    if (value.trim() != r'pilipro') return;
+    if (value.trim() != r'PiliPro') return;
     GStorage.localCache.put(_consentKey, _unlockMatch);
     _host.clear();
     SmartDialog.showToast('已解锁账号密码');

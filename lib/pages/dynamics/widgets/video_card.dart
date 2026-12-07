@@ -2,12 +2,12 @@
 // 用它替换 video_panel.dart 的「大封面 + 下方标题」竖排布局，是否启用由设置决定。
 import 'dart:math' show min;
 
-import 'package:PiliBro/common/style.dart';
-import 'package:PiliBro/common/widgets/image/network_img_layer.dart';
-import 'package:PiliBro/common/widgets/svg/play_icon.dart';
-import 'package:PiliBro/models/dynamics/result.dart';
-import 'package:PiliBro/utils/num_utils.dart';
-import 'package:PiliBro/utils/storage_pref.dart';
+import 'package:PiliPro/common/style.dart';
+import 'package:PiliPro/common/widgets/image/network_img_layer.dart';
+import 'package:PiliPro/common/widgets/svg/play_icon.dart';
+import 'package:PiliPro/models/dynamics/result.dart';
+import 'package:PiliPro/utils/num_utils.dart';
+import 'package:PiliPro/utils/storage_pref.dart';
 import 'package:material_ui/material_ui.dart';
 
 /// 设置页开关的运行时状态。

@@ -1,4 +1,4 @@
-import 'package:PiliBro/models_new/pgc/pgc_rank/pgc_rank_item_model.dart';
+import 'package:PiliPro/models_new/pgc/pgc_rank/pgc_rank_item_model.dart';
 
 class Data {
   List<PgcRankItemModel>? list;

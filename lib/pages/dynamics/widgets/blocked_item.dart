@@ -1,5 +1,5 @@
-import 'package:PiliBro/models/dynamics/result.dart' show ModuleBlocked;
-import 'package:PiliBro/pages/article/widgets/opus_content.dart'
+import 'package:PiliPro/models/dynamics/result.dart' show ModuleBlocked;
+import 'package:PiliPro/pages/article/widgets/opus_content.dart'
     show moduleBlockedItem;
 import 'package:material_ui/material_ui.dart';
 

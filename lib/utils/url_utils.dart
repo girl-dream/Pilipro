@@ -1,8 +1,8 @@
-import 'package:PiliBro/http/init.dart';
-import 'package:PiliBro/http/search.dart';
-import 'package:PiliBro/utils/accounts/account.dart';
-import 'package:PiliBro/utils/id_utils.dart';
-import 'package:PiliBro/utils/page_utils.dart';
+import 'package:PiliPro/http/init.dart';
+import 'package:PiliPro/http/search.dart';
+import 'package:PiliPro/utils/accounts/account.dart';
+import 'package:PiliPro/utils/id_utils.dart';
+import 'package:PiliPro/utils/page_utils.dart';
 import 'package:dio/dio.dart';
 import 'package:flutter/foundation.dart' show kDebugMode, debugPrint;
 import 'package:flutter_smart_dialog/flutter_smart_dialog.dart';

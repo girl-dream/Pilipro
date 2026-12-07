@@ -1,6 +1,6 @@
-import 'package:PiliBro/common/widgets/scaffold/simple_scaffold.dart';
-import 'package:PiliBro/models/common/setting_type.dart';
-import 'package:PiliBro/pages/setting/models/model.dart';
+import 'package:PiliPro/common/widgets/scaffold/simple_scaffold.dart';
+import 'package:PiliPro/models/common/setting_type.dart';
+import 'package:PiliPro/pages/setting/models/model.dart';
 import 'package:material_ui/material_ui.dart';
 
 class CommonSetting extends StatefulWidget {

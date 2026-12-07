@@ -1,5 +1,5 @@
-import 'package:PiliBro/utils/extension/iterable_ext.dart';
-import 'package:PiliBro/utils/parse_string.dart';
+import 'package:PiliPro/utils/extension/iterable_ext.dart';
+import 'package:PiliPro/utils/parse_string.dart';
 
 class Top {
   List<TopImage>? imgUrls;

@@ -1,9 +1,9 @@
 import 'dart:async';
 import 'dart:io' show File, Platform;
 
-import 'package:PiliBro/models/common/network_profile.dart';
-import 'package:PiliBro/utils/android/android_helper.dart';
-import 'package:PiliBro/utils/connectivity_utils.dart';
+import 'package:PiliPro/models/common/network_profile.dart';
+import 'package:PiliPro/utils/android/android_helper.dart';
+import 'package:PiliPro/utils/connectivity_utils.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';
 import 'package:hive_ce/hive.dart';
@@ -46,7 +46,7 @@ final class TrafficStatsService with WidgetsBindingObserver {
   final ValueNotifier<WindowsTrafficLive?> windowsLive = ValueNotifier(null);
 
   static const _windowsChannel = MethodChannel(
-    'org.shubaobao.pilibro/network_traffic',
+    'org.shubaobao.PiliPro/network_traffic',
   );
 
   Future<void> initialize() {

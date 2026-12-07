@@ -1,13 +1,13 @@
-import 'package:PiliBro/common/skeleton/whisper_item.dart';
-import 'package:PiliBro/common/sliver_single_child_delegate.dart';
-import 'package:PiliBro/common/widgets/flutter/refresh_indicator.dart';
-import 'package:PiliBro/common/widgets/loading_widget/http_error.dart';
-import 'package:PiliBro/common/widgets/scaffold/simple_scaffold.dart';
-import 'package:PiliBro/grpc/bilibili/app/im/v1.pb.dart';
-import 'package:PiliBro/http/loading_state.dart';
-import 'package:PiliBro/pages/whisper/widgets/item.dart';
-import 'package:PiliBro/pages/whisper_secondary/controller.dart';
-import 'package:PiliBro/utils/extension/three_dot_ext.dart';
+import 'package:PiliPro/common/skeleton/whisper_item.dart';
+import 'package:PiliPro/common/sliver_single_child_delegate.dart';
+import 'package:PiliPro/common/widgets/flutter/refresh_indicator.dart';
+import 'package:PiliPro/common/widgets/loading_widget/http_error.dart';
+import 'package:PiliPro/common/widgets/scaffold/simple_scaffold.dart';
+import 'package:PiliPro/grpc/bilibili/app/im/v1.pb.dart';
+import 'package:PiliPro/http/loading_state.dart';
+import 'package:PiliPro/pages/whisper/widgets/item.dart';
+import 'package:PiliPro/pages/whisper_secondary/controller.dart';
+import 'package:PiliPro/utils/extension/three_dot_ext.dart';
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart';
 

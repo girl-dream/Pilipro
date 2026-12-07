@@ -1,7 +1,7 @@
-import 'package:PiliBro/pages/audio/controller.dart';
-import 'package:PiliBro/grpc/bilibili/app/listener/v1.pbenum.dart' show PlaylistSource;
-import 'package:PiliBro/services/playback_focus.dart';
-import 'package:PiliBro/utils/storage_pref.dart';
+import 'package:PiliPro/pages/audio/controller.dart';
+import 'package:PiliPro/grpc/bilibili/app/listener/v1.pbenum.dart' show PlaylistSource;
+import 'package:PiliPro/services/playback_focus.dart';
+import 'package:PiliPro/utils/storage_pref.dart';
 import 'package:flutter/widgets.dart';
 import 'package:get/get.dart';
 

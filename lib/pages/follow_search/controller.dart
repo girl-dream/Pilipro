@@ -1,8 +1,8 @@
-import 'package:PiliBro/http/loading_state.dart';
-import 'package:PiliBro/http/member.dart';
-import 'package:PiliBro/models_new/follow/data.dart';
-import 'package:PiliBro/models_new/follow/list.dart';
-import 'package:PiliBro/pages/common/search/common_search_controller.dart';
+import 'package:PiliPro/http/loading_state.dart';
+import 'package:PiliPro/http/member.dart';
+import 'package:PiliPro/models_new/follow/data.dart';
+import 'package:PiliPro/models_new/follow/list.dart';
+import 'package:PiliPro/pages/common/search/common_search_controller.dart';
 
 class FollowSearchController
     extends CommonSearchController<FollowData, FollowItemModel> {

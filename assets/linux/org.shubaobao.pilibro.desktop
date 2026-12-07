@@ -1,11 +1,11 @@
 [Desktop Entry]
 Type=Application
-Name=PiliBro
+Name=PiliPro
 Comment=Multifunctional all-in-one client for entertainment, tools and networking, developed in Flutter
 Comment[zh_CN]=使用Flutter开发的客户端
-Exec=pilibro %u
-Icon=pilibro
+Exec=PiliPro %u
+Icon=PiliPro
 Terminal=false
-StartupWMClass=org.shubaobao.pilibro
+StartupWMClass=org.shubaobao.PiliPro
 Categories=Video;AudioVideo;Player;
 MimeType=x-scheme-handler/bilibili;

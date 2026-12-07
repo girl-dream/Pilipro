@@ -1,10 +1,10 @@
-import 'package:PiliBro/common/widgets/image/image_save.dart';
-import 'package:PiliBro/models/dynamics/result.dart';
-import 'package:PiliBro/pages/dynamics/widgets/dyn_content.dart';
-import 'package:PiliBro/pages/dynamics/widgets/module_panel.dart';
-import 'package:PiliBro/utils/date_utils.dart';
-import 'package:PiliBro/utils/page_utils.dart';
-import 'package:PiliBro/utils/platform_utils.dart';
+import 'package:PiliPro/common/widgets/image/image_save.dart';
+import 'package:PiliPro/models/dynamics/result.dart';
+import 'package:PiliPro/pages/dynamics/widgets/dyn_content.dart';
+import 'package:PiliPro/pages/dynamics/widgets/module_panel.dart';
+import 'package:PiliPro/utils/date_utils.dart';
+import 'package:PiliPro/utils/page_utils.dart';
+import 'package:PiliPro/utils/platform_utils.dart';
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart';
 

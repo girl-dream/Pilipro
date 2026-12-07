@@ -1,4 +1,4 @@
-import 'package:PiliBro/models_new/pgc/pgc_info_model/user_progress.dart';
+import 'package:PiliPro/models_new/pgc/pgc_info_model/user_progress.dart';
 
 class UserStatus {
   UserProgress? progress;

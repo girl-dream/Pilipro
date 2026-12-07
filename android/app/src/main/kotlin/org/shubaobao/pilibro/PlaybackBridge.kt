@@ -1,4 +1,4 @@
-package org.shubaobao.pilibro
+package org.shubaobao.pilipro
 
 import android.content.BroadcastReceiver
 import android.content.Context
@@ -21,7 +21,7 @@ import io.flutter.plugin.common.MethodChannel
  */
 class PlaybackBridge(private val context: Context, messenger: BinaryMessenger) {
     private val audioManager = context.getSystemService(Context.AUDIO_SERVICE) as AudioManager
-    private val channel = MethodChannel(messenger, "pilibro/playback")
+    private val channel = MethodChannel(messenger, "pilipro/playback")
     private val handler = Handler(Looper.getMainLooper())
 
     private val focusListener = AudioManager.OnAudioFocusChangeListener { change ->

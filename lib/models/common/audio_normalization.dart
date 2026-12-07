@@ -1,5 +1,5 @@
-import 'package:PiliBro/models/video/play/url.dart' show Volume;
-import 'package:PiliBro/utils/storage_pref.dart';
+import 'package:PiliPro/models/video/play/url.dart' show Volume;
+import 'package:PiliPro/utils/storage_pref.dart';
 
 enum AudioNormalization {
   disable('禁用'),

@@ -1,10 +1,10 @@
-import 'package:PiliBro/common/widgets/scaffold/simple_scaffold.dart';
-import 'package:PiliBro/common/widgets/view_safe_area.dart';
-import 'package:PiliBro/pages/setting/widgets/switch_item.dart';
-import 'package:PiliBro/plugin/pl_player/models/slide_action.dart';
-import 'package:PiliBro/utils/storage.dart';
-import 'package:PiliBro/utils/storage_key.dart';
-import 'package:PiliBro/utils/storage_pref.dart';
+import 'package:PiliPro/common/widgets/scaffold/simple_scaffold.dart';
+import 'package:PiliPro/common/widgets/view_safe_area.dart';
+import 'package:PiliPro/pages/setting/widgets/switch_item.dart';
+import 'package:PiliPro/plugin/pl_player/models/slide_action.dart';
+import 'package:PiliPro/utils/storage.dart';
+import 'package:PiliPro/utils/storage_key.dart';
+import 'package:PiliPro/utils/storage_pref.dart';
 import 'package:material_ui/material_ui.dart';
 
 /// 播放器滑动手势：竖滑分 1～3 列、横滑分四个象限，每块各选一个动作。

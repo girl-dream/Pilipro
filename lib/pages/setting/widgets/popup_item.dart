@@ -1,6 +1,6 @@
-import 'package:PiliBro/common/widgets/flutter/list_tile.dart';
-import 'package:PiliBro/models/common/enum_with_label.dart';
-import 'package:PiliBro/utils/platform_utils.dart';
+import 'package:PiliPro/common/widgets/flutter/list_tile.dart';
+import 'package:PiliPro/models/common/enum_with_label.dart';
+import 'package:PiliPro/utils/platform_utils.dart';
 import 'package:material_ui/material_ui.dart' hide ListTile;
 
 typedef PopupMenuItemSelected<T> = void Function(

@@ -1,15 +1,15 @@
 import 'dart:async' show Timer;
 import 'dart:io' show Platform;
 
-import 'package:PiliBro/plugin/pl_player/controller.dart';
-import 'package:PiliBro/services/playback_archive_service.dart';
-import 'package:PiliBro/services/playback_stats_service.dart';
-import 'package:PiliBro/services/traffic_stats_service.dart';
-import 'package:PiliBro/utils/desktop/tray_controller.dart';
-import 'package:PiliBro/utils/device_utils.dart';
-import 'package:PiliBro/utils/storage.dart';
-import 'package:PiliBro/utils/storage_key.dart';
-import 'package:PiliBro/utils/storage_pref.dart';
+import 'package:PiliPro/plugin/pl_player/controller.dart';
+import 'package:PiliPro/services/playback_archive_service.dart';
+import 'package:PiliPro/services/playback_stats_service.dart';
+import 'package:PiliPro/services/traffic_stats_service.dart';
+import 'package:PiliPro/utils/desktop/tray_controller.dart';
+import 'package:PiliPro/utils/device_utils.dart';
+import 'package:PiliPro/utils/storage.dart';
+import 'package:PiliPro/utils/storage_key.dart';
+import 'package:PiliPro/utils/storage_pref.dart';
 import 'package:nativeapi/nativeapi.dart' as nativeapi;
 import 'package:window_manager/window_manager.dart';
 

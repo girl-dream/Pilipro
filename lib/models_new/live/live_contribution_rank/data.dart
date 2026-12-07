@@ -1,4 +1,4 @@
-import 'package:PiliBro/models_new/live/live_contribution_rank/item.dart';
+import 'package:PiliPro/models_new/live/live_contribution_rank/item.dart';
 
 class LiveContributionRankData {
   List<LiveContributionRankItem>? item;

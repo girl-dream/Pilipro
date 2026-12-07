@@ -1,7 +1,7 @@
-import 'package:PiliBro/http/loading_state.dart';
-import 'package:PiliBro/http/video.dart';
-import 'package:PiliBro/models/model_hot_video_item.dart';
-import 'package:PiliBro/pages/common/common_list_controller.dart';
+import 'package:PiliPro/http/loading_state.dart';
+import 'package:PiliPro/http/video.dart';
+import 'package:PiliPro/models/model_hot_video_item.dart';
+import 'package:PiliPro/pages/common/common_list_controller.dart';
 import 'package:get/get.dart';
 
 class RelatedController

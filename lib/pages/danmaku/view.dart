@@ -1,13 +1,13 @@
 import 'dart:convert';
 
-import 'package:PiliBro/grpc/bilibili/community/service/dm/v1.pb.dart';
-import 'package:PiliBro/pages/danmaku/controller.dart';
-import 'package:PiliBro/pages/danmaku/danmaku_model.dart';
-import 'package:PiliBro/plugin/pl_player/controller.dart';
-import 'package:PiliBro/plugin/pl_player/models/play_status.dart';
-import 'package:PiliBro/plugin/pl_player/utils/danmaku_options.dart';
-import 'package:PiliBro/utils/danmaku_utils.dart';
-import 'package:PiliBro/utils/storage_pref.dart';
+import 'package:PiliPro/grpc/bilibili/community/service/dm/v1.pb.dart';
+import 'package:PiliPro/pages/danmaku/controller.dart';
+import 'package:PiliPro/pages/danmaku/danmaku_model.dart';
+import 'package:PiliPro/plugin/pl_player/controller.dart';
+import 'package:PiliPro/plugin/pl_player/models/play_status.dart';
+import 'package:PiliPro/plugin/pl_player/utils/danmaku_options.dart';
+import 'package:PiliPro/utils/danmaku_utils.dart';
+import 'package:PiliPro/utils/storage_pref.dart';
 import 'package:canvas_danmaku/canvas_danmaku.dart';
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart';

@@ -1,4 +1,4 @@
-import 'package:PiliBro/utils/storage.dart';
+import 'package:PiliPro/utils/storage.dart';
 
 typedef CdnDiagnosticGroup = ({
   int runStartedAtUs,

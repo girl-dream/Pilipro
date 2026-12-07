@@ -1,5 +1,5 @@
-import 'package:PiliBro/models_new/follow/list.dart';
-import 'package:PiliBro/utils/parse_int.dart';
+import 'package:PiliPro/models_new/follow/list.dart';
+import 'package:PiliPro/utils/parse_int.dart';
 
 class FollowUpModel {
   LiveUsers? liveUsers;

@@ -1,10 +1,10 @@
 import 'dart:math';
 
-import 'package:PiliBro/models/common/search/article_search_type.dart';
-import 'package:PiliBro/models/search/result.dart';
-import 'package:PiliBro/pages/search/widgets/search_text.dart';
-import 'package:PiliBro/pages/search_panel/controller.dart';
-import 'package:PiliBro/utils/extension/context_ext.dart';
+import 'package:PiliPro/models/common/search/article_search_type.dart';
+import 'package:PiliPro/models/search/result.dart';
+import 'package:PiliPro/pages/search/widgets/search_text.dart';
+import 'package:PiliPro/pages/search_panel/controller.dart';
+import 'package:PiliPro/utils/extension/context_ext.dart';
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart';
 

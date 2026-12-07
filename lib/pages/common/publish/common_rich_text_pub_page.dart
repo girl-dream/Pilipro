@@ -1,29 +1,29 @@
 import 'dart:io' show File, HttpException;
 
-import 'package:PiliBro/common/style.dart';
-import 'package:PiliBro/common/widgets/button/icon_button.dart';
-import 'package:PiliBro/common/widgets/button/toolbar_icon_button.dart';
-import 'package:PiliBro/common/widgets/flutter/text_field/controller.dart';
-import 'package:PiliBro/common/widgets/flutter/text_field/text_field.dart';
-import 'package:PiliBro/http/msg.dart';
-import 'package:PiliBro/models/common/image_preview_type.dart';
-import 'package:PiliBro/models/common/publish_panel_type.dart';
-import 'package:PiliBro/models/dynamics/result.dart'
+import 'package:PiliPro/common/style.dart';
+import 'package:PiliPro/common/widgets/button/icon_button.dart';
+import 'package:PiliPro/common/widgets/button/toolbar_icon_button.dart';
+import 'package:PiliPro/common/widgets/flutter/text_field/controller.dart';
+import 'package:PiliPro/common/widgets/flutter/text_field/text_field.dart';
+import 'package:PiliPro/http/msg.dart';
+import 'package:PiliPro/models/common/image_preview_type.dart';
+import 'package:PiliPro/models/common/publish_panel_type.dart';
+import 'package:PiliPro/models/dynamics/result.dart'
     show PicModel, FilePicModel, OpusPicModel;
-import 'package:PiliBro/models_new/dynamic/dyn_mention/item.dart';
-import 'package:PiliBro/models_new/emote/emote.dart' as e;
-import 'package:PiliBro/models_new/live/live_emote/emoticon.dart';
-import 'package:PiliBro/pages/common/publish/common_publish_page.dart';
-import 'package:PiliBro/pages/dynamics_mention/view.dart';
-import 'package:PiliBro/utils/cache_manager.dart';
-import 'package:PiliBro/utils/extension/file_ext.dart';
-import 'package:PiliBro/utils/extension/num_ext.dart';
-import 'package:PiliBro/utils/extension/string_ext.dart';
-import 'package:PiliBro/utils/extension/theme_ext.dart';
-import 'package:PiliBro/utils/feed_back.dart';
-import 'package:PiliBro/utils/image_utils.dart';
-import 'package:PiliBro/utils/page_utils.dart';
-import 'package:PiliBro/utils/platform_utils.dart';
+import 'package:PiliPro/models_new/dynamic/dyn_mention/item.dart';
+import 'package:PiliPro/models_new/emote/emote.dart' as e;
+import 'package:PiliPro/models_new/live/live_emote/emoticon.dart';
+import 'package:PiliPro/pages/common/publish/common_publish_page.dart';
+import 'package:PiliPro/pages/dynamics_mention/view.dart';
+import 'package:PiliPro/utils/cache_manager.dart';
+import 'package:PiliPro/utils/extension/file_ext.dart';
+import 'package:PiliPro/utils/extension/num_ext.dart';
+import 'package:PiliPro/utils/extension/string_ext.dart';
+import 'package:PiliPro/utils/extension/theme_ext.dart';
+import 'package:PiliPro/utils/feed_back.dart';
+import 'package:PiliPro/utils/image_utils.dart';
+import 'package:PiliPro/utils/page_utils.dart';
+import 'package:PiliPro/utils/platform_utils.dart';
 import 'package:cached_network_image_ce/cached_network_image.dart'
     hide CacheManager;
 import 'package:dio/dio.dart' show CancelToken;

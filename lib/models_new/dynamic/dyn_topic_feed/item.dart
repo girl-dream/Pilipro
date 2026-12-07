@@ -1,5 +1,5 @@
-import 'package:PiliBro/models/dynamics/result.dart';
-import 'package:PiliBro/models_new/dynamic/dyn_topic_feed/fold_card_item.dart';
+import 'package:PiliPro/models/dynamics/result.dart';
+import 'package:PiliPro/models_new/dynamic/dyn_topic_feed/fold_card_item.dart';
 
 class TopicCardItem {
   FoldCardItem? foldCardItem;

@@ -1,5 +1,5 @@
-import 'package:PiliBro/utils/extension/iterable_ext.dart';
-import 'package:PiliBro/utils/extension/string_ext.dart';
+import 'package:PiliPro/utils/extension/iterable_ext.dart';
+import 'package:PiliPro/utils/extension/string_ext.dart';
 
 class VideoShotData {
   String? pvdata;

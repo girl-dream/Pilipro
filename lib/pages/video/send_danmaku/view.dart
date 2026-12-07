@@ -1,18 +1,18 @@
 import 'dart:async';
 
-import 'package:PiliBro/common/widgets/button/icon_button.dart';
-import 'package:PiliBro/common/widgets/scroll_physics.dart'
+import 'package:PiliPro/common/widgets/button/icon_button.dart';
+import 'package:PiliPro/common/widgets/scroll_physics.dart'
     show platformClampingPhysics;
-import 'package:PiliBro/common/widgets/view_safe_area.dart';
-import 'package:PiliBro/http/danmaku.dart';
-import 'package:PiliBro/http/loading_state.dart';
-import 'package:PiliBro/models/common/publish_panel_type.dart';
-import 'package:PiliBro/pages/common/publish/common_text_pub_page.dart';
-import 'package:PiliBro/pages/danmaku/danmaku_model.dart';
-import 'package:PiliBro/pages/setting/slide_color_picker.dart';
-import 'package:PiliBro/plugin/pl_player/controller.dart';
-import 'package:PiliBro/utils/accounts.dart';
-import 'package:PiliBro/utils/storage_pref.dart';
+import 'package:PiliPro/common/widgets/view_safe_area.dart';
+import 'package:PiliPro/http/danmaku.dart';
+import 'package:PiliPro/http/loading_state.dart';
+import 'package:PiliPro/models/common/publish_panel_type.dart';
+import 'package:PiliPro/pages/common/publish/common_text_pub_page.dart';
+import 'package:PiliPro/pages/danmaku/danmaku_model.dart';
+import 'package:PiliPro/pages/setting/slide_color_picker.dart';
+import 'package:PiliPro/plugin/pl_player/controller.dart';
+import 'package:PiliPro/utils/accounts.dart';
+import 'package:PiliPro/utils/storage_pref.dart';
 import 'package:canvas_danmaku/models/danmaku_content_item.dart';
 import 'package:flutter/services.dart' show LengthLimitingTextInputFormatter;
 import 'package:flutter_smart_dialog/flutter_smart_dialog.dart';

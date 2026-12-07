@@ -1,5 +1,5 @@
-import 'package:PiliBro/models/horizontal_video_model.dart';
-import 'package:PiliBro/models/model_video.dart';
+import 'package:PiliPro/models/horizontal_video_model.dart';
+import 'package:PiliPro/models/model_video.dart';
 
 class SeasonArchive extends HorizontalVideoModel {
   SeasonArchive.fromJson(Map<String, dynamic> json) {

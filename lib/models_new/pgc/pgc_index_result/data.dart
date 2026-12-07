@@ -1,4 +1,4 @@
-import 'package:PiliBro/models_new/pgc/pgc_index_result/list.dart';
+import 'package:PiliPro/models_new/pgc/pgc_index_result/list.dart';
 
 class PgcIndexResult {
   int? hasNext;

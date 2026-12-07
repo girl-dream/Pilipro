@@ -1,5 +1,5 @@
-import 'package:PiliBro/models_new/live/live_dm_block/shield_user_list.dart';
-import 'package:PiliBro/utils/extension/iterable_ext.dart';
+import 'package:PiliPro/models_new/live/live_dm_block/shield_user_list.dart';
+import 'package:PiliPro/utils/extension/iterable_ext.dart';
 
 class ShieldInfo {
   List<ShieldUserList>? shieldUserList;

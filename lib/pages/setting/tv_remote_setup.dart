@@ -1,19 +1,19 @@
 import 'dart:async' show Timer, unawaited;
 
-import 'package:PiliBro/common/widgets/dialog/backup_dialog.dart';
-import 'package:PiliBro/common/widgets/dialog/export_import.dart';
-import 'package:PiliBro/common/widgets/dialog/simple_dialog_option.dart';
-import 'package:PiliBro/pages/login/view.dart';
-import 'package:PiliBro/plugin/pl_player/models/hwdec_type.dart';
-import 'package:PiliBro/plugin/pl_player/models/orientation_mode.dart';
-import 'package:PiliBro/plugin/pl_player/utils/fullscreen.dart';
-import 'package:PiliBro/plugin/pl_player/utils/orientation_platform.dart';
-import 'package:PiliBro/services/backup_service.dart';
-import 'package:PiliBro/utils/device_presets.dart';
-import 'package:PiliBro/utils/orientation_policy.dart';
-import 'package:PiliBro/utils/storage.dart';
-import 'package:PiliBro/utils/storage_key.dart';
-import 'package:PiliBro/utils/storage_pref.dart';
+import 'package:PiliPro/common/widgets/dialog/backup_dialog.dart';
+import 'package:PiliPro/common/widgets/dialog/export_import.dart';
+import 'package:PiliPro/common/widgets/dialog/simple_dialog_option.dart';
+import 'package:PiliPro/pages/login/view.dart';
+import 'package:PiliPro/plugin/pl_player/models/hwdec_type.dart';
+import 'package:PiliPro/plugin/pl_player/models/orientation_mode.dart';
+import 'package:PiliPro/plugin/pl_player/utils/fullscreen.dart';
+import 'package:PiliPro/plugin/pl_player/utils/orientation_platform.dart';
+import 'package:PiliPro/services/backup_service.dart';
+import 'package:PiliPro/utils/device_presets.dart';
+import 'package:PiliPro/utils/orientation_policy.dart';
+import 'package:PiliPro/utils/storage.dart';
+import 'package:PiliPro/utils/storage_key.dart';
+import 'package:PiliPro/utils/storage_pref.dart';
 import 'package:flutter/services.dart'
     show KeyDownEvent, KeyEvent, LogicalKeyboardKey;
 import 'package:flutter/widgets.dart' show FocusManager, KeyEventResult;

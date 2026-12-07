@@ -1,4 +1,4 @@
-part of 'package:PiliBro/pages/video/reply/widgets/reply_item_grpc.dart';
+part of 'package:PiliPro/pages/video/reply/widgets/reply_item_grpc.dart';
 
 void showReplyCopyDialog(
   BuildContext context,

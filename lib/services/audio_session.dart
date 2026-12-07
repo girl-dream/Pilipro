@@ -1,6 +1,6 @@
-import 'package:PiliBro/plugin/pl_player/controller.dart';
-import 'package:PiliBro/plugin/pl_player/models/play_status.dart';
-import 'package:PiliBro/services/playback_focus.dart';
+import 'package:PiliPro/plugin/pl_player/controller.dart';
+import 'package:PiliPro/plugin/pl_player/models/play_status.dart';
+import 'package:PiliPro/services/playback_focus.dart';
 import 'package:audio_session/audio_session.dart';
 
 class AudioSessionHandler {

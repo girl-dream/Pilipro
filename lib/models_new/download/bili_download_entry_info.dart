@@ -1,14 +1,14 @@
-import 'package:PiliBro/common/widgets/badge.dart';
-import 'package:PiliBro/models/common/video/base_quality.dart';
-import 'package:PiliBro/models/common/video/video_type.dart';
-import 'package:PiliBro/models_new/download/download_info.dart';
-import 'package:PiliBro/models_new/sponsor_block/segment_item.dart';
-import 'package:PiliBro/pages/common/multi_select/base.dart'
+import 'package:PiliPro/common/widgets/badge.dart';
+import 'package:PiliPro/models/common/video/base_quality.dart';
+import 'package:PiliPro/models/common/video/video_type.dart';
+import 'package:PiliPro/models_new/download/download_info.dart';
+import 'package:PiliPro/models_new/sponsor_block/segment_item.dart';
+import 'package:PiliPro/pages/common/multi_select/base.dart'
     show MultiSelectData;
-import 'package:PiliBro/utils/page_utils.dart';
-import 'package:PiliBro/utils/path_utils.dart';
-import 'package:PiliBro/utils/platform_utils.dart';
-import 'package:PiliBro/utils/utils.dart';
+import 'package:PiliPro/utils/page_utils.dart';
+import 'package:PiliPro/utils/path_utils.dart';
+import 'package:PiliPro/utils/platform_utils.dart';
+import 'package:PiliPro/utils/utils.dart';
 import 'package:get/route_manager.dart';
 import 'package:material_ui/material_ui.dart';
 

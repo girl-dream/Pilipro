@@ -1,4 +1,4 @@
-import 'package:PiliBro/models_new/space/space/top.dart';
+import 'package:PiliPro/models_new/space/space/top.dart';
 
 class CollectionTopSimple {
   Top? top;

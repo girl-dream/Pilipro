@@ -1,5 +1,5 @@
-import 'package:PiliBro/http/loading_state.dart';
-import 'package:PiliBro/pages/common/common_controller.dart';
+import 'package:PiliPro/http/loading_state.dart';
+import 'package:PiliPro/pages/common/common_controller.dart';
 import 'package:get/get.dart';
 
 abstract class CommonDataController<R, T> extends CommonController<R, T> {

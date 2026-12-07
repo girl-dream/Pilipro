@@ -3,11 +3,11 @@
 
 import 'dart:isolate';
 
-import 'package:PiliBro/grpc/bilibili/community/service/dm/v1.pb.dart';
-import 'package:PiliBro/utils/danmaku_merge/clusterer.dart';
-import 'package:PiliBro/utils/danmaku_merge/models.dart';
-import 'package:PiliBro/utils/danmaku_merge/pinyin_encoder.dart';
-import 'package:PiliBro/utils/danmaku_merge/worker_models.dart';
+import 'package:PiliPro/grpc/bilibili/community/service/dm/v1.pb.dart';
+import 'package:PiliPro/utils/danmaku_merge/clusterer.dart';
+import 'package:PiliPro/utils/danmaku_merge/models.dart';
+import 'package:PiliPro/utils/danmaku_merge/pinyin_encoder.dart';
+import 'package:PiliPro/utils/danmaku_merge/worker_models.dart';
 import 'package:flutter/foundation.dart';
 
 @pragma('vm:entry-point')

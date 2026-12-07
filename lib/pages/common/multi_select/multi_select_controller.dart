@@ -1,5 +1,5 @@
-import 'package:PiliBro/pages/common/common_list_controller.dart';
-import 'package:PiliBro/pages/common/multi_select/base.dart';
+import 'package:PiliPro/pages/common/common_list_controller.dart';
+import 'package:PiliPro/pages/common/multi_select/base.dart';
 
 abstract class MultiSelectController<
   R,

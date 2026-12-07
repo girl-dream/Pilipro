@@ -28,6 +28,11 @@ on:
         required: false
         default: true
         type: boolean
+      build_win_arm64:
+        description: "Build Windows ARM64 (WoA 原生)"
+        required: false
+        default: false
+        type: boolean
       build_win_x86:
         description: "Build Windows x86（失败不影响发布）"
         required: false
@@ -173,14 +178,14 @@ jobs:
         run: |
           for file in build/app/outputs/flutter-apk/app-*-release.apk; do
             abi=$(echo "$file" | sed -E 's|.*app-(.*)-release\.apk|\1|')
-            mv "$file" "PiliBro_android_${{ env.version }}_${abi}.apk"
+            mv "$file" "PiliPro_android_${{ env.version }}_${abi}.apk"
           done
 
       - name: Upload Android
         uses: actions/upload-artifact@v7
         with:
           name: release-android
-          path: PiliBro_android_*.apk
+          path: PiliPro_android_*.apk
           if-no-files-found: error
           retention-days: 7
 
@@ -219,13 +224,13 @@ jobs:
           flutter build ios --release --no-codesign --dart-define-from-file=pili_release.json --no-pub
           ln -sf ./build/ios/iphoneos Payload
           find Payload/Runner.app/Frameworks -type d -name "*.framework" -exec codesign --force --sign - --preserve-metadata=identifier,entitlements {} \;
-          zip -r9 "PiliBro_ios_${{ env.version }}.ipa" Payload/Runner.app
+          zip -r9 "PiliPro_ios_${{ env.version }}.ipa" Payload/Runner.app
 
       - name: Upload iOS
         uses: actions/upload-artifact@v7
         with:
           name: release-ios
-          path: PiliBro_ios_*.ipa
+          path: PiliPro_ios_*.ipa
           if-no-files-found: error
           retention-days: 7
 
@@ -266,14 +271,14 @@ jobs:
         shell: bash
         run: |
           npm install --global create-dmg
-          create-dmg build/macos/Build/Products/Release/PiliBro.app || true
-          mv PiliBro*.dmg "PiliBro_macos_${{ env.version }}.dmg"
+          create-dmg build/macos/Build/Products/Release/PiliPro.app || true
+          mv PiliPro*.dmg "PiliPro_macos_${{ env.version }}.dmg"
 
       - name: Upload macOS
         uses: actions/upload-artifact@v7
         with:
           name: release-macos
-          path: PiliBro_macos_*.dmg
+          path: PiliPro_macos_*.dmg
           if-no-files-found: error
           retention-days: 7
 
@@ -318,30 +323,30 @@ jobs:
 
       - name: Package tar.gz
         shell: bash
-        run: tar -zcvf "PiliBro_linux_${{ env.version }}_amd64.tar.gz" -C build/linux/x64/release/bundle .
+        run: tar -zcvf "PiliPro_linux_${{ env.version }}_amd64.tar.gz" -C build/linux/x64/release/bundle .
 
       - name: Package deb
         shell: bash
         run: |
-          mkdir "PiliBro_linux_${{ env.version }}_amd64"
-          pushd "PiliBro_linux_${{ env.version }}_amd64"
-          mkdir -p opt/PiliBro usr/share/applications usr/share/icons/hicolor/512x512/apps
-          cp -r ../build/linux/x64/release/bundle/* opt/PiliBro
+          mkdir "PiliPro_linux_${{ env.version }}_amd64"
+          pushd "PiliPro_linux_${{ env.version }}_amd64"
+          mkdir -p opt/PiliPro usr/share/applications usr/share/icons/hicolor/512x512/apps
+          cp -r ../build/linux/x64/release/bundle/* opt/PiliPro
           cp -r ../assets/linux/DEBIAN .
-          cp ../assets/linux/org.shubaobao.pilibro.desktop usr/share/applications
-          cp ../assets/linux/pilibro.png usr/share/icons/hicolor/512x512/apps/pilibro.png
+          cp ../assets/linux/org.shubaobao.PiliPro.desktop usr/share/applications
+          cp ../assets/linux/PiliPro.png usr/share/icons/hicolor/512x512/apps/PiliPro.png
           sed -i "2s/version_need_change/${{ env.version }}/g" DEBIAN/control
           SIZE_KB=$(du -s -b --apparent-size . | awk '{print int($1)}')
           SIZE_KB=$(($SIZE_KB - $(du -s -b --apparent-size DEBIAN | awk '{print int($1)}')))
           SIZE_KB=$(echo $SIZE_KB | awk '{print int($1/1024 + 0.999)}')
           sed -i "9s/size_need_change/${SIZE_KB}/g" DEBIAN/control
-          md5sum opt/PiliBro/pilibro >> DEBIAN/md5sums
-          md5sum opt/PiliBro/lib/* >> DEBIAN/md5sums
-          md5sum opt/PiliBro/data/icudtl.dat >> DEBIAN/md5sums
+          md5sum opt/PiliPro/PiliPro >> DEBIAN/md5sums
+          md5sum opt/PiliPro/lib/* >> DEBIAN/md5sums
+          md5sum opt/PiliPro/data/icudtl.dat >> DEBIAN/md5sums
           chmod 0644 DEBIAN/control DEBIAN/md5sums
           chmod 0755 DEBIAN/postinst DEBIAN/postrm DEBIAN/prerm
           popd
-          dpkg-deb --build --verbose --root-owner-group "PiliBro_linux_${{ env.version }}_amd64"
+          dpkg-deb --build --verbose --root-owner-group "PiliPro_linux_${{ env.version }}_amd64"
 
       - name: Package rpm
         shell: bash
@@ -349,39 +354,39 @@ jobs:
           RPM_BUILD_ROOT="$PWD/rpm_build"
           mkdir -p "$RPM_BUILD_ROOT/BUILD" "$RPM_BUILD_ROOT/RPMS" "$RPM_BUILD_ROOT/SOURCES" "$RPM_BUILD_ROOT/SPECS" "$RPM_BUILD_ROOT/SRPMS"
           DATE="$(date '+%a %b %d %Y')"
-          SRC_DIR="$PWD/pilibro-${{ env.version }}"
+          SRC_DIR="$PWD/PiliPro-${{ env.version }}"
           mkdir -p "$SRC_DIR/bundle" "$SRC_DIR/assets"
           cp -r build/linux/x64/release/bundle/* "$SRC_DIR/bundle/"
-          cp assets/linux/org.shubaobao.pilibro.desktop "$SRC_DIR/assets/org.shubaobao.pilibro.desktop"
-          cp assets/linux/pilibro.png "$SRC_DIR/assets/pilibro.png"
-          tar -zcvf "$RPM_BUILD_ROOT/SOURCES/pilibro-${{ env.version }}.tar.gz" -C "$PWD" "pilibro-${{ env.version }}"
-          cat > "$RPM_BUILD_ROOT/SPECS/pilibro.spec" <<SPEC_EOF
-          Name:           pilibro
+          cp assets/linux/org.shubaobao.PiliPro.desktop "$SRC_DIR/assets/org.shubaobao.PiliPro.desktop"
+          cp assets/linux/PiliPro.png "$SRC_DIR/assets/PiliPro.png"
+          tar -zcvf "$RPM_BUILD_ROOT/SOURCES/PiliPro-${{ env.version }}.tar.gz" -C "$PWD" "PiliPro-${{ env.version }}"
+          cat > "$RPM_BUILD_ROOT/SPECS/PiliPro.spec" <<SPEC_EOF
+          Name:           PiliPro
           Version:        ${{ env.version }}
           Release:        1%{?dist}
-          Summary:        PiliBro Linux Version
+          Summary:        PiliPro Linux Version
           License:        GPL-3.0
-          Source0:        pilibro-${{ env.version }}.tar.gz
+          Source0:        PiliPro-${{ env.version }}.tar.gz
           Requires:       desktop-file-utils, hicolor-icon-theme
 
           %description
           使用 Flutter 开发的B站第三方客户端
 
           %prep
-          %setup -q -n pilibro-${{ env.version }}
+          %setup -q -n PiliPro-${{ env.version }}
 
           %build
 
           %install
-          mkdir -p %{buildroot}/opt/PiliBro
-          cp -r bundle/* %{buildroot}/opt/PiliBro/
-          chmod 755 %{buildroot}/opt/PiliBro/pilibro
+          mkdir -p %{buildroot}/opt/PiliPro
+          cp -r bundle/* %{buildroot}/opt/PiliPro/
+          chmod 755 %{buildroot}/opt/PiliPro/PiliPro
           mkdir -p %{buildroot}/usr/bin
-          ln -sf /opt/PiliBro/pilibro %{buildroot}/usr/bin/pilibro
+          ln -sf /opt/PiliPro/PiliPro %{buildroot}/usr/bin/PiliPro
           mkdir -p %{buildroot}/usr/share/applications
-          install -m 644 assets/org.shubaobao.pilibro.desktop %{buildroot}/usr/share/applications/org.shubaobao.pilibro.desktop
+          install -m 644 assets/org.shubaobao.PiliPro.desktop %{buildroot}/usr/share/applications/org.shubaobao.PiliPro.desktop
           mkdir -p %{buildroot}/usr/share/icons/hicolor/512x512/apps
-          install -m 644 assets/pilibro.png %{buildroot}/usr/share/icons/hicolor/512x512/apps/pilibro.png
+          install -m 644 assets/PiliPro.png %{buildroot}/usr/share/icons/hicolor/512x512/apps/PiliPro.png
 
           %post
           update-desktop-database -q || true
@@ -392,52 +397,52 @@ jobs:
           gtk-update-icon-cache -q -t -f %{_datadir}/icons/hicolor || true
 
           %files
-          /opt/PiliBro
-          /usr/bin/pilibro
-          /usr/share/applications/org.shubaobao.pilibro.desktop
-          /usr/share/icons/hicolor/512x512/apps/pilibro.png
+          /opt/PiliPro
+          /usr/bin/PiliPro
+          /usr/share/applications/org.shubaobao.PiliPro.desktop
+          /usr/share/icons/hicolor/512x512/apps/PiliPro.png
 
           %changelog
           * DATE - ${{ env.version }}-1
           - Initial RPM release
           SPEC_EOF
-          sed -i "s/DATE/${DATE}/g" "$RPM_BUILD_ROOT/SPECS/pilibro.spec"
-          rpmbuild --define "_topdir $RPM_BUILD_ROOT" -bb "$RPM_BUILD_ROOT/SPECS/pilibro.spec"
-          find "$RPM_BUILD_ROOT/RPMS" -name "*.rpm" -exec mv {} "PiliBro_linux_${{ env.version }}_amd64.rpm" \;
+          sed -i "s/DATE/${DATE}/g" "$RPM_BUILD_ROOT/SPECS/PiliPro.spec"
+          rpmbuild --define "_topdir $RPM_BUILD_ROOT" -bb "$RPM_BUILD_ROOT/SPECS/PiliPro.spec"
+          find "$RPM_BUILD_ROOT/RPMS" -name "*.rpm" -exec mv {} "PiliPro_linux_${{ env.version }}_amd64.rpm" \;
 
       - name: Package AppImage
         shell: bash
         run: |
           wget -q https://github.com/AppImage/appimagetool/releases/download/continuous/appimagetool-x86_64.AppImage
           chmod +x appimagetool-x86_64.AppImage
-          APPDIR="PiliBro.AppDir"
+          APPDIR="PiliPro.AppDir"
           mkdir -p "$APPDIR/usr/bin" "$APPDIR/usr/lib" "$APPDIR/usr/share/applications" "$APPDIR/usr/share/metainfo" "$APPDIR/usr/share/icons/hicolor/512x512/apps"
           cp -r build/linux/x64/release/bundle/* "$APPDIR/usr/bin/"
-          cp assets/linux/org.shubaobao.pilibro.desktop "$APPDIR/org.shubaobao.pilibro.desktop"
-          cp assets/linux/org.shubaobao.pilibro.desktop "$APPDIR/usr/share/applications/org.shubaobao.pilibro.desktop"
-          cp assets/linux/org.shubaobao.pilibro.appdata.xml "$APPDIR/usr/share/metainfo/org.shubaobao.pilibro.appdata.xml"
-          cp assets/linux/pilibro.png "$APPDIR/pilibro.png"
-          cp assets/linux/pilibro.png "$APPDIR/usr/share/icons/hicolor/512x512/apps/pilibro.png"
+          cp assets/linux/org.shubaobao.PiliPro.desktop "$APPDIR/org.shubaobao.PiliPro.desktop"
+          cp assets/linux/org.shubaobao.PiliPro.desktop "$APPDIR/usr/share/applications/org.shubaobao.PiliPro.desktop"
+          cp assets/linux/org.shubaobao.PiliPro.appdata.xml "$APPDIR/usr/share/metainfo/org.shubaobao.PiliPro.appdata.xml"
+          cp assets/linux/PiliPro.png "$APPDIR/PiliPro.png"
+          cp assets/linux/PiliPro.png "$APPDIR/usr/share/icons/hicolor/512x512/apps/PiliPro.png"
           cat > "$APPDIR/AppRun" <<'APPRUN_EOF'
           #!/bin/bash
           SELF=$(readlink -f "$0")
           HERE=${SELF%/*}
           export PATH="${HERE}/usr/bin:${PATH}"
           export LD_LIBRARY_PATH="${HERE}/usr/lib:${LD_LIBRARY_PATH}"
-          exec "${HERE}/usr/bin/pilibro" "$@"
+          exec "${HERE}/usr/bin/PiliPro" "$@"
           APPRUN_EOF
           chmod +x "$APPDIR/AppRun"
-          ARCH=x86_64 ./appimagetool-x86_64.AppImage "$APPDIR" "PiliBro_linux_${{ env.version }}_amd64.AppImage"
+          ARCH=x86_64 ./appimagetool-x86_64.AppImage "$APPDIR" "PiliPro_linux_${{ env.version }}_amd64.AppImage"
 
       - name: Upload Linux
         uses: actions/upload-artifact@v7
         with:
           name: release-linux
           path: |
-            PiliBro_linux_*.tar.gz
-            PiliBro_linux_*.deb
-            PiliBro_linux_*.rpm
-            PiliBro_linux_*.AppImage
+            PiliPro_linux_*.tar.gz
+            PiliPro_linux_*.deb
+            PiliPro_linux_*.rpm
+            PiliPro_linux_*.AppImage
           if-no-files-found: error
           retention-days: 7
 
@@ -505,24 +510,24 @@ jobs:
       - name: Prepare Upload
         shell: pwsh
         run: |
-          New-Item -ItemType Directory -Force -Path "Release/PiliBro-Win" | Out-Null
-          New-Item -ItemType Directory -Force -Path "PiliBro-Win-Setup" | Out-Null
-          Move-Item "build/windows/x64/runner/Release/*" "Release/PiliBro-Win/"
+          New-Item -ItemType Directory -Force -Path "Release/PiliPro-Win" | Out-Null
+          New-Item -ItemType Directory -Force -Path "PiliPro-Win-Setup" | Out-Null
+          Move-Item "build/windows/x64/runner/Release/*" "Release/PiliPro-Win/"
           Get-ChildItem "dist" -Recurse -Filter *.exe | ForEach-Object {
-            Move-Item $_.FullName "PiliBro-Win-Setup/PiliBro_windows_${{ env.version }}_x64_setup.exe"
+            Move-Item $_.FullName "PiliPro-Win-Setup/PiliPro_windows_${{ env.version }}_x64_setup.exe"
           }
 
       - name: Portable uses generic x86_64 libmpv
         if: ${{ inputs.tag != '' }}
         shell: pwsh
-        run: lib/scripts/portable_generic_libmpv.ps1 Release/PiliBro-Win
+        run: lib/scripts/portable_generic_libmpv.ps1 Release/PiliPro-Win
 
       - name: Compress portable RAR
         if: ${{ inputs.tag != '' }}
         shell: pwsh
         run: |
-          Copy-Item "windows/packaging/win32/Win7 跑不了？报错：参考方案！.txt" "Release/PiliBro-Win/"
-          & $env:RAR_EXE a -ep1 -ma5 -m5 -s -md512m -r "PiliBro_windows_${{ env.version }}_x64_portable.rar" "Release/PiliBro-Win/*"
+          Copy-Item "windows/packaging/win32/Win7 跑不了？报错：参考方案！.txt" "Release/PiliPro-Win/"
+          & $env:RAR_EXE a -ep1 -ma5 -m5 -s -md512m -r "PiliPro_windows_${{ env.version }}_x64_portable.rar" "Release/PiliPro-Win/*"
           if ($LASTEXITCODE -ne 0) {
             exit $LASTEXITCODE
           }
@@ -531,7 +536,7 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: release-windows-setup
-          path: PiliBro-Win-Setup/PiliBro_windows_*_x64_setup.exe
+          path: PiliPro-Win-Setup/PiliPro_windows_*_x64_setup.exe
           if-no-files-found: error
           retention-days: 7
 
@@ -540,7 +545,100 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: release-windows-portable
-          path: PiliBro_windows_*_x64_portable.rar
+          path: PiliPro_windows_*_x64_portable.rar
+          if-no-files-found: error
+          retention-days: 7
+
+  # Windows on ARM 原生构建。运行在 windows-11-arm，flutter-action 在该 runner 上不认
+  # release manifest，故手动浅克隆对应版本的 Flutter，让它自行拉取 arm64 dart sdk。
+  win_arm64:
+    name: Windows ARM64 (WoA)
+    needs: validate
+    if: ${{ inputs.build_win_arm64 }}
+    runs-on: windows-11-arm
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Setup Flutter (native Windows ARM64)
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $ver = (Select-String -Path pubspec.yaml -Pattern 'flutter:\s*[''"]?([0-9]+\.[0-9]+\.[0-9]+)' | Select-Object -First 1).Matches[0].Groups[1].Value
+          $flutterDir = Join-Path $env:RUNNER_TEMP 'flutter'
+          git clone --depth 1 --branch $ver https://github.com/flutter/flutter.git $flutterDir
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          Add-Content -Path $env:GITHUB_PATH -Value (Join-Path $flutterDir 'bin')
+          Add-Content -Path $env:GITHUB_ENV -Value "FLUTTER_ROOT=$flutterDir"
+          & (Join-Path $flutterDir 'bin\flutter.bat') --version
+          & (Join-Path $flutterDir 'bin\flutter.bat') pub get
+
+      - name: Add Chinese language file for Inno Setup
+        shell: pwsh
+        run: |
+          if (-not (Test-Path "C:\Program Files (x86)\Inno Setup 6\ISCC.exe")) { choco install innosetup -y --no-progress }
+          Copy-Item "windows/packaging/exe/ChineseSimplified.isl" "C:\Program Files (x86)\Inno Setup 6\Languages\ChineseSimplified.isl"
+
+      - name: Set and Extract version
+        shell: pwsh
+        env:
+          BUILD_NUMBER_OVERRIDE: ${{ inputs.build_number }}
+          RELEASE_TAG_OVERRIDE: ${{ inputs.tag }}
+        run: lib/scripts/build.ps1 windows_arm64
+
+      - name: Apply Patch
+        shell: pwsh
+        run: lib/scripts/patch.ps1 windows
+
+      - name: media_kit native D3D11 renderer (auto-picks aarch64 libmpv)
+        shell: pwsh
+        run: lib/scripts/media_kit_windows_d3d11.ps1
+
+      - name: Build Windows ARM64
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          flutter build windows --release --dart-define-from-file=pili_release.json --no-pub
+
+      - name: Package Windows ARM64 setup
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $srcDir = (Resolve-Path "build/windows/arm64/runner/Release").Path
+          $exe = 'PiliPro.exe'
+          $iconPath = (Resolve-Path "windows/runner/resources/app_icon.ico").Path
+          $outDir = New-Item -ItemType Directory -Force -Path "PiliPro-Win-ARM64-Setup"
+          $outBase = "PiliPro_WoA_${{ env.version }}_aarch64"
+          $iss = Get-Content "windows/packaging/exe/inno_setup.iss" -Raw -Encoding UTF8
+          $replacements = @{
+            '{{APP_ID}}'               = '5ef970f9-2b9e-4155-b7d6-a9d4dbd6b226'
+            '{{APP_VERSION}}'          = $env:version
+            '{{DISPLAY_NAME}}'         = 'PiliPro B站 哥哥科技'
+            '{{PUBLISHER_NAME}}'       = '哥哥科技'
+            '{{PUBLISHER_URL}}'        = 'https://github.com/ucxn/Bili.Libre.Speed'
+            '{{INSTALL_DIR_NAME}}'     = '{autopf}\PiliPro'
+            '{{OUTPUT_BASE_FILENAME}}' = $outBase
+            '{{SETUP_ICON_FILE}}'      = $iconPath
+            '{{EXECUTABLE_NAME}}'      = $exe
+            '{{PRIVILEGES_REQUIRED}}'  = 'admin'
+            '{{SOURCE_DIR}}'           = $srcDir
+          }
+          foreach ($k in $replacements.Keys) { $iss = $iss.Replace($k, $replacements[$k]) }
+          $iss = $iss -replace 'ArchitecturesAllowed=x64compatible', 'ArchitecturesAllowed=arm64'
+          $iss = $iss -replace 'ArchitecturesInstallIn64BitMode=x64compatible', 'ArchitecturesInstallIn64BitMode=arm64'
+          $iss = $iss -replace 'OutputDir=\.', ('OutputDir=' + $outDir.FullName)
+          $armIss = Join-Path $env:RUNNER_TEMP 'PiliPro_arm64.iss'
+          [System.IO.File]::WriteAllText($armIss, $iss, [System.Text.UTF8Encoding]::new($true))
+          & "C:\Program Files (x86)\Inno Setup 6\ISCC.exe" $armIss
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+
+      - name: Upload Windows ARM64 setup
+        uses: actions/upload-artifact@v7
+        with:
+          name: release-windows-arm64
+          path: PiliPro-Win-ARM64-Setup/PiliPro_WoA_*_aarch64.exe
           if-no-files-found: error
           retention-days: 7
 
@@ -560,7 +658,7 @@ jobs:
 
   release:
     name: 发布 Release
-    needs: [validate, android, ios, mac, linux_x64, win_x64, win_x86]
+    needs: [validate, android, ios, mac, linux_x64, win_x64, win_arm64, win_x86]
     if: >-
       ${{
         always() &&
@@ -570,7 +668,8 @@ jobs:
         needs.win_x64.result == 'success' &&
         (needs.ios.result == 'success' || needs.ios.result == 'skipped') &&
         (needs.mac.result == 'success' || needs.mac.result == 'skipped') &&
-        (needs.linux_x64.result == 'success' || needs.linux_x64.result == 'skipped')
+        (needs.linux_x64.result == 'success' || needs.linux_x64.result == 'skipped') &&
+        (needs.win_arm64.result == 'success' || needs.win_arm64.result == 'skipped')
       }}
     runs-on: ubuntu-latest
     permissions:
@@ -615,18 +714,19 @@ jobs:
               return matches[0] if matches else None
 
           files = {
-              "android_arm64": one("PiliBro_android_*_arm64-v8a.apk"),
-              "android_armv7": one("PiliBro_android_*_armeabi-v7a.apk"),
-              "android_x86": one("PiliBro_android_*_x86_64.apk"),
-              "windows_setup": one("PiliBro_windows_*_x64_setup.exe"),
-              "windows_portable": one("PiliBro_windows_*_x64_portable.rar"),
-              "windows_x86": maybe_one("PiliBro_windows_*_x86_portable.7z"),
-              "ios": maybe_one("PiliBro_ios_*.ipa"),
-              "mac": maybe_one("PiliBro_macos_*.dmg"),
-              "linux_targz": maybe_one("PiliBro_linux_*_amd64.tar.gz"),
-              "linux_appimage": maybe_one("PiliBro_linux_*_amd64.AppImage"),
-              "linux_deb": maybe_one("PiliBro_linux_*_amd64.deb"),
-              "linux_rpm": maybe_one("PiliBro_linux_*_amd64.rpm"),
+              "android_arm64": one("PiliPro_android_*_arm64-v8a.apk"),
+              "android_armv7": one("PiliPro_android_*_armeabi-v7a.apk"),
+              "android_x86": one("PiliPro_android_*_x86_64.apk"),
+              "windows_setup": one("PiliPro_windows_*_x64_setup.exe"),
+              "windows_portable": one("PiliPro_windows_*_x64_portable.rar"),
+              "windows_arm64": maybe_one("PiliPro_WoA_*_aarch64.exe"),
+              "windows_x86": maybe_one("PiliPro_windows_*_x86_portable.7z"),
+              "ios": maybe_one("PiliPro_ios_*.ipa"),
+              "mac": maybe_one("PiliPro_macos_*.dmg"),
+              "linux_targz": maybe_one("PiliPro_linux_*_amd64.tar.gz"),
+              "linux_appimage": maybe_one("PiliPro_linux_*_amd64.AppImage"),
+              "linux_deb": maybe_one("PiliPro_linux_*_amd64.deb"),
+              "linux_rpm": maybe_one("PiliPro_linux_*_amd64.rpm"),
           }
 
           tag_url = quote(tag, safe="")
@@ -690,6 +790,12 @@ jobs:
           <a href="{win_setup}"><img alt="Windows" height="28" src="{win_logo}" /></a> [![AMD](https://img.shields.io/badge/%20-ED1C24?style=for-the-badge&logo=amd&logoColor=white&logoSize=auto)]({win_portable}) <a href="{win_setup}"><img alt="Gaming laptop" height="42" src="{laptop}" /></a>
 
           <sub>32位版 并不保证随每个版本发布，需要的话请往前移步翻几个版本找找。注意，Win7 64位本身可以用64位版本，只是需要打补丁，这和32位版本是两个不同的命题。</sub>''')
+
+          if files["windows_arm64"]:
+              win_arm64 = asset_url("windows_arm64")
+              parts.append(f'''Windows ARM64（WoA 原生） [下载]({win_arm64})
+
+          [![WoA aarch64](https://img.shields.io/badge/WoA-aarch64原生-0091BD?style=for-the-badge&logo=arm&logoColor=white)]({win_arm64}) [![Qualcomm Snapdragon](https://img.shields.io/badge/Snapdragon-3253DC?style=for-the-badge&logo=qualcomm&logoColor=white)]({win_arm64})''')
 
           if files["mac"] or files["ios"] or files["linux_targz"]:
               parts.append("---")

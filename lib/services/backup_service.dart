@@ -3,19 +3,19 @@ import 'dart:convert';
 import 'dart:io';
 import 'dart:typed_data';
 
-import 'package:PiliBro/pages/mine/controller.dart';
-import 'package:PiliBro/services/backup_seal.dart';
-import 'package:PiliBro/services/brotech_scripts.dart';
-import 'package:PiliBro/services/comment_helper_service.dart';
-import 'package:PiliBro/services/playback_archive_service.dart';
-import 'package:PiliBro/services/playback_stats_service.dart';
-import 'package:PiliBro/services/traffic_stats_service.dart';
-import 'package:PiliBro/services/watch_log_service.dart';
-import 'package:PiliBro/utils/accounts.dart';
-import 'package:PiliBro/utils/accounts/account.dart';
-import 'package:PiliBro/utils/login_utils.dart';
-import 'package:PiliBro/utils/storage.dart';
-import 'package:PiliBro/utils/storage_key.dart';
+import 'package:PiliPro/pages/mine/controller.dart';
+import 'package:PiliPro/services/backup_seal.dart';
+import 'package:PiliPro/services/brotech_scripts.dart';
+import 'package:PiliPro/services/comment_helper_service.dart';
+import 'package:PiliPro/services/playback_archive_service.dart';
+import 'package:PiliPro/services/playback_stats_service.dart';
+import 'package:PiliPro/services/traffic_stats_service.dart';
+import 'package:PiliPro/services/watch_log_service.dart';
+import 'package:PiliPro/utils/accounts.dart';
+import 'package:PiliPro/utils/accounts/account.dart';
+import 'package:PiliPro/utils/login_utils.dart';
+import 'package:PiliPro/utils/storage.dart';
+import 'package:PiliPro/utils/storage_key.dart';
 import 'package:archive/archive_io.dart';
 import 'package:crypto/crypto.dart';
 import 'package:hive_ce/hive.dart';
@@ -390,7 +390,7 @@ abstract final class BackupService {
     Set<BackupPart> parts, {
     BackupSeal? seal,
   }) async {
-    final dir = await Directory.systemTemp.createTemp('pilibro-backup-');
+    final dir = await Directory.systemTemp.createTemp('PiliPro-backup-');
     try {
       final files = await collect(parts, dir, seal: seal);
       final out = path.join(dir.path, 'backup.zip');
@@ -428,13 +428,13 @@ abstract final class BackupService {
           jsonDecode(
                 utf8.decode(
                   archive.find(_manifest)?.readBytes() ??
-                      (throw const FormatException('不是 PiliBro 备份')),
+                      (throw const FormatException('不是 PiliPro 备份')),
                 ),
               )
               as Map;
       final chosen = await choose(manifest);
       if (chosen == null) return null;
-      final dir = await Directory.systemTemp.createTemp('pilibro-backup-');
+      final dir = await Directory.systemTemp.createTemp('PiliPro-backup-');
       try {
         return await restore(
           await receive(manifest, chosen, dir, (name, target) async {
@@ -468,7 +468,7 @@ abstract final class BackupService {
     }
     final chosen = await choose(json);
     if (chosen == null) return null;
-    final dir = await Directory.systemTemp.createTemp('pilibro-backup-');
+    final dir = await Directory.systemTemp.createTemp('PiliPro-backup-');
     try {
       final parts = json['parts'] as Map;
       return await restore({

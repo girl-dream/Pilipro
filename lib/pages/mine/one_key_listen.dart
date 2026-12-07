@@ -1,14 +1,14 @@
-import 'package:PiliBro/grpc/bilibili/app/listener/v1.pb.dart'
+import 'package:PiliPro/grpc/bilibili/app/listener/v1.pb.dart'
     show Author, BKArcPart, BKArchive, BKStat, DetailItem, PlayItem;
-import 'package:PiliBro/grpc/bilibili/app/listener/v1.pbenum.dart'
+import 'package:PiliPro/grpc/bilibili/app/listener/v1.pbenum.dart'
     show PlaylistSource;
-import 'package:PiliBro/http/fav.dart';
-import 'package:PiliBro/http/loading_state.dart';
-import 'package:PiliBro/models_new/fav/fav_detail/media.dart';
-import 'package:PiliBro/models_new/fav/fav_folder/list.dart';
-import 'package:PiliBro/pages/audio/view.dart';
-import 'package:PiliBro/utils/accounts.dart';
-import 'package:PiliBro/utils/storage.dart';
+import 'package:PiliPro/http/fav.dart';
+import 'package:PiliPro/http/loading_state.dart';
+import 'package:PiliPro/models_new/fav/fav_detail/media.dart';
+import 'package:PiliPro/models_new/fav/fav_folder/list.dart';
+import 'package:PiliPro/pages/audio/view.dart';
+import 'package:PiliPro/utils/accounts.dart';
+import 'package:PiliPro/utils/storage.dart';
 import 'package:fixnum/fixnum.dart' show Int64;
 import 'package:flutter_smart_dialog/flutter_smart_dialog.dart';
 import 'package:get/get.dart';

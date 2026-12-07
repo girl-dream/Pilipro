@@ -1,10 +1,10 @@
-import 'package:PiliBro/common/widgets/reorder_mixin.dart';
-import 'package:PiliBro/common/widgets/scaffold/simple_scaffold.dart';
-import 'package:PiliBro/http/follow.dart';
-import 'package:PiliBro/http/loading_state.dart';
-import 'package:PiliBro/models/member/tags.dart';
-import 'package:PiliBro/pages/follow/controller.dart';
-import 'package:PiliBro/utils/bili_utils.dart';
+import 'package:PiliPro/common/widgets/reorder_mixin.dart';
+import 'package:PiliPro/common/widgets/scaffold/simple_scaffold.dart';
+import 'package:PiliPro/http/follow.dart';
+import 'package:PiliPro/http/loading_state.dart';
+import 'package:PiliPro/models/member/tags.dart';
+import 'package:PiliPro/pages/follow/controller.dart';
+import 'package:PiliPro/utils/bili_utils.dart';
 import 'package:flutter_smart_dialog/flutter_smart_dialog.dart';
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart';

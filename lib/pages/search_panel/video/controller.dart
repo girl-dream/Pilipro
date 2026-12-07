@@ -1,14 +1,14 @@
 import 'dart:math';
 
-import 'package:PiliBro/http/loading_state.dart';
-import 'package:PiliBro/models/common/search/video_search_type.dart';
-import 'package:PiliBro/models/search/result.dart';
-import 'package:PiliBro/pages/search/widgets/search_text.dart';
-import 'package:PiliBro/pages/search_panel/controller.dart';
-import 'package:PiliBro/utils/app_scheme.dart';
-import 'package:PiliBro/utils/date_utils.dart';
-import 'package:PiliBro/utils/extension/context_ext.dart';
-import 'package:PiliBro/utils/id_utils.dart';
+import 'package:PiliPro/http/loading_state.dart';
+import 'package:PiliPro/models/common/search/video_search_type.dart';
+import 'package:PiliPro/models/search/result.dart';
+import 'package:PiliPro/pages/search/widgets/search_text.dart';
+import 'package:PiliPro/pages/search_panel/controller.dart';
+import 'package:PiliPro/utils/app_scheme.dart';
+import 'package:PiliPro/utils/date_utils.dart';
+import 'package:PiliPro/utils/extension/context_ext.dart';
+import 'package:PiliPro/utils/id_utils.dart';
 import 'package:flutter_smart_dialog/flutter_smart_dialog.dart';
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart';

@@ -1,16 +1,16 @@
-import 'package:PiliBro/http/loading_state.dart';
-import 'package:PiliBro/http/video.dart';
-import 'package:PiliBro/models/common/account_type.dart';
-import 'package:PiliBro/models/common/video/base_quality.dart';
-import 'package:PiliBro/models/common/video/video_decode_type.dart';
-import 'package:PiliBro/models/common/video/video_type.dart';
-import 'package:PiliBro/models/video/play/url.dart';
-import 'package:PiliBro/models_new/download/bili_download_entry_info.dart';
-import 'package:PiliBro/models_new/download/bili_download_media_file_info.dart';
-import 'package:PiliBro/utils/accounts.dart';
-import 'package:PiliBro/utils/extension/iterable_ext.dart';
-import 'package:PiliBro/utils/storage_pref.dart';
-import 'package:PiliBro/utils/video_utils.dart';
+import 'package:PiliPro/http/loading_state.dart';
+import 'package:PiliPro/http/video.dart';
+import 'package:PiliPro/models/common/account_type.dart';
+import 'package:PiliPro/models/common/video/base_quality.dart';
+import 'package:PiliPro/models/common/video/video_decode_type.dart';
+import 'package:PiliPro/models/common/video/video_type.dart';
+import 'package:PiliPro/models/video/play/url.dart';
+import 'package:PiliPro/models_new/download/bili_download_entry_info.dart';
+import 'package:PiliPro/models_new/download/bili_download_media_file_info.dart';
+import 'package:PiliPro/utils/accounts.dart';
+import 'package:PiliPro/utils/extension/iterable_ext.dart';
+import 'package:PiliPro/utils/storage_pref.dart';
+import 'package:PiliPro/utils/video_utils.dart';
 import 'package:collection/collection.dart';
 
 abstract final class DownloadHttp {

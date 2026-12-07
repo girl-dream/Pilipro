@@ -1,16 +1,16 @@
 import 'dart:async';
 
-import 'package:PiliBro/http/dynamics.dart';
-import 'package:PiliBro/http/loading_state.dart';
-import 'package:PiliBro/models/common/dynamic/dynamics_type.dart';
-import 'package:PiliBro/models/dynamics/up.dart';
-import 'package:PiliBro/pages/common/common_data_controller.dart';
-import 'package:PiliBro/pages/dynamics_tab/controller.dart';
-import 'package:PiliBro/services/account_service.dart';
-import 'package:PiliBro/utils/accounts.dart';
-import 'package:PiliBro/utils/extension/scroll_controller_ext.dart';
-import 'package:PiliBro/utils/extension/string_ext.dart';
-import 'package:PiliBro/utils/storage_pref.dart';
+import 'package:PiliPro/http/dynamics.dart';
+import 'package:PiliPro/http/loading_state.dart';
+import 'package:PiliPro/models/common/dynamic/dynamics_type.dart';
+import 'package:PiliPro/models/dynamics/up.dart';
+import 'package:PiliPro/pages/common/common_data_controller.dart';
+import 'package:PiliPro/pages/dynamics_tab/controller.dart';
+import 'package:PiliPro/services/account_service.dart';
+import 'package:PiliPro/utils/accounts.dart';
+import 'package:PiliPro/utils/extension/scroll_controller_ext.dart';
+import 'package:PiliPro/utils/extension/string_ext.dart';
+import 'package:PiliPro/utils/storage_pref.dart';
 import 'package:easy_debounce/easy_throttle.dart';
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart' show TabController;

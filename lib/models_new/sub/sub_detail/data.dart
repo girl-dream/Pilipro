@@ -1,5 +1,5 @@
-import 'package:PiliBro/models_new/sub/sub/list.dart';
-import 'package:PiliBro/models_new/sub/sub_detail/media.dart';
+import 'package:PiliPro/models_new/sub/sub/list.dart';
+import 'package:PiliPro/models_new/sub/sub_detail/media.dart';
 
 class SubDetailData {
   SubItemModel? info;

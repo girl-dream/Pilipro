@@ -3,7 +3,7 @@
 
 import 'dart:isolate';
 
-import 'package:PiliBro/utils/danmaku_merge/models.dart';
+import 'package:PiliPro/utils/danmaku_merge/models.dart';
 
 class DanmakuMergeTaskPayload {
   const DanmakuMergeTaskPayload({

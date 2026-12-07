@@ -1,4 +1,4 @@
-import 'package:PiliBro/models/model_owner.dart';
+import 'package:PiliPro/models/model_owner.dart';
 
 class FollowingsFollowedUpper {
   List<Owner>? items;

@@ -3,11 +3,11 @@ import 'dart:io' show File;
 import 'dart:typed_data';
 import 'dart:ui' show loadFontFromList;
 
-import 'package:PiliBro/utils/android/bindings.g.dart';
-import 'package:PiliBro/utils/fontconfig.g.dart';
-import 'package:PiliBro/utils/path_utils.dart';
-import 'package:PiliBro/utils/storage.dart';
-import 'package:PiliBro/utils/storage_key.dart';
+import 'package:PiliPro/utils/android/bindings.g.dart';
+import 'package:PiliPro/utils/fontconfig.g.dart';
+import 'package:PiliPro/utils/path_utils.dart';
+import 'package:PiliPro/utils/storage.dart';
+import 'package:PiliPro/utils/storage_key.dart';
 import 'package:ffi/ffi.dart';
 import 'package:file_picker/file_picker.dart';
 import 'package:flutter/foundation.dart'

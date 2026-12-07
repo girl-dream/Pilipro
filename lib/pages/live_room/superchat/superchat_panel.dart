@@ -1,9 +1,9 @@
-import 'package:PiliBro/common/widgets/scroll_physics.dart'
+import 'package:PiliPro/common/widgets/scroll_physics.dart'
     show platformClampingPhysics;
-import 'package:PiliBro/models/common/super_chat_type.dart';
-import 'package:PiliBro/pages/live_room/controller.dart';
-import 'package:PiliBro/pages/live_room/superchat/superchat_card.dart';
-import 'package:PiliBro/pages/search/controller.dart';
+import 'package:PiliPro/models/common/super_chat_type.dart';
+import 'package:PiliPro/pages/live_room/controller.dart';
+import 'package:PiliPro/pages/live_room/superchat/superchat_card.dart';
+import 'package:PiliPro/pages/search/controller.dart';
 import 'package:get/get_state_manager/src/rx_flutter/rx_obx_widget.dart';
 import 'package:material_ui/material_ui.dart';
 

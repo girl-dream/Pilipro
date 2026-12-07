@@ -1,4 +1,4 @@
-import 'package:PiliBro/models_new/blacklist/list.dart';
+import 'package:PiliPro/models_new/blacklist/list.dart';
 
 class BlackListData {
   List<BlackListItem>? list;

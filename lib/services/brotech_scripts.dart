@@ -3,9 +3,9 @@ import 'dart:convert';
 import 'dart:io';
 import 'dart:typed_data';
 
-import 'package:PiliBro/utils/android/android_helper.dart';
-import 'package:PiliBro/utils/path_utils.dart';
-import 'package:PiliBro/utils/storage.dart';
+import 'package:PiliPro/utils/android/android_helper.dart';
+import 'package:PiliPro/utils/path_utils.dart';
+import 'package:PiliPro/utils/storage.dart';
 import 'package:flutter_inappwebview/flutter_inappwebview.dart';
 import 'package:hive_ce/hive.dart';
 import 'package:path/path.dart' as path;
@@ -257,7 +257,7 @@ UserScript buildBroTechUserScript({
       ])
         if (meta.first(k) != null) k: meta.first(k),
     },
-    'scriptHandler': 'PiliBro',
+    'scriptHandler': 'PiliPro',
   });
   final schedule = switch (runAt) {
     BroTechRunAt.start || BroTechRunAt.end => '__run();',

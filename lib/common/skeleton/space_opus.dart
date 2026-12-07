@@ -1,5 +1,5 @@
-import 'package:PiliBro/common/skeleton/skeleton.dart';
-import 'package:PiliBro/utils/utils.dart';
+import 'package:PiliPro/common/skeleton/skeleton.dart';
+import 'package:PiliPro/utils/utils.dart';
 import 'package:material_ui/material_ui.dart';
 
 class SpaceOpusSkeleton extends StatelessWidget {

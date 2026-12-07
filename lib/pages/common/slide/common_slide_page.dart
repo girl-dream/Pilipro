@@ -1,7 +1,7 @@
 import 'dart:math' show max;
 
-import 'package:PiliBro/common/widgets/gesture/horizontal_drag_gesture_recognizer.dart';
-import 'package:PiliBro/utils/storage_pref.dart';
+import 'package:PiliPro/common/widgets/gesture/horizontal_drag_gesture_recognizer.dart';
+import 'package:PiliPro/utils/storage_pref.dart';
 import 'package:flutter/gestures.dart' show HorizontalDragGestureRecognizer;
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart';

@@ -1,8 +1,8 @@
-import 'package:PiliBro/models/horizontal_video_model.dart';
-import 'package:PiliBro/models/model_owner.dart';
-import 'package:PiliBro/models/model_video.dart';
-import 'package:PiliBro/models_new/video/video_detail/dimension.dart';
-import 'package:PiliBro/pages/common/multi_select/base.dart';
+import 'package:PiliPro/models/horizontal_video_model.dart';
+import 'package:PiliPro/models/model_owner.dart';
+import 'package:PiliPro/models/model_video.dart';
+import 'package:PiliPro/models_new/video/video_detail/dimension.dart';
+import 'package:PiliPro/pages/common/multi_select/base.dart';
 
 // 稍后再看, 排行榜等网页返回也使用该类
 class HotVideoItemModel extends HorizontalVideoModel with MultiSelectData {

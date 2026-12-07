@@ -1,12 +1,12 @@
-import 'package:PiliBro/models/common/video/base_quality.dart';
-import 'package:PiliBro/models/common/video/cdn_type.dart';
-import 'package:PiliBro/models/common/video/video_decode_type.dart';
-import 'package:PiliBro/models/video/play/url.dart'
+import 'package:PiliPro/models/common/video/base_quality.dart';
+import 'package:PiliPro/models/common/video/cdn_type.dart';
+import 'package:PiliPro/models/common/video/video_decode_type.dart';
+import 'package:PiliPro/models/video/play/url.dart'
     show AudioItem, VideoItem, FormatItem;
-import 'package:PiliBro/models_new/live/live_room_play_info/codec.dart';
-import 'package:PiliBro/utils/connectivity_utils.dart';
-import 'package:PiliBro/utils/extension/iterable_ext.dart';
-import 'package:PiliBro/utils/storage_pref.dart';
+import 'package:PiliPro/models_new/live/live_room_play_info/codec.dart';
+import 'package:PiliPro/utils/connectivity_utils.dart';
+import 'package:PiliPro/utils/extension/iterable_ext.dart';
+import 'package:PiliPro/utils/storage_pref.dart';
 import 'package:flutter/foundation.dart' show kDebugMode, debugPrint;
 
 abstract final class VideoUtils {

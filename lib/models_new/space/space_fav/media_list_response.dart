@@ -1,4 +1,4 @@
-import 'package:PiliBro/models_new/space/space_fav/list.dart';
+import 'package:PiliPro/models_new/space/space_fav/list.dart';
 
 class MediaListResponse {
   int? count;

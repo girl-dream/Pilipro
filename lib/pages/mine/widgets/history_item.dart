@@ -1,6 +1,6 @@
-import 'package:PiliBro/common/widgets/image/network_img_layer.dart';
-import 'package:PiliBro/models_new/history/list.dart';
-import 'package:PiliBro/pages/history/widgets/item.dart' show onPushHistory;
+import 'package:PiliPro/common/widgets/image/network_img_layer.dart';
+import 'package:PiliPro/models_new/history/list.dart';
+import 'package:PiliPro/pages/history/widgets/item.dart' show onPushHistory;
 import 'package:material_ui/material_ui.dart';
 
 class MineHistoryItem extends StatelessWidget {

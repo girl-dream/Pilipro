@@ -1,4 +1,4 @@
-import 'package:PiliBro/models_new/fav/fav_pgc/list.dart';
+import 'package:PiliPro/models_new/fav/fav_pgc/list.dart';
 
 class FavPgcData {
   List<FavPgcItemModel>? list;

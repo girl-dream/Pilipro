@@ -1,10 +1,10 @@
 import 'dart:convert' show jsonEncode;
 import 'dart:io' show Platform;
 
-import 'package:PiliBro/main.dart' show webViewEnvironment;
-import 'package:PiliBro/utils/page_utils.dart';
-import 'package:PiliBro/utils/share_utils.dart';
-import 'package:PiliBro/utils/storage_utils.dart';
+import 'package:PiliPro/main.dart' show webViewEnvironment;
+import 'package:PiliPro/utils/page_utils.dart';
+import 'package:PiliPro/utils/share_utils.dart';
+import 'package:PiliPro/utils/storage_utils.dart';
 import 'package:flutter/services.dart' show AssetManifest, rootBundle;
 import 'package:flutter_html/flutter_html.dart';
 import 'package:flutter_html_svg/flutter_html_svg.dart';

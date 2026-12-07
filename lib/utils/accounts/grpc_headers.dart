@@ -1,10 +1,10 @@
 import 'dart:convert';
 
-import 'package:PiliBro/grpc/bilibili/metadata.pb.dart';
-import 'package:PiliBro/grpc/bilibili/metadata/fawkes.pb.dart';
-import 'package:PiliBro/utils/bili_device.dart';
-import 'package:PiliBro/utils/id_utils.dart';
-import 'package:PiliBro/utils/storage_pref.dart';
+import 'package:PiliPro/grpc/bilibili/metadata.pb.dart';
+import 'package:PiliPro/grpc/bilibili/metadata/fawkes.pb.dart';
+import 'package:PiliPro/utils/bili_device.dart';
+import 'package:PiliPro/utils/id_utils.dart';
+import 'package:PiliPro/utils/storage_pref.dart';
 
 /// gRPC 公共请求头；trace-id 与 ticket 由拦截器每次请求补上
 abstract final class GrpcHeaders {
@@ -26,6 +26,9 @@ abstract final class GrpcHeaders {
   /// 拿粉版 token 自报 HD 时服务器当成未登录，IP 属地之类只给登录用户的字段就没了
   static Map<String, String> replyHeaders(String? accessKey) => {
     if (accessKey != null) 'authorization': 'identify_v1 $accessKey',
+    // NOTE 目前没问题 https://github.com/ucxn/Bili.Libre.Speed/issues/60
+    // 'app-key': BiliApp.hd.keyName,
+    // 'x-bili-fawkes-req-bin': fawkes(BiliApp.hd),
     'x-bili-device-bin': BiliDevice.deviceBin(
       BiliApp.hd,
       build: _replyBuild,

@@ -1,8 +1,8 @@
-import 'package:PiliBro/models/model_owner.dart';
-import 'package:PiliBro/models_new/live/live_danmaku/live_emote.dart';
-import 'package:PiliBro/models_new/live/live_medal_wall/uinfo_medal.dart';
-import 'package:PiliBro/pages/danmaku/danmaku_model.dart';
-import 'package:PiliBro/utils/global_data.dart';
+import 'package:PiliPro/models/model_owner.dart';
+import 'package:PiliPro/models_new/live/live_danmaku/live_emote.dart';
+import 'package:PiliPro/models_new/live/live_medal_wall/uinfo_medal.dart';
+import 'package:PiliPro/pages/danmaku/danmaku_model.dart';
+import 'package:PiliPro/utils/global_data.dart';
 
 class DanmakuMsg {
   final String name;
