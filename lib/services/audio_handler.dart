@@ -63,6 +63,15 @@ typedef _StatusConfig = (
 
 class VideoPlayerServiceHandler extends BaseAudioHandler with SeekHandler {
   static final List<MediaItem> _item = [];
+
+  /// SMTC 封面 URL 转换：Windows 下 WIC 对 WebP 支持不稳（标题/按钮正常但图片空白）
+  /// 将缩略图末尾的 WebP 后缀换成 JPG，其余平台原样返回
+  /// 惰性初始化：static final 首次访问才求值，平台判断与正则只构造一次
+  static final RegExp _smtcWebpSuffix = RegExp(r'\.webp$', caseSensitive: false);
+  static final String Function(String url) _smtcCoverUrl = Platform.isWindows
+      ? (url) => url.replaceFirst(_smtcWebpSuffix, '.jpg')
+      : (url) => url;
+
   bool enableBackgroundPlay = Pref.enableBackgroundPlay;
 
   Future<void>? Function()? onPlay;
@@ -252,7 +261,8 @@ class VideoPlayerServiceHandler extends BaseAudioHandler with SeekHandler {
     // }
     if (data == null) return;
 
-    Uri getUri(String? cover) => Uri.parse(ImageUtils.safeThumbnailUrl(cover));
+    Uri getUri(String? cover) =>
+        Uri.parse(_smtcCoverUrl(ImageUtils.safeThumbnailUrl(cover)));
 
     final id = '$cid$herotag';
     final MediaItem mediaItem;
