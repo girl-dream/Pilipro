@@ -5,7 +5,6 @@ import 'dart:typed_data';
 
 import 'package:PiliPro/pages/mine/controller.dart';
 import 'package:PiliPro/services/backup_seal.dart';
-import 'package:PiliPro/services/brotech_scripts.dart';
 import 'package:PiliPro/services/comment_helper_service.dart';
 import 'package:PiliPro/services/playback_archive_service.dart';
 import 'package:PiliPro/services/playback_stats_service.dart';
@@ -18,7 +17,6 @@ import 'package:PiliPro/utils/storage.dart';
 import 'package:PiliPro/utils/storage_key.dart';
 import 'package:archive/archive_io.dart';
 import 'package:crypto/crypto.dart';
-import 'package:hive_ce/hive.dart';
 import 'package:path/path.dart' as path;
 
 /// What a backup can hold. The names go into manifests and the remembered
@@ -33,9 +31,7 @@ enum BackupPart {
   replies('我的评论'),
   commentHelper('评论助手'),
   trafficStats('流量统计'),
-  cdnDiagnostics('CDN 诊断'),
-  scriptValues('脚本存储'),
-  broTech('路由器后台', text: true);
+  cdnDiagnostics('CDN 诊断');
 
   const BackupPart(this.label, {this.text = false});
 
@@ -50,7 +46,7 @@ enum BackupPart {
   static final byName = BackupPart.values.asNameMap();
 
   /// Carry credentials, so they travel sealed with the export password.
-  static const sealed = {accounts, broTech};
+  static const sealed = {accounts};
 }
 
 /// One snapshot format behind every way out: a set of part files plus a
@@ -68,7 +64,6 @@ abstract final class BackupService {
     BackupPart.searchHistory =>
       GStorage.historyWord.get('cacheList') ?? const <String>[],
     BackupPart.accounts => Accounts.account.toMap(),
-    BackupPart.broTech => _broTech,
     BackupPart.launchYears => {
       ...?GStorage.localCache.get(LocalCacheKey.launchYears) as Map?,
       if (GStorage.localCache.get(LocalCacheKey.launchDay, defaultValue: 0)
@@ -77,15 +72,6 @@ abstract final class BackupService {
     },
     _ => throw StateError('${part.name} is not text'),
   };
-
-  // The box opens lazily; [prepare] opens it so the sync export can read it.
-  static Object? get _broTech =>
-      jsonDecode(Hive.box<String>('broTech').get('presets') ?? '[]');
-
-  /// Call before exporting [parts].
-  static Future<void> prepare(Set<BackupPart> parts) async {
-    if (parts.contains(BackupPart.broTech)) await BroTechPresets.box;
-  }
 
   static Object? _sealedJson(BackupPart part, BackupSeal? seal) =>
       seal != null && BackupPart.sealed.contains(part)
@@ -175,11 +161,6 @@ abstract final class BackupService {
             if (await source.exists())
               await source.copy(to(path.basename(source.path)).path),
         ];
-      case BackupPart.scriptValues:
-        final values = await BroTechGmStore.copySnapshot(
-          to('brotech_gm.hive'),
-        );
-        return [?values];
       default:
         return [
           await to(
@@ -376,13 +357,6 @@ abstract final class BackupService {
             if (path.basename(file.path) == name) await file.copy(target.path);
           }
         }
-      case BackupPart.scriptValues:
-        await BroTechGmStore.restore(files.single);
-      case BackupPart.broTech:
-        await (await BroTechPresets.box).put(
-          'presets',
-          jsonEncode(await decoded()),
-        );
     }
   }
 

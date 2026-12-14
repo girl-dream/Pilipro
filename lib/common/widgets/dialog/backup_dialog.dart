@@ -133,7 +133,7 @@ Future<String?> askBackupPassword(
         autofocus: true,
         obscureText: true,
         decoration: InputDecoration(
-          helperText: export ? '登录信息和路由器后台用它加密，导入时要输入' : null,
+          helperText: export ? '登录信息用它加密，导入时要输入' : null,
           errorText: retry ? '密码不对，或者这一项被改动过' : null,
         ),
         onSubmitted: (value) => Get.back(result: value),
@@ -159,7 +159,6 @@ Future<void> sealedExport(
   Set<BackupPart> parts,
   Future<void> Function(BackupSeal? seal) export,
 ) async {
-  await BackupService.prepare(parts);
   BackupSeal? seal;
   if (parts.any(BackupPart.sealed.contains)) {
     if (!context.mounted) return;

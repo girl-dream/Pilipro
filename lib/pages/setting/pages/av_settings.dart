@@ -1,5 +1,4 @@
 import 'package:PiliPro/common/widgets/scaffold/simple_scaffold.dart';
-import 'package:PiliPro/pages/brotech/view.dart';
 import 'package:PiliPro/pages/setting/models/model.dart';
 import 'package:PiliPro/pages/setting/models/video_settings.dart';
 import 'package:get/get.dart';

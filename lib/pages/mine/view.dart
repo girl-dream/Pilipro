@@ -23,7 +23,6 @@ import 'package:PiliPro/pages/login_devices/view.dart';
 import 'package:PiliPro/pages/login_log/controller.dart';
 import 'package:PiliPro/pages/main/controller.dart';
 import 'package:PiliPro/pages/member_video_web/archive/view.dart';
-import 'package:PiliPro/pages/brotech/view.dart';
 import 'package:PiliPro/pages/mine/controller.dart';
 import 'package:PiliPro/pages/mine/one_key_listen.dart';
 import 'package:PiliPro/pages/mine/widgets/fav_item.dart';

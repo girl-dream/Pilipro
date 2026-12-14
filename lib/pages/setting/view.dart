@@ -5,7 +5,6 @@ import 'package:PiliPro/common/widgets/scaffold/simple_scaffold.dart';
 import 'package:PiliPro/common/widgets/view_safe_area.dart';
 import 'package:PiliPro/http/login.dart';
 import 'package:PiliPro/models/common/setting_type.dart';
-import 'package:PiliPro/pages/brotech/view.dart';
 import 'package:PiliPro/pages/about/view.dart';
 import 'package:PiliPro/pages/login/controller.dart';
 import 'package:PiliPro/pages/setting/common_setting.dart';
@@ -256,11 +255,6 @@ class _SettingPageState extends State<SettingPage> {
           onTap: () => _toPage(_items.last.type),
           leading: _items.last.icon,
           title: Text(_items.last.type.title, style: titleStyle),
-        ),
-        ListTile(
-          onTap: () => Get.to(() => const BroTechPage()),
-          leading: Icon(MdiIcons.routerWireless),
-          title: Text('路由器高级统计与增强（Bro-Stat）', style: titleStyle),
         ),
       ],
     );
